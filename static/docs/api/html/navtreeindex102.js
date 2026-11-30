@@ -1,5 +1,8 @@
 var NAVTREEINDEX102 =
 {
+"mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aac6ed2ca5577901f51fb7d6fab259563a":[14,0,0,15,0,14,36,7],
+"mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aad62ded251c66b04698407e050813fc6c":[14,0,0,15,0,14,36,4],
+"mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aaf9ed2c2429af8e80ad72b9a66c901259":[14,0,0,15,0,14,36,2],
 "mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aaff16c67af502e4dd33b16766e0795fc7":[14,0,0,15,0,14,36,1],
 "mate-desktop-item_8h.html#a96291a2e8ee6f3a6802c2c6ebad199de":[14,0,0,15,0,14,78],
 "mate-desktop-item_8h.html#a96ff6613f018b9b9e790346441725f55":[14,0,0,15,0,14,45],
@@ -246,8 +249,5 @@ var NAVTREEINDEX102 =
 "mate-druid-page-edge_8h.html#a5567dcc3ce0359bde6352e6b989c3cb2":[14,0,0,9,2,23,4],
 "mate-druid-page-edge_8h.html#a57299a8e4f998a403209f1b6bc83dd96":[14,0,0,9,2,23,16],
 "mate-druid-page-edge_8h.html#a58c312d89096530b79bfe4720dfce649":[14,0,0,9,2,23,5],
-"mate-druid-page-edge_8h.html#a6640b41f1e86a3543ef5b978ed177ce8":[14,0,0,9,2,23,9],
-"mate-druid-page-edge_8h.html#a68a47a3171631b3292859ca0fdbe0f6b":[14,0,0,9,2,23,19],
-"mate-druid-page-edge_8h.html#a7b5d218394eff427362392c632fccf9f":[14,0,0,9,2,23,15],
-"mate-druid-page-edge_8h.html#aa2d7b694f39585fe8c054807911b3671":[14,0,0,9,2,23,8]
+"mate-druid-page-edge_8h.html#a6640b41f1e86a3543ef5b978ed177ce8":[14,0,0,9,2,23,9]
 };

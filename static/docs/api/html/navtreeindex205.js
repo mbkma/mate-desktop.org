@@ -1,5 +1,7 @@
 var NAVTREEINDEX205 =
 {
+"struct__SensorsApplet.html#a378b47110e80ffc28a0ec100cdafe67b":[13,0,945,0],
+"struct__SensorsApplet.html#a4f85f90ab256386b4e2d26f30784777f":[13,0,945,5],
 "struct__SensorsApplet.html#a506f614505a16638fbe1cac8b4d107be":[13,0,945,7],
 "struct__SensorsApplet.html#a83ff6248a0ae597fbc00205e5b6c94b3":[13,0,945,6],
 "struct__SensorsApplet.html#a8dbb46fc36459e4c998c183b921a6bfa":[13,0,945,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX205 =
 "struct__WeatherPrefs.html#a8737b7536719d68feac1529e24ab8e5a":[13,0,996,6],
 "struct__WeatherPrefs.html#a88a456c8b406159f5cbe98fe003ce919":[13,0,996,3],
 "struct__WeatherPrefs.html#abcdfb2b8a8814db6f012013874811358":[13,0,996,5],
-"struct__WeatherPrefs.html#af8cb42c0cb793012aad88964dc5dbf0f":[13,0,996,1],
-"struct__XSettingsBuffer.html":[13,0,997],
-"struct__XSettingsBuffer.html#ac6c635c2ba70162d208a5ffc5e19faa5":[13,0,997,3]
+"struct__WeatherPrefs.html#af8cb42c0cb793012aad88964dc5dbf0f":[13,0,996,1]
 };

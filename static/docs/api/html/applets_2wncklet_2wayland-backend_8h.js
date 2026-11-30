@@ -9,5 +9,6 @@ var applets_2wncklet_2wayland_backend_8h =
     [ "wayland_tasklist_set_grouping", "applets_2wncklet_2wayland-backend_8h.html#aade23bc01aad3b66d2bfe38a17a198c0", null ],
     [ "wayland_tasklist_set_middle_click_close", "applets_2wncklet_2wayland-backend_8h.html#a9728dddbbb90a4c0a3b2b40c3fe377e7", null ],
     [ "wayland_tasklist_set_orientation", "applets_2wncklet_2wayland-backend_8h.html#a078e0249cabc5fe76609f70e8fda82e7", null ],
+    [ "wayland_tasklist_set_previews", "applets_2wncklet_2wayland-backend_8h.html#a0baa42f5c99b0693de8112969439506e", null ],
     [ "wayland_tasklist_set_scroll_enabled", "applets_2wncklet_2wayland-backend_8h.html#a7223c7c87ef98d4d3c5cecb8008a0050", null ]
 ];

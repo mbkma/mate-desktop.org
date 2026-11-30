@@ -1,5 +1,8 @@
 var NAVTREEINDEX45 =
 {
+"eel-image-table_8c.html#a186e99528bcb97817c853a166092ba64aad82378995636d18f1863ed01b61f0e2":[14,0,0,1,0,32,0,1],
+"eel-image-table_8c.html#a186e99528bcb97817c853a166092ba64aefa542186bdae4248995f29cc01984e9":[14,0,0,1,0,32,0,4],
+"eel-image-table_8c.html#a4d5d8fed4099dee0a408d9a51b91f5fe":[14,0,0,1,0,32,3],
 "eel-image-table_8c.html#a858e2390532475d6239b45531424d28d":[14,0,0,1,0,32,2],
 "eel-image-table_8c_source.html":[14,0,0,1,0,32],
 "eel-image-table_8h.html":[14,0,0,1,0,33],
@@ -246,8 +249,5 @@ var NAVTREEINDEX45 =
 "eel-vfs-extensions_8c.html#ada9e931a641370fc7b150496631f60bf":[14,0,0,1,0,46,3],
 "eel-vfs-extensions_8c.html#af98200a782c2878d282b9f7b1d9fe1b6":[14,0,0,1,0,46,5],
 "eel-vfs-extensions_8c_source.html":[14,0,0,1,0,46],
-"eel-vfs-extensions_8h.html":[14,0,0,1,0,47],
-"eel-vfs-extensions_8h.html#a0590914335b422fe0386ae4441d0d6ed":[14,0,0,1,0,47,2],
-"eel-vfs-extensions_8h.html#a0902d22321210d9d6c189be6a0b2ed53":[14,0,0,1,0,47,10],
-"eel-vfs-extensions_8h.html#a32adc35027316a5cf49aa9537593065b":[14,0,0,1,0,47,4]
+"eel-vfs-extensions_8h.html":[14,0,0,1,0,47]
 };

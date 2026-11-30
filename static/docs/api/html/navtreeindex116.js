@@ -1,5 +1,8 @@
 var NAVTREEINDEX116 =
 {
+"matekbd-indicator-config_8h.html":[14,0,0,7,0,4],
+"matekbd-indicator-config_8h.html#a1c55f62c5c48bb54f7e122ce482d2232":[14,0,0,7,0,4,9],
+"matekbd-indicator-config_8h.html#a1e2fbb150afbb700b971866742c99c04":[14,0,0,7,0,4,2],
 "matekbd-indicator-config_8h.html#a21357d1fcbf9c52fd316dafeaaf5a5da":[14,0,0,7,0,4,12],
 "matekbd-indicator-config_8h.html#a2a57df1d06a12098121005e1560417f6":[14,0,0,7,0,4,10],
 "matekbd-indicator-config_8h.html#a384afbd86b390da09eb564de7db94a8f":[14,0,0,7,0,4,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX116 =
 "matemenu-tree_8c.html#a4f493585479c5ee284ae7f0a6910a6f3":[14,0,0,19,0,4,17],
 "matemenu-tree_8c.html#a503736d6143fd0a9dac9d99caf9685f8":[14,0,0,19,0,4,15],
 "matemenu-tree_8c.html#a52826fa344fa2a9d91fcf076c91a729c":[14,0,0,19,0,4,62],
-"matemenu-tree_8c.html#a52e5992f8a0edd3db19053abdbeae2c8":[14,0,0,19,0,4,51],
-"matemenu-tree_8c.html#a54c79d5a1c00de27bacb515659dc87b3":[14,0,0,19,0,4,5],
-"matemenu-tree_8c.html#a59ce1baab7f06d8c25f304482c639cc1":[14,0,0,19,0,4,36],
-"matemenu-tree_8c.html#a5fa802f6f0c87312d29ab032d5a8acad":[14,0,0,19,0,4,58]
+"matemenu-tree_8c.html#a52e5992f8a0edd3db19053abdbeae2c8":[14,0,0,19,0,4,51]
 };

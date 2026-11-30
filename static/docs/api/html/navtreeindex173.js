@@ -1,5 +1,7 @@
 var NAVTREEINDEX173 =
 {
+"structCajaFileClass.html#a1454860239da092336810ed5bbecca57":[13,0,1119,1],
+"structCajaFileClass.html#a3cf20f68e473fe9a485b35c2ec4d1102":[13,0,1119,3],
 "structCajaFileClass.html#a3f332cc0c3dbacc1511bb875df5df28a":[13,0,1119,5],
 "structCajaFileClass.html#a4e38093c6011ba4daa54402d1ff6ca4b":[13,0,1119,14],
 "structCajaFileClass.html#a54e6cae2876c6cf0e67637a28215ec42":[13,0,1119,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX173 =
 "structCajaPropertyBrowserClass.html":[13,0,1146],
 "structCajaPropertyBrowserClass.html#aee3571c2192cafba1e6d823d87802471":[13,0,1146,0],
 "structCajaQuery.html":[13,0,1147],
-"structCajaQuery.html#a415b69b04e94eaa65d4c060e55c39d9d":[13,0,1147,1],
-"structCajaQuery.html#a520bd97ad39c50a7831f5511ca324731":[13,0,1147,0],
-"structCajaQueryClass.html":[13,0,1148]
+"structCajaQuery.html#a415b69b04e94eaa65d4c060e55c39d9d":[13,0,1147,1]
 };

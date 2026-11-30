@@ -1,5 +1,7 @@
 var NAVTREEINDEX196 =
 {
+"struct__MateColorSelection.html":[13,0,575],
+"struct__MateColorSelection.html#a610ebf8dabf04bb429080ff9cc26f476":[13,0,575,0],
 "struct__MateColorSelection.html#ad1cafca348150e8ae349568f70ce7198":[13,0,575,1],
 "struct__MateColorSelectionClass.html":[13,0,576],
 "struct__MateColorSelectionClass.html#a1c203db8b87abbbb04a9d8ab7ce7aaca":[13,0,576,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX196 =
 "struct__MateMDI.html#a48ec63007630f3c690631a35d0bf609f":[13,0,625,14],
 "struct__MateMDI.html#a4c0e04fc4da6a3c3edd88fc16d56e42e":[13,0,625,4],
 "struct__MateMDI.html#a5434fdbb31934d8fe42fa527a7b233fb":[13,0,625,1],
-"struct__MateMDI.html#a858d7b04e34948f174f2b4dd6bef28f3":[13,0,625,10],
-"struct__MateMDI.html#a952b79c42d3aff4817f53d27337d9590":[13,0,625,5],
-"struct__MateMDI.html#a96023c3c39a00d3c585f84bddce09af0":[13,0,625,7]
+"struct__MateMDI.html#a858d7b04e34948f174f2b4dd6bef28f3":[13,0,625,10]
 };

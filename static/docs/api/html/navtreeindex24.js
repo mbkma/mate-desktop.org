@@ -1,5 +1,8 @@
 var NAVTREEINDEX24 =
 {
+"caja-mime-application-chooser_8c.html#a77802ebbb86fff80f825a766969c7793":[14,0,0,1,2,85,0],
+"caja-mime-application-chooser_8c.html#a87b8a3738e9b44892539910b830f9ba5":[14,0,0,1,2,85,2],
+"caja-mime-application-chooser_8c.html#ab10d130e0b9464381ee8a20525210a21":[14,0,0,1,2,85,1],
 "caja-mime-application-chooser_8c_source.html":[14,0,0,1,2,85],
 "caja-mime-application-chooser_8h.html":[14,0,0,1,2,86],
 "caja-mime-application-chooser_8h.html#a1e67555a3a6c20e8bc3a7ddf74b738c4":[14,0,0,1,2,86,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX24 =
 "caja-notes-viewer_8h.html#a150af09e352ebbb3c7b3a5da131d1c56":[14,0,0,1,3,51,5],
 "caja-notes-viewer_8h.html#a2eaf163e13b6923736d89006368d92e5":[14,0,0,1,3,51,2],
 "caja-notes-viewer_8h.html#a2f3f9d5c40947619cf6fa4aad8999cb1":[14,0,0,1,3,51,4],
-"caja-notes-viewer_8h.html#a38bc33032f511d095d7d3cc28fcfcfbb":[14,0,0,1,3,51,1],
-"caja-notes-viewer_8h.html#a5da95f3a1e1b58b075cab62151b09744":[14,0,0,1,3,51,3],
-"caja-notes-viewer_8h.html#a697e883a7a53d1869d08bea0c55c62e2":[14,0,0,1,3,51,6],
-"caja-notes-viewer_8h_source.html":[14,0,0,1,3,51]
+"caja-notes-viewer_8h.html#a38bc33032f511d095d7d3cc28fcfcfbb":[14,0,0,1,3,51,1]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX87 =
 {
+"gsm-inhibitor_8c.html#a6a70375627b7abb460d22e12935483ba":[14,0,0,27,1,14,3],
+"gsm-inhibitor_8c.html#aad0eb4023f244dfb0aec82906af45174":[14,0,0,27,1,14,12],
+"gsm-inhibitor_8c.html#aba02c88d913c65c0c0e0c769176540d5":[14,0,0,27,1,14,7],
 "gsm-inhibitor_8c.html#abbab982df9b9dece3cf30e31941173e3":[14,0,0,27,1,14,14],
 "gsm-inhibitor_8c.html#abf8527d4494357f224f525f27cfe4105":[14,0,0,27,1,14,16],
 "gsm-inhibitor_8c.html#ad4e64e5a0b2f97297ce75aa458a19717":[14,0,0,27,1,14,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX87 =
 "gsm-store_8c.html#a74454b3c0abc02b6c3d89bd0ba0d7e8d":[14,0,0,27,1,24,0],
 "gsm-store_8c.html#a74fd35c3334a45c6199add83b1c9799b":[14,0,0,27,1,24,11],
 "gsm-store_8c.html#a846b7619e0d2364f098405c7b72091e5":[14,0,0,27,1,24,8],
-"gsm-store_8c.html#a85148870bae7a078a0dc61ab6c1ec2e1":[14,0,0,27,1,24,6],
-"gsm-store_8c.html#a8f37ccd5f63b60343fd79166feef90df":[14,0,0,27,1,24,9],
-"gsm-store_8c.html#aba8b188212c31a37722725c8c816e34f":[14,0,0,27,1,24,4],
-"gsm-store_8c.html#ac7072c68cdc92d7a7c75f25e14735f45":[14,0,0,27,1,24,10]
+"gsm-store_8c.html#a85148870bae7a078a0dc61ab6c1ec2e1":[14,0,0,27,1,24,6]
 };

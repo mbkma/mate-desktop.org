@@ -1,5 +1,7 @@
 var NAVTREEINDEX190 =
 {
+"struct__EomMetadataReaderPng.html#a4620ac03fff68cd81d079202bb41079d":[13,0,256,1],
+"struct__EomMetadataReaderPngClass.html":[13,0,257],
 "struct__EomMetadataReaderPngClass.html#a6873138a896347b1ce010ea2b96386b7":[13,0,257,0],
 "struct__EomMetadataSidebar.html":[13,0,258],
 "struct__EomMetadataSidebar.html#a788cc6866d5229f81ac4689842ca226e":[13,0,258,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX190 =
 "struct__EvFileExporterInterface.html#a8476d7433f5d0f5946039e8f0f663257":[13,0,317,0],
 "struct__EvFileExporterInterface.html#a859cbcb2ddfc660b31ca3d42b043cf5d":[13,0,317,6],
 "struct__EvFileExporterInterface.html#aa5c724d5f06f850b08b67380415080a5":[13,0,317,1],
-"struct__EvFileExporterInterface.html#afe2c56354b373bf177e90ff4032a9134":[13,0,317,4],
-"struct__EvFileMonitor.html":[13,0,318],
-"struct__EvFileMonitor.html#a5888ea3aa93f7edde9d28dda5f18a13a":[13,0,318,0]
+"struct__EvFileExporterInterface.html#afe2c56354b373bf177e90ff4032a9134":[13,0,317,4]
 };

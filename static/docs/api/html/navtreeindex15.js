@@ -1,5 +1,8 @@
 var NAVTREEINDEX15 =
 {
+"caja-directory-async_8c.html#a9b6d2736bc4e508e1e2ccc61448f7037":[14,0,0,1,2,32,0],
+"caja-directory-async_8c.html#a9c4eaf6c0906d86c7aabb730fea305fb":[14,0,0,1,2,32,4],
+"caja-directory-async_8c.html#aacda9daece1218429c687ba3304f93de":[14,0,0,1,2,32,22],
 "caja-directory-async_8c.html#aaead5751db30684ff0d9a78edd243dcb":[14,0,0,1,2,32,11],
 "caja-directory-async_8c.html#abf0caff8aae11bfbbc0300ee1abe4e10":[14,0,0,1,2,32,19],
 "caja-directory-async_8c.html#ac36fcc48cf5df7afe5fe1b016cffa581":[14,0,0,1,2,32,10],
@@ -246,8 +249,5 @@ var NAVTREEINDEX15 =
 "caja-dnd_8h.html#a666b5edad422d3d79772aa76e9221fab":[14,0,0,1,2,40,12],
 "caja-dnd_8h.html#a66995ac30848d528e5206b53d38ffc51":[14,0,0,1,2,40,13],
 "caja-dnd_8h.html#a708241f94a0d3deff8c47a90c061cc71":[14,0,0,1,2,40,6],
-"caja-dnd_8h.html#a89c71e2a9ad60ea959a4d0c70cb5932c":[14,0,0,1,2,40,39],
-"caja-dnd_8h.html#a94c2927db7f48014ac6de43b7df1dbe1":[14,0,0,1,2,40,33],
-"caja-dnd_8h.html#aa0c40b39b82d63ff722b0e090429d5b2":[14,0,0,1,2,40,35],
-"caja-dnd_8h.html#aa84191ec09c1007ea03a3fe9e79454cf":[14,0,0,1,2,40,38]
+"caja-dnd_8h.html#a89c71e2a9ad60ea959a4d0c70cb5932c":[14,0,0,1,2,40,39]
 };

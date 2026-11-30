@@ -1,5 +1,8 @@
 var NAVTREEINDEX103 =
 {
+"mate-druid-page-edge_8h.html#a68a47a3171631b3292859ca0fdbe0f6b":[14,0,0,9,2,23,19],
+"mate-druid-page-edge_8h.html#a7b5d218394eff427362392c632fccf9f":[14,0,0,9,2,23,15],
+"mate-druid-page-edge_8h.html#aa2d7b694f39585fe8c054807911b3671":[14,0,0,9,2,23,8],
 "mate-druid-page-edge_8h.html#ab1356cfa320430d9c5210c1158db5a3f":[14,0,0,9,2,23,21],
 "mate-druid-page-edge_8h.html#ab1dc60e47402911056f9b4b4fc892db6":[14,0,0,9,2,23,6],
 "mate-druid-page-edge_8h.html#ac2ee5090bd1c083cfb4bfeb99c26ebed":[14,0,0,9,2,23,18],
@@ -246,8 +249,5 @@ var NAVTREEINDEX103 =
 "mate-hsv_8c.html#a72850bb06f9a127a12d5045754454274a3014467218af27fcd8dbc23ea895bd4f":[14,0,0,15,0,21,10,1],
 "mate-hsv_8c.html#a72850bb06f9a127a12d5045754454274ac74188f9054f75e7189bd7799c48f4d1":[14,0,0,15,0,21,10,2],
 "mate-hsv_8c.html#a72850bb06f9a127a12d5045754454274ad767c5cbdc3f23a5467c024735eecc33":[14,0,0,15,0,21,10,0],
-"mate-hsv_8c.html#a7680a8a4d38757e8741fb2c84d82803e":[14,0,0,15,0,21,13],
-"mate-hsv_8c.html#a9771cabfd673a8e350f1f8ce0b8f458f":[14,0,0,15,0,21,1],
-"mate-hsv_8c.html#a98b0be6e232fdbc25552e3348408565b":[14,0,0,15,0,21,4],
-"mate-hsv_8c.html#a9ed37ffef4483e7b44f1b40b7f709c35":[14,0,0,15,0,21,16]
+"mate-hsv_8c.html#a7680a8a4d38757e8741fb2c84d82803e":[14,0,0,15,0,21,13]
 };

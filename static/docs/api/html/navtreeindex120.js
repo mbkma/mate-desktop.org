@@ -1,5 +1,8 @@
 var NAVTREEINDEX120 =
 {
+"matetype__inits_8c.html#a865f72ab8692f7840748b30bc3cc1333":[14,0,0,9,2,90,3],
+"matetype__inits_8c.html#a8d8c4f327da55432f27178e15eab7f25":[14,0,0,9,2,90,8],
+"matetype__inits_8c.html#a8ec4923353214ac59988be9f43611395":[14,0,0,9,2,90,4],
 "matetype__inits_8c.html#a9d668236f660cc983df55f1cce68fe48":[14,0,0,9,2,90,9],
 "matetype__inits_8c.html#abf16af451d119d0bc4efd7cc7576ea5b":[14,0,0,9,2,90,2],
 "matetype__inits_8c.html#ad0d2a2998469be4d624e086e0a09e821":[14,0,0,9,2,90,14],
@@ -246,8 +249,5 @@ var NAVTREEINDEX120 =
 "mateweather_8h.html#a3fcb529becaa943cb84f9a1c5f6acaea":[14,0,0,12,8,0,9,2],
 "mateweather_8h.html#ac659bd2057384a81165da63b15c4629c":[14,0,0,12,8,0,9,1],
 "mateweather_8h_source.html":[14,0,0,12,8,0,9],
-"math-buttons_8c.html":[14,0,0,13,0,12],
-"math-buttons_8c.html#a05506731eb0b447e6740502b57ba8520":[14,0,0,13,0,12,25],
-"math-buttons_8c.html#a1148afb67ed1e74808e26128569fa185":[14,0,0,13,0,12,35],
-"math-buttons_8c.html#a22a21bde2b73f389ee5d61a1db8b0893":[14,0,0,13,0,12,34]
+"math-buttons_8c.html":[14,0,0,13,0,12]
 };

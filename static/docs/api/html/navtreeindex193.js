@@ -1,5 +1,7 @@
 var NAVTREEINDEX193 =
 {
+"struct__FrCommand.html#ac0dcaa00665cf3a229eab0eedc78a3af":[13,0,425,4],
+"struct__FrCommand.html#ac4825180ca9588cec04c3d44b7ed0637":[13,0,425,20],
 "struct__FrCommand.html#ae4ce6f2309b213ea64404caee108686a":[13,0,425,23],
 "struct__FrCommand.html#ae8c12dfc10e676c2ea921bea188b8fc2":[13,0,425,13],
 "struct__FrCommand.html#ae9687d165e3d894b96b398b77b9d6d9a":[13,0,425,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX193 =
 "struct__GSearchWindow.html#ae430f35737ed0979eaeb9129b10a65ba":[13,0,509,39],
 "struct__GSearchWindow.html#aecb15afce7d5f0f71eccc8fe180fbe66":[13,0,509,41],
 "struct__GSearchWindow.html#af9f13045ae310c65bc29a5a092b6a783":[13,0,509,0],
-"struct__GSearchWindow.html#afefdea2ee6b52f06c8f1a5d2aea09cda":[13,0,509,42],
-"struct__GSearchWindowClass.html":[13,0,510],
-"struct__GSearchWindowClass.html#a29b8306ab62fcc6ce0c8e655d7bc1c2a":[13,0,510,0]
+"struct__GSearchWindow.html#afefdea2ee6b52f06c8f1a5d2aea09cda":[13,0,509,42]
 };

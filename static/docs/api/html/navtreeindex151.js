@@ -1,5 +1,8 @@
 var NAVTREEINDEX151 =
 {
+"pidgin_8c.html#a70f4b9045e4165a429c69ed04c1620af":[14,0,0,4,4,0,3,0,1],
+"pidgin_8c.html#ad309cce1aea12c30e11f0c1ea5efc754":[14,0,0,4,4,0,3,0,3],
+"pidgin_8c.html#aefb2aa75be4323fe06eb3ec8394bdfc7":[14,0,0,4,4,0,3,0,0],
 "pidgin_8c_source.html":[14,0,0,4,4,0,3,0],
 "pixbuf-document_8c.html":[14,0,0,0,0,5,0],
 "pixbuf-document_8c.html#a38f3a95a41f672ae0423aacfcbaf93c4":[14,0,0,0,0,5,0,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX151 =
 "pluma-commands-file_8c.html#a8466c11764ac4361ccdbfdd06142122b":[14,0,0,34,1,14,0],
 "pluma-commands-file_8c.html#a87cf2db7664bfc5a1eed0f33df31eace":[14,0,0,34,1,14,4],
 "pluma-commands-file_8c.html#a8f0d697261efd27219c9deeb84de605b":[14,0,0,34,1,14,19],
-"pluma-commands-file_8c.html#aa7991c1a6b26c28097a4ff8fd9cc1412":[14,0,0,34,1,14,15],
-"pluma-commands-file_8c.html#aaf5e456ea0f98222ce33094143f6b1b0":[14,0,0,34,1,14,6],
-"pluma-commands-file_8c.html#aaf9fbfe2062833f7736dc376f1c01278":[14,0,0,34,1,14,16],
-"pluma-commands-file_8c.html#ab15be3b02ab596f300e61edd695cc710":[14,0,0,34,1,14,9]
+"pluma-commands-file_8c.html#aa7991c1a6b26c28097a4ff8fd9cc1412":[14,0,0,34,1,14,15]
 };

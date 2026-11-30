@@ -1,5 +1,8 @@
 var NAVTREEINDEX55 =
 {
+"ev-annotation-properties-dialog_8c.html#a717bee739b5a7c25f428f9a28704f8f2":[14,0,0,0,7,2,6],
+"ev-annotation-properties-dialog_8c.html#ab48710d00b01a5c0d57d0d96f78f8eb1":[14,0,0,0,7,2,2],
+"ev-annotation-properties-dialog_8c.html#ac2f0ea3e8c7ad1014dadf008e4c5044e":[14,0,0,0,7,2,3],
 "ev-annotation-properties-dialog_8c_source.html":[14,0,0,0,7,2],
 "ev-annotation-properties-dialog_8h.html":[14,0,0,0,7,3],
 "ev-annotation-properties-dialog_8h.html#a0c49f86860beeb518150ea5e104f173c":[14,0,0,0,7,3,12],
@@ -246,8 +249,5 @@ var NAVTREEINDEX55 =
 "ev-archive_8c.html#aee8cff562977cbb36886578e71b7b80f":[14,0,0,0,0,0,2,6],
 "ev-archive_8c.html#af98e332e014dafdca0e9f673be48188d":[14,0,0,0,0,0,2,2],
 "ev-archive_8c_source.html":[14,0,0,0,0,0,2],
-"ev-archive_8h.html":[14,0,0,0,0,0,3],
-"ev-archive_8h.html#a0f7da4ed11a7ea381e27a526e88a4c30":[14,0,0,0,0,0,3,5],
-"ev-archive_8h.html#a40c00269eb54005f1436d8b24599a152":[14,0,0,0,0,0,3,0],
-"ev-archive_8h.html#a40c235823210fa15c9bbc3bf06a7e1f6":[14,0,0,0,0,0,3,9]
+"ev-archive_8h.html":[14,0,0,0,0,0,3]
 };

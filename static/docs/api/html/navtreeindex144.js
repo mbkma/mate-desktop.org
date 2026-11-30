@@ -1,5 +1,8 @@
 var NAVTREEINDEX144 =
 {
+"oss-stream-control_8h.html#a88d51ee7582b742619ab0a5ea0526855":[14,0,0,8,0,2,6,11],
+"oss-stream-control_8h.html#aa2141d52e0c8a4f82f61a7d98f9402f0":[14,0,0,8,0,2,6,4],
+"oss-stream-control_8h.html#aaa27f3b87a4fe556b15562ebef9ac871":[14,0,0,8,0,2,6,12],
 "oss-stream-control_8h.html#aab89f2da6ff2dab5c88f5acc42214510":[14,0,0,8,0,2,6,5],
 "oss-stream-control_8h.html#ab02a0fb1fce6f057bd55331d54391f9f":[14,0,0,8,0,2,6,2],
 "oss-stream-control_8h.html#ac839c5467b65a31f0923ed9c76588363":[14,0,0,8,0,2,6,9],
@@ -246,8 +249,5 @@ var NAVTREEINDEX144 =
 "panel-applet-frame_8c.html#a115eb986866b4424e9143567d902f816":[14,0,0,22,2,23,0],
 "panel-applet-frame_8c.html#a1498075aab7d6a9e0826bfefbe554600":[14,0,0,22,2,23,20],
 "panel-applet-frame_8c.html#a1a52e95e0e6bc173c7d284a073e6440b":[14,0,0,22,2,23,8],
-"panel-applet-frame_8c.html#a3db8b9a8cf035360afd44721a131e4e4":[14,0,0,22,2,23,9],
-"panel-applet-frame_8c.html#a3dfb59395a7a3e9404babe8040af9aba":[14,0,0,22,2,23,14],
-"panel-applet-frame_8c.html#a4002882d8c2bcaab252237ef9c2999ec":[14,0,0,22,2,23,2],
-"panel-applet-frame_8c.html#a46fe9c7d935c547744ccb4f5e07f6fc4":[14,0,0,22,2,23,11]
+"panel-applet-frame_8c.html#a3db8b9a8cf035360afd44721a131e4e4":[14,0,0,22,2,23,9]
 };

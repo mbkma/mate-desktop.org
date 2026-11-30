@@ -1,5 +1,7 @@
 var NAVTREEINDEX184 =
 {
+"struct__AlsaStreamClass.html":[13,0,8],
+"struct__AlsaStreamClass.html#a73dc7f67363656b2ea3db2d7fe5accc5":[13,0,8,0],
 "struct__AlsaStreamControl.html":[13,0,9],
 "struct__AlsaStreamControl.html#a40f74d763f8a4f81bf704162a823309a":[13,0,9,1],
 "struct__AlsaStreamControl.html#a869b658d1260c1ffa763d773d49b87f4":[13,0,9,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX184 =
 "struct__CactMenubarPrivate.html#a08605a6f3ab5f5da249459b299ce9067":[13,0,45,0],
 "struct__CactMenubarPrivate.html#a094d2d3855d49ca2c18274da848a02c1":[13,0,45,1],
 "struct__CactMenubarPrivate.html#a12c9977a78a3f83f746915451a03b360":[13,0,45,26],
-"struct__CactMenubarPrivate.html#a18cd836988d5583340043946121d7e53":[13,0,45,12],
-"struct__CactMenubarPrivate.html#a1b698d39046555cc1f7e57e654e83a51":[13,0,45,5],
-"struct__CactMenubarPrivate.html#a261979a4232d77d2e0ac8f7e07c45a4e":[13,0,45,11]
+"struct__CactMenubarPrivate.html#a18cd836988d5583340043946121d7e53":[13,0,45,12]
 };

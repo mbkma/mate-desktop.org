@@ -1,5 +1,7 @@
 var NAVTREEINDEX216 =
 {
+"time-zones_8h.html#a74b9976953abf21c15c88e0e10c3dc9e":[14,0,0,14,0,11,0,9,290],
+"time-zones_8h.html#a74cb9f3620489ef129cbc8fa01b85da8":[14,0,0,14,0,11,0,9,399],
 "time-zones_8h.html#a74eaca5d9fe3ae9e1394a3b9e65e9ebe":[14,0,0,14,0,11,0,9,247],
 "time-zones_8h.html#a75487dbfd0a76022eaeba1b21a9dd044":[14,0,0,14,0,11,0,9,287],
 "time-zones_8h.html#a7595a3365c6b832123060431638057f8":[14,0,0,14,0,11,0,9,391],
@@ -247,7 +249,5 @@ var NAVTREEINDEX216 =
 "timezone-menu_8h.html#a247fd20c33332853f0c52cd579c73b1a":[14,0,0,10,0,17,11],
 "timezone-menu_8h.html#a25388fd3ff978f936ac28eb869f0eb97":[14,0,0,10,0,17,5],
 "timezone-menu_8h.html#a31978fcbd17352e244ea9012b439e98f":[14,0,0,10,0,17,3],
-"timezone-menu_8h.html#a40f0484895d6e38168bbabaecce2e8c2":[14,0,0,10,0,17,6],
-"timezone-menu_8h.html#a637b1ad2a05db4fd71e624cf0354e98e":[14,0,0,10,0,17,10],
-"timezone-menu_8h.html#a8c9ba9e18bc74359f3b082c56e5cc22a":[14,0,0,10,0,17,7]
+"timezone-menu_8h.html#a40f0484895d6e38168bbabaecce2e8c2":[14,0,0,10,0,17,6]
 };

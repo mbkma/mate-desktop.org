@@ -1,5 +1,8 @@
 var NAVTREEINDEX74 =
 {
+"fr-window_8h.html#aa9076313b9b3286b8a089c6f47774518":[14,0,0,5,1,90,90],
+"fr-window_8h.html#aab2be31fc2b83073fdbf5447ecc8079f":[14,0,0,5,1,90,29],
+"fr-window_8h.html#aab88a3af0e8c042e94299f53d949cca9":[14,0,0,5,1,90,16],
 "fr-window_8h.html#aac5785dd99fce3cc447e49f11794b12f":[14,0,0,5,1,90,85],
 "fr-window_8h.html#ab17efe77e1fd09696cca0e54aca04404":[14,0,0,5,1,90,24],
 "fr-window_8h.html#ab53d4ec1c860f26080f671b59394e44e":[14,0,0,5,1,90,96],
@@ -246,8 +249,5 @@ var NAVTREEINDEX74 =
 "gd-main-toolbar_8h.html#a9ea90980fa42124de1d960f9fc11042d":[14,0,0,14,1,7,9],
 "gd-main-toolbar_8h.html#ab1aaf999eb9dba5dedca9307b6f027ed":[14,0,0,14,1,7,4],
 "gd-main-toolbar_8h.html#ac16d3e79e50e282423fe5f9db0673aca":[14,0,0,14,1,7,8],
-"gd-main-toolbar_8h.html#ac897525bda62e8394b3ee68675976ddb":[14,0,0,14,1,7,3],
-"gd-main-toolbar_8h.html#ad8915721dd2b33c958bed1ea4f59e462":[14,0,0,14,1,7,15],
-"gd-main-toolbar_8h.html#ae32cc3ed797f863c182664d45e5a995a":[14,0,0,14,1,7,21],
-"gd-main-toolbar_8h.html#ae4bdd72300f4511a9736f549d6cacdad":[14,0,0,14,1,7,16]
+"gd-main-toolbar_8h.html#ac897525bda62e8394b3ee68675976ddb":[14,0,0,14,1,7,3]
 };

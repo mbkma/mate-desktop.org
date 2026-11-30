@@ -1,5 +1,7 @@
 var NAVTREEINDEX179 =
 {
+"structMateRRConfig.html#aa27d7d5617dc6ebaf28e834221245258":[13,0,1421,0],
+"structMateRRConfig.html#ac9dabdfb8c3161db1ebad6f157cc57dd":[13,0,1421,1],
 "structMateRRConfigClass.html":[13,0,1422],
 "structMateRRConfigClass.html#a2fcc3d71bc1f173450d7699ca062a457":[13,0,1422,0],
 "structMateRRConfigPrivate.html":[13,0,1423],
@@ -247,7 +249,5 @@ var NAVTREEINDEX179 =
 "structMonitorInfo.html#aa49b3101e10e08472b5bab6d03c4aa78":[13,0,1473,38],
 "structMonitorInfo.html#aab7b10fe8a13b89706bab0b82332e85d":[13,0,1473,1],
 "structMonitorInfo.html#ab0a9134879d0f6d871fbafccf1b1cebf":[13,0,1473,13],
-"structMonitorInfo.html#ab1646d482bdfeb33cfb08b2573d09875":[13,0,1473,42],
-"structMonitorInfo.html#abc6d5f5f1209523435b4d686b18d8d5a":[13,0,1473,25],
-"structMonitorInfo.html#ac1d935eceed8cac7ab3a4f07f80d4323":[13,0,1473,44]
+"structMonitorInfo.html#ab1646d482bdfeb33cfb08b2573d09875":[13,0,1473,42]
 };

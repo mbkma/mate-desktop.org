@@ -1,5 +1,8 @@
 var NAVTREEINDEX52 =
 {
+"eom-properties-dialog_8h.html#a41e0dd36f4ac7dab2b0d29e24cc21fc1":[14,0,0,6,3,55,4],
+"eom-properties-dialog_8h.html#a4e2ad4c97144c0059f8091cefb0241a9":[14,0,0,6,3,55,6],
+"eom-properties-dialog_8h.html#a4ef2fabb994f6d578ffd3a6e691dd49a":[14,0,0,6,3,55,9],
 "eom-properties-dialog_8h.html#a59c0ed4d2b8ab2ecb44aee5c96b27b1a":[14,0,0,6,3,55,5],
 "eom-properties-dialog_8h.html#a6c5babbefcad6552e8536a2b7d9ac908":[14,0,0,6,3,55,3],
 "eom-properties-dialog_8h.html#a7acddfb7a0db12425d67e1be99a12f7d":[14,0,0,6,3,55,15],
@@ -246,8 +249,5 @@ var NAVTREEINDEX52 =
 "eom-thumb-view_8h.html#a2d18ea9c5aff75a69e46fdfb94e0f175":[14,0,0,6,3,69,20],
 "eom-thumb-view_8h.html#a4ce622c6b580a15f6464da698762a35f":[14,0,0,6,3,69,21],
 "eom-thumb-view_8h.html#a530e213c81deb00096708ec5388be5c5":[14,0,0,6,3,69,8],
-"eom-thumb-view_8h.html#a53a5c7cd8a009fef127c746b614b3aa3":[14,0,0,6,3,69,10],
-"eom-thumb-view_8h.html#a5879ef4646a3a11fc5b4e31beb0f2bdf":[14,0,0,6,3,69,5],
-"eom-thumb-view_8h.html#a5f59d6dc48d748f8206e57d61085c839":[14,0,0,6,3,69,16],
-"eom-thumb-view_8h.html#a619788a1a99d18b061ddabfe11047d6c":[14,0,0,6,3,69,4]
+"eom-thumb-view_8h.html#a53a5c7cd8a009fef127c746b614b3aa3":[14,0,0,6,3,69,10]
 };

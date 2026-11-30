@@ -1,5 +1,8 @@
 var NAVTREEINDEX155 =
 {
+"pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732ba64831157588d37a53477ecff23a527c7":[14,0,0,34,0,1,8,22,4],
+"pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732ba9f34d7a0584a7813ee4ec44fde3b6606":[14,0,0,34,0,1,8,22,1],
+"pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732baabeb64f88b9949fcc753a7709adead85":[14,0,0,34,0,1,8,22,0],
 "pluma-file-browser-store_8h.html#af4a9dc8d8c75b42cd552438258224e26":[14,0,0,34,0,1,8,38],
 "pluma-file-browser-store_8h.html#af8d66f21f43e7be62c95fe87a24cfb68":[14,0,0,34,0,1,8,37],
 "pluma-file-browser-store_8h.html#af9d61c1b6fda31bce75bb3b203139a68":[14,0,0,34,0,1,8,26],
@@ -246,8 +249,5 @@ var NAVTREEINDEX155 =
 "pluma-message-bus_8h.html#a58247094f1d528cc0ada2ee74731848d":[14,0,0,34,1,50,5],
 "pluma-message-bus_8h.html#a6128161c76582d2b622d11b89e232bed":[14,0,0,34,1,50,28],
 "pluma-message-bus_8h.html#a660b9fd7e4ec4ab66e1dd6af23d5120f":[14,0,0,34,1,50,26],
-"pluma-message-bus_8h.html#a77c339746f82c37a3afe72d994a15b53":[14,0,0,34,1,50,8],
-"pluma-message-bus_8h.html#a7e38d7bf21d1398afbe93022379c74ac":[14,0,0,34,1,50,10],
-"pluma-message-bus_8h.html#a8d0c053b45b9348f9c7736123e3cbb23":[14,0,0,34,1,50,15],
-"pluma-message-bus_8h.html#a9bd0c4ab7b01375526de92a3797d4d4a":[14,0,0,34,1,50,22]
+"pluma-message-bus_8h.html#a77c339746f82c37a3afe72d994a15b53":[14,0,0,34,1,50,8]
 };

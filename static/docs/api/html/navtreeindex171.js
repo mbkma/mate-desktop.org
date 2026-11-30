@@ -1,5 +1,7 @@
 var NAVTREEINDEX171 =
 {
+"structAlsaControlData.html#ae2eb1d61e203e62b25a19a6fd99ead35":[13,0,1003,1],
+"structAlsaControlInfo.html":[13,0,1004],
 "structAlsaControlInfo.html#a2a310142b7defe8f89e69d71a2451e88":[13,0,1004,4],
 "structAlsaControlInfo.html#a4d7d97276b01b2df628475543eaf68e0":[13,0,1004,0],
 "structAlsaControlInfo.html#a6484d26c68d2dfa0d80b72e524cdb6f4":[13,0,1004,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX171 =
 "structCactIBasenamesTabInterface.html#a45470230ad9cb59a5c150fb62f4218ba":[13,0,1053,0],
 "structCactICapabilitiesTabInterface.html":[13,0,1054],
 "structCactICapabilitiesTabInterface.html#af3466639d52873a5d14c3789126e4a7d":[13,0,1054,1],
-"structCactICapabilitiesTabInterface.html#af901b203e5bf83d996e6daebedf055f1":[13,0,1054,0],
-"structCactICommandTabInterface.html":[13,0,1055],
-"structCactICommandTabInterface.html#ade7cd8737a3c093f0facb8e83636da39":[13,0,1055,0]
+"structCactICapabilitiesTabInterface.html#af901b203e5bf83d996e6daebedf055f1":[13,0,1054,0]
 };

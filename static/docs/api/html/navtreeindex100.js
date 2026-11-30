@@ -1,5 +1,8 @@
 var NAVTREEINDEX100 =
 {
+"mate-client_8h.html#a8cb7b3327b5831012708158d221258a9":[14,0,0,9,2,13,3],
+"mate-client_8h.html#a929e7a2666ceee2f9d045e6b79e05787":[14,0,0,9,2,13,12],
+"mate-client_8h.html#a961d527f5ad12dce625e808577b34c88":[14,0,0,9,2,13,54],
 "mate-client_8h.html#a9cb32d3c208853ae1c724854e167f503":[14,0,0,9,2,13,43],
 "mate-client_8h.html#a9d32c205660595ccc746625bcd264095":[14,0,0,9,2,13,39],
 "mate-client_8h.html#aa943a5284d2c78b0a8c41f1febe83b58":[14,0,0,9,2,13,24],
@@ -246,8 +249,5 @@ var NAVTREEINDEX100 =
 "mate-control-center_2capplets_2keybindings_2eggaccelerators_8h.html#a94da4777c4befa64192ea0bbeaa83747ae83558af3b0b21e2d69d22f35d152f03":[14,0,0,14,0,6,1,0,13],
 "mate-control-center_2capplets_2keybindings_2eggaccelerators_8h.html#a94da4777c4befa64192ea0bbeaa83747aedbd26b3debcb24b2ad251d7926fc259":[14,0,0,14,0,6,1,0,10],
 "mate-control-center_2capplets_2keybindings_2eggaccelerators_8h.html#aef5ddd82f23b1e091a1231750d98f12e":[14,0,0,14,0,6,1,4],
-"mate-control-center_2capplets_2keybindings_2eggaccelerators_8h_source.html":[14,0,0,14,0,6,1],
-"mate-control-center_2capplets_2mouse_2msd-input-helper_8c.html":[14,0,0,14,0,8,1],
-"mate-control-center_2capplets_2mouse_2msd-input-helper_8c.html#a0af9125ab3497e31be33e21d7983b4ae":[14,0,0,14,0,8,1,2],
-"mate-control-center_2capplets_2mouse_2msd-input-helper_8c.html#a11f4bb27df71f36e62f5b47c4303ba92":[14,0,0,14,0,8,1,4]
+"mate-control-center_2capplets_2keybindings_2eggaccelerators_8h_source.html":[14,0,0,14,0,6,1]
 };

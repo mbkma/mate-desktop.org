@@ -1,5 +1,8 @@
 var NAVTREEINDEX35 =
 {
+"core_8h.html#a1b572668f73ddd0b8d6f3b66e8f7fad7af9ad62eaf07956e20425560b3c48d08c":[14,0,0,11,0,2,4,0,7],
+"core_8h.html#a1b572668f73ddd0b8d6f3b66e8f7fad7afc62d0c49f421e0ade8e8008160cf943":[14,0,0,11,0,2,4,0,12],
+"core_8h.html#a1d648cf8443403a6c0b07d82f3aabd64":[14,0,0,11,0,2,4,22],
 "core_8h.html#a1efbed9bbbff0ab470bfaa1eb8d31779":[14,0,0,11,0,2,4,32],
 "core_8h.html#a264bc3f531854060ea62bf7dc4fef4bf":[14,0,0,11,0,2,4,27],
 "core_8h.html#a3371947209a3fe56959e76f36dd739f6":[14,0,0,11,0,2,4,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX35 =
 "cpufreq-selector-service_8h.html#aa2d66191de6a4eea8d0d6febda69250e":[14,0,0,12,4,0,0,5,12],
 "cpufreq-selector-service_8h.html#aa9b0e1669e6de089d1523b9c9a5f1fcc":[14,0,0,12,4,0,0,5,17],
 "cpufreq-selector-service_8h.html#ab42ad928a971ff9cd4d0685033cf44a1":[14,0,0,12,4,0,0,5,4],
-"cpufreq-selector-service_8h.html#ab93937c97300dac46cc4699b5df213d6":[14,0,0,12,4,0,0,5,6],
-"cpufreq-selector-service_8h.html#abc82b0e6b5bec639031288150f01d40e":[14,0,0,12,4,0,0,5,5],
-"cpufreq-selector-service_8h.html#abeb08e0c2e07c56b1c4337b827e45dec":[14,0,0,12,4,0,0,5,8],
-"cpufreq-selector-service_8h.html#ae63b36a45f7ca8585ff9b877238ca1e8":[14,0,0,12,4,0,0,5,11]
+"cpufreq-selector-service_8h.html#ab93937c97300dac46cc4699b5df213d6":[14,0,0,12,4,0,0,5,6]
 };

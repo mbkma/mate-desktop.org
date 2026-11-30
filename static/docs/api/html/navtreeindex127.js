@@ -1,5 +1,8 @@
 var NAVTREEINDEX127 =
 {
+"msd-dummy-manager_8h.html#aa053a651933ae432061c8f3b3daf8dd6":[14,0,0,28,1,6,1,8],
+"msd-dummy-manager_8h.html#ab13d76caf3098869a938469a2cfc48d7":[14,0,0,28,1,6,1,7],
+"msd-dummy-manager_8h_source.html":[14,0,0,28,1,6,1],
 "msd-dummy-plugin_8c.html":[14,0,0,28,1,6,2],
 "msd-dummy-plugin_8c_source.html":[14,0,0,28,1,6,2],
 "msd-dummy-plugin_8h.html":[14,0,0,28,1,6,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX127 =
 "msd-media-keys-window_8c.html#a0c30b5925286182962ef014d21b028c4":[14,0,0,28,1,10,5,0],
 "msd-media-keys-window_8c.html#a1ef65d2415b835eddc4dd8893b8022e7":[14,0,0,28,1,10,5,6],
 "msd-media-keys-window_8c.html#a3d3cabbe0b40fd460178048aca9df92d":[14,0,0,28,1,10,5,5],
-"msd-media-keys-window_8c.html#a623c342c40d11a430e402eadcaee43ed":[14,0,0,28,1,10,5,4],
-"msd-media-keys-window_8c.html#a6f4abf19ea8a6fe851b99ed26faf6571":[14,0,0,28,1,10,5,1],
-"msd-media-keys-window_8c.html#a88895db538f8be3d9c6c67335d0d56ad":[14,0,0,28,1,10,5,2],
-"msd-media-keys-window_8c.html#a9813f4790739946ef3a4ef35e3891b10":[14,0,0,28,1,10,5,3]
+"msd-media-keys-window_8c.html#a623c342c40d11a430e402eadcaee43ed":[14,0,0,28,1,10,5,4]
 };

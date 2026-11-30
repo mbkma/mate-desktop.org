@@ -1,5 +1,8 @@
 var NAVTREEINDEX115 =
 {
+"mate-uidefs_8h.html#a5366a33b4eea4ffad5543645e6e4ac4a":[14,0,0,9,2,83,23],
+"mate-uidefs_8h.html#a53e5ae9a7cd93e4c3aed41e47df2a179":[14,0,0,9,2,83,35],
+"mate-uidefs_8h.html#a559f37bf2e07f50e82378f163f55e23c":[14,0,0,9,2,83,2],
 "mate-uidefs_8h.html#a56db3c56a3c2902c6a89fc8053a21d16":[14,0,0,9,2,83,33],
 "mate-uidefs_8h.html#a57d6106ffe833c2b926f2bc135e5dfe6":[14,0,0,9,2,83,14],
 "mate-uidefs_8h.html#a5c35ddc276a09b626c955245fd2d38b4":[14,0,0,9,2,83,44],
@@ -246,8 +249,5 @@ var NAVTREEINDEX115 =
 "matekbd-indicator-config_8c.html#ac69a956ea17152d282639ed34f1cf7fc":[14,0,0,7,0,3,7],
 "matekbd-indicator-config_8c.html#ac944925e538e866357d89ba192069fe9":[14,0,0,7,0,3,12],
 "matekbd-indicator-config_8c.html#ace0504c3a8091b1ea7f6a720a2792dde":[14,0,0,7,0,3,4],
-"matekbd-indicator-config_8c_source.html":[14,0,0,7,0,3],
-"matekbd-indicator-config_8h.html":[14,0,0,7,0,4],
-"matekbd-indicator-config_8h.html#a1c55f62c5c48bb54f7e122ce482d2232":[14,0,0,7,0,4,9],
-"matekbd-indicator-config_8h.html#a1e2fbb150afbb700b971866742c99c04":[14,0,0,7,0,4,2]
+"matekbd-indicator-config_8c_source.html":[14,0,0,7,0,3]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX165 =
 {
+"pulse-port_8h.html#af99ce8e25d94353480fbd005f8d96007":[14,0,0,8,0,3,22,6],
+"pulse-port_8h_source.html":[14,0,0,8,0,3,22],
 "pulse-sink-control_8c.html":[14,0,0,8,0,3,23],
 "pulse-sink-control_8c.html#a50b811a41ddbbcf5ef6875fab56ee40d":[14,0,0,8,0,3,23,0],
 "pulse-sink-control_8c.html#a6b2c5b2b53f459ab8b010b7304104932":[14,0,0,8,0,3,23,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX165 =
 "rfkill-glib_8c.html#a0397bc9d8d9754c690759b2cfe7ecbbd":[14,0,0,28,1,13,4,5],
 "rfkill-glib_8c.html#a20dec182e88b5a08ac646e8887b96646":[14,0,0,28,1,13,4,3],
 "rfkill-glib_8c.html#a2122354238f4d313fd82d08d652e9edf":[14,0,0,28,1,13,4,0],
-"rfkill-glib_8c.html#a4a4b630adddb7dbc4eae3abe2526d492":[14,0,0,28,1,13,4,2],
-"rfkill-glib_8c.html#a7b4638c62dca06fd8d30a43bc456869e":[14,0,0,28,1,13,4,4],
-"rfkill-glib_8c.html#a9c439ee42635b22bfe99f63f951f3ecb":[14,0,0,28,1,13,4,1]
+"rfkill-glib_8c.html#a4a4b630adddb7dbc4eae3abe2526d492":[14,0,0,28,1,13,4,2]
 };

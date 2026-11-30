@@ -1,5 +1,8 @@
 var NAVTREEINDEX156 =
 {
+"pluma-message-bus_8h.html#a7e38d7bf21d1398afbe93022379c74ac":[14,0,0,34,1,50,10],
+"pluma-message-bus_8h.html#a8d0c053b45b9348f9c7736123e3cbb23":[14,0,0,34,1,50,15],
+"pluma-message-bus_8h.html#a9bd0c4ab7b01375526de92a3797d4d4a":[14,0,0,34,1,50,22],
 "pluma-message-bus_8h.html#aa49e1678c5a342828a48e9b197bb78bc":[14,0,0,34,1,50,19],
 "pluma-message-bus_8h.html#aa5a366188ada9f4ea335dcd0dbeed449":[14,0,0,34,1,50,30],
 "pluma-message-bus_8h.html#ab7199a85f5c016bbb0c140df310bf456":[14,0,0,34,1,50,25],
@@ -96,13 +99,12 @@ var NAVTREEINDEX156 =
 "pluma-message_8h.html#aff2f36ee82e3569c84bcca02f2308aea":[14,0,0,34,1,54,5],
 "pluma-message_8h_source.html":[14,0,0,34,1,54],
 "pluma-metadata-manager_8c.html":[14,0,0,34,1,55],
-"pluma-metadata-manager_8c.html#a0f4ef953fcf023c77050b9adb66b7199":[14,0,0,34,1,55,5],
+"pluma-metadata-manager_8c.html#a0f4ef953fcf023c77050b9adb66b7199":[14,0,0,34,1,55,4],
 "pluma-metadata-manager_8c.html#a1b40ceb455086d9cdb68ed3d3bf2775f":[14,0,0,34,1,55,0],
-"pluma-metadata-manager_8c.html#a3651288fd85ee13af3aa62b33b539ad5":[14,0,0,34,1,55,4],
-"pluma-metadata-manager_8c.html#a5707225f765c731476a72a2142e42e46":[14,0,0,34,1,55,6],
-"pluma-metadata-manager_8c.html#a7e63224543065780581f4b5289bb67a5":[14,0,0,34,1,55,2],
+"pluma-metadata-manager_8c.html#a3651288fd85ee13af3aa62b33b539ad5":[14,0,0,34,1,55,3],
+"pluma-metadata-manager_8c.html#a5707225f765c731476a72a2142e42e46":[14,0,0,34,1,55,5],
 "pluma-metadata-manager_8c.html#a9144c77d647d03267e8a46cc57ee3543":[14,0,0,34,1,55,1],
-"pluma-metadata-manager_8c.html#afa25734f152d3ddfb9108a6279f30ebe":[14,0,0,34,1,55,3],
+"pluma-metadata-manager_8c.html#afa25734f152d3ddfb9108a6279f30ebe":[14,0,0,34,1,55,2],
 "pluma-metadata-manager_8c_source.html":[14,0,0,34,1,55],
 "pluma-metadata-manager_8h.html":[14,0,0,34,1,56],
 "pluma-metadata-manager_8h.html#a0f4ef953fcf023c77050b9adb66b7199":[14,0,0,34,1,56,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX156 =
 "pluma-preferences-dialog_8c.html#a118400044bd01161be5947550d411160":[14,0,0,34,1,0,4,1],
 "pluma-preferences-dialog_8c.html#a3e561d0eed01c68368e4c1f8a266ca24":[14,0,0,34,1,0,4,0],
 "pluma-preferences-dialog_8c.html#a3e561d0eed01c68368e4c1f8a266ca24a107432a32d9ebb041c115212855b0ef2":[14,0,0,34,1,0,4,0,2],
-"pluma-preferences-dialog_8c.html#a3e561d0eed01c68368e4c1f8a266ca24a3faa908f866ccff0974ec22f6a4b273b":[14,0,0,34,1,0,4,0,1],
-"pluma-preferences-dialog_8c.html#a3e561d0eed01c68368e4c1f8a266ca24a5054727857c091ce5b33674fe144b23a":[14,0,0,34,1,0,4,0,0],
-"pluma-preferences-dialog_8c_source.html":[14,0,0,34,1,0,4]
+"pluma-preferences-dialog_8c.html#a3e561d0eed01c68368e4c1f8a266ca24a3faa908f866ccff0974ec22f6a4b273b":[14,0,0,34,1,0,4,0,1]
 };

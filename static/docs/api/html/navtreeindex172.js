@@ -1,5 +1,7 @@
 var NAVTREEINDEX172 =
 {
+"structCactICommandTabInterface.html":[13,0,1055],
+"structCactICommandTabInterface.html#ade7cd8737a3c093f0facb8e83636da39":[13,0,1055,0],
 "structCactICommandTabInterface.html#ae0af0388c04c0bf41adc9a6c7e097217":[13,0,1055,1],
 "structCactIEnvironmentTabInterface.html":[13,0,1058],
 "structCactIEnvironmentTabInterface.html#a61325327b0a1a1cc71fbc48b55e8d8c1":[13,0,1058,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX172 =
 "structCajaFileChangesQueuePosition.html#afa73fed06fe92121d513db3cea5bdb1a":[13,0,1118,1],
 "structCajaFileClass.html":[13,0,1119],
 "structCajaFileClass.html#a014ff0fa0b96a23234f61c4f0b46a7b1":[13,0,1119,13],
-"structCajaFileClass.html#a09f0d55293c5b65c04557dacc39dc3d7":[13,0,1119,20],
-"structCajaFileClass.html#a1454860239da092336810ed5bbecca57":[13,0,1119,1],
-"structCajaFileClass.html#a3cf20f68e473fe9a485b35c2ec4d1102":[13,0,1119,3]
+"structCajaFileClass.html#a09f0d55293c5b65c04557dacc39dc3d7":[13,0,1119,20]
 };

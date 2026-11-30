@@ -1,5 +1,8 @@
 var NAVTREEINDEX99 =
 {
+"mate-bg-crossfade_8h.html#a5b6acae9faba8b75bd0aa891763a37d7":[14,0,0,15,0,4,9],
+"mate-bg-crossfade_8h.html#a6593ec38b07c03710965bbc395324ae4":[14,0,0,15,0,4,8],
+"mate-bg-crossfade_8h.html#a685ef91631b34f1a7424c6de852e9f69":[14,0,0,15,0,4,10],
 "mate-bg-crossfade_8h.html#a7ebb36c6786c4f1187a82de43f3b4f47":[14,0,0,15,0,4,2],
 "mate-bg-crossfade_8h.html#a817f3c9e9a5bea19374df582358e5e48":[14,0,0,15,0,4,15],
 "mate-bg-crossfade_8h.html#a8799a4942a9ba7abd33a1f484edcf240":[14,0,0,15,0,4,14],
@@ -246,8 +249,5 @@ var NAVTREEINDEX99 =
 "mate-client_8h.html#a767c3134aec166a03992390df511dd06":[14,0,0,9,2,13,21],
 "mate-client_8h.html#a7ab69f36eba4c8e7bbf218c8213fa8a9":[14,0,0,9,2,13,22],
 "mate-client_8h.html#a819fc51e01c555bc0f1b96e3228a1db6":[14,0,0,9,2,13,5],
-"mate-client_8h.html#a81f14253bd7945788882b729b69a866d":[14,0,0,9,2,13,7],
-"mate-client_8h.html#a8cb7b3327b5831012708158d221258a9":[14,0,0,9,2,13,3],
-"mate-client_8h.html#a929e7a2666ceee2f9d045e6b79e05787":[14,0,0,9,2,13,12],
-"mate-client_8h.html#a961d527f5ad12dce625e808577b34c88":[14,0,0,9,2,13,54]
+"mate-client_8h.html#a81f14253bd7945788882b729b69a866d":[14,0,0,9,2,13,7]
 };

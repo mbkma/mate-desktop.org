@@ -1,5 +1,7 @@
 var NAVTREEINDEX168 =
 {
+"sensors-applet_8h.html#a5989ed19948070f3b19b3954da33efb3a1ee6e694f8ea36c8ed7c0e5c76439b50":[14,0,0,26,2,18,16,0],
+"sensors-applet_8h.html#a5989ed19948070f3b19b3954da33efb3a8b74b891ade5ec17d65734b07cc98ca6":[14,0,0,26,2,18,16,2],
 "sensors-applet_8h.html#a5989ed19948070f3b19b3954da33efb3ab788c882d39407e80b48d2a10786eae7":[14,0,0,26,2,18,16,1],
 "sensors-applet_8h.html#a59b40c5838e0a3d2bfbfa64c85d7ca27":[14,0,0,26,2,18,13],
 "sensors-applet_8h.html#a59b40c5838e0a3d2bfbfa64c85d7ca27a0d00b7f853635a8fca088e0e8b6f53c9":[14,0,0,26,2,18,13,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX168 =
 "smooth__refresh_8h.html":[14,0,0,29,0,48],
 "smooth__refresh_8h_source.html":[14,0,0,29,0,48],
 "smu-sys-plugin_8c.html":[14,0,0,26,1,13,0],
-"smu-sys-plugin_8c.html#a39cb9803524b6f3b783344b2f89867b4":[14,0,0,26,1,13,0,2],
-"smu-sys-plugin_8c.html#a39cbbe29c19e2f03e5e40150e74c3612":[14,0,0,26,1,13,0,8],
-"smu-sys-plugin_8c.html#a518a948fad0da56bbd43769142e567f6":[14,0,0,26,1,13,0,5]
+"smu-sys-plugin_8c.html#a39cb9803524b6f3b783344b2f89867b4":[14,0,0,26,1,13,0,2]
 };

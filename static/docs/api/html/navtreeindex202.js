@@ -1,5 +1,7 @@
 var NAVTREEINDEX202 =
 {
+"struct__NaHostInterface.html#a0bf7a4ccbfde09a4ca2a2dae07e07e07":[13,0,750,1],
+"struct__NaHostInterface.html#a4908b1da24736cbf75bc13cc316cc0c9":[13,0,750,0],
 "struct__NaHostInterface.html#aa025191bf434e12c0fe25b2fe2d44e37":[13,0,750,2],
 "struct__NaItemInterface.html":[13,0,751],
 "struct__NaItemInterface.html#a4f74de4a68951af0afed62c043d1362a":[13,0,751,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX202 =
 "struct__PlumaCloseConfirmationDialog.html#a8fc2346f9bd724f6b33575e0c44661b8":[13,0,809,1],
 "struct__PlumaCloseConfirmationDialogClass.html":[13,0,810],
 "struct__PlumaCloseConfirmationDialogClass.html#a881e92fc22efd22716543192decce1aa":[13,0,810,0],
-"struct__PlumaDocInfoPlugin.html":[13,0,811],
-"struct__PlumaDocInfoPlugin.html#ae4cc3bda64614571b41c465c773e9444":[13,0,811,1],
-"struct__PlumaDocInfoPlugin.html#ae74ea25a4d901bedcf2e73b9efc7e4e0":[13,0,811,0]
+"struct__PlumaDocInfoPlugin.html":[13,0,811]
 };

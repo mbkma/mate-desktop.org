@@ -1,5 +1,8 @@
 var NAVTREEINDEX80 =
 {
+"gpm-brightness_8h.html#ab64c583124ce7045ddef837e03201513":[14,0,0,24,1,18,6],
+"gpm-brightness_8h.html#ab8728f88b8b07d11d9288a1bb3da915f":[14,0,0,24,1,18,16],
+"gpm-brightness_8h.html#abbda72094365c265cca1c740b757308e":[14,0,0,24,1,18,10],
 "gpm-brightness_8h.html#abf6f62d81095f323b0c95d27a70518ee":[14,0,0,24,1,18,13],
 "gpm-brightness_8h.html#aca3298a14242475cfd799bc828f4fc0b":[14,0,0,24,1,18,5],
 "gpm-brightness_8h_source.html":[14,0,0,24,1,18],
@@ -246,8 +249,5 @@ var NAVTREEINDEX80 =
 "gpm-load_8h.html#a74095895f8d1773726e363f011ac167b":[14,0,0,24,1,37,3],
 "gpm-load_8h.html#a9fd1d4542233516dcea024451bf1c347":[14,0,0,24,1,37,9],
 "gpm-load_8h.html#aac5d0774d721b1ed92f885497d06f775":[14,0,0,24,1,37,7],
-"gpm-load_8h.html#acd3e4fd776bb04134361d57d9a137c2f":[14,0,0,24,1,37,10],
-"gpm-load_8h.html#ad510da2f1be932988ddd5af100d5270e":[14,0,0,24,1,37,8],
-"gpm-load_8h.html#ae6f6eb76be82d7d8e8d95b9b59147ce4":[14,0,0,24,1,37,6],
-"gpm-load_8h.html#af3d02ecbb4e6b77fe97072d4215693fb":[14,0,0,24,1,37,5]
+"gpm-load_8h.html#acd3e4fd776bb04134361d57d9a137c2f":[14,0,0,24,1,37,10]
 };

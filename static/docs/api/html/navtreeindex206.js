@@ -1,5 +1,7 @@
 var NAVTREEINDEX206 =
 {
+"struct__XSettingsBuffer.html":[13,0,997],
+"struct__XSettingsBuffer.html#ac6c635c2ba70162d208a5ffc5e19faa5":[13,0,997,3],
 "struct__XSettingsBuffer.html#ac868abb897a1d4eccf205e16a893186d":[13,0,997,1],
 "struct__XSettingsBuffer.html#ad427a66c3c8e01fd2c328bbcb3cd3b1a":[13,0,997,0],
 "struct__XSettingsBuffer.html#aeca37275ce72f7cbef6bd4b3a882552a":[13,0,997,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX206 =
 "structparse__node.html#ab9a24e48447a6cbbe34cdb8ff364578b":[13,0,1623,2],
 "structparse__node.html#abf50c2b0dbe9fb65b7707b02724358c2":[13,0,1623,3],
 "structparser__state.html":[13,0,1624],
-"structparser__state.html#a02acfdd8e314b0589b1300556a0dc4fc":[13,0,1624,5],
-"structparser__state.html#a0895443a1813b01954ca039f6d97d2b2":[13,0,1624,1],
-"structparser__state.html#a3768b5d3ebaec1513ab00b69335f8e10":[13,0,1624,12]
+"structparser__state.html#a02acfdd8e314b0589b1300556a0dc4fc":[13,0,1624,5]
 };

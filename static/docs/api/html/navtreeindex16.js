@@ -1,5 +1,8 @@
 var NAVTREEINDEX16 =
 {
+"caja-dnd_8h.html#a94c2927db7f48014ac6de43b7df1dbe1":[14,0,0,1,2,40,33],
+"caja-dnd_8h.html#aa0c40b39b82d63ff722b0e090429d5b2":[14,0,0,1,2,40,35],
+"caja-dnd_8h.html#aa84191ec09c1007ea03a3fe9e79454cf":[14,0,0,1,2,40,38],
 "caja-dnd_8h.html#ab43007de521264713285704a3e00d4fb":[14,0,0,1,2,40,10],
 "caja-dnd_8h.html#ab6452d8142af26668d0c5dc5f8ce8813":[14,0,0,1,2,40,16],
 "caja-dnd_8h.html#ab6452d8142af26668d0c5dc5f8ce8813a24840a036da8a92dcc19c603316854ce":[14,0,0,1,2,40,16,10],
@@ -246,8 +249,5 @@ var NAVTREEINDEX16 =
 "caja-file-conflict-dialog_8c_source.html":[14,0,0,1,2,50],
 "caja-file-conflict-dialog_8h.html":[14,0,0,1,2,51],
 "caja-file-conflict-dialog_8h.html#a11fea24ea23df7d167931a0732b9b04d":[14,0,0,1,2,51,10],
-"caja-file-conflict-dialog_8h.html#a1f8f96a8ea20e713d12b428328a26f4f":[14,0,0,1,2,51,6],
-"caja-file-conflict-dialog_8h.html#a52b9ce1fcbdbbcc962044b5a8c324ecf":[14,0,0,1,2,51,14],
-"caja-file-conflict-dialog_8h.html#a61d296258575b64037d08d3d33e5bf71":[14,0,0,1,2,51,7],
-"caja-file-conflict-dialog_8h.html#a65701d0bb16d4a67655b791d467883a0":[14,0,0,1,2,51,11]
+"caja-file-conflict-dialog_8h.html#a1f8f96a8ea20e713d12b428328a26f4f":[14,0,0,1,2,51,6]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX14 =
 {
+"caja-connect-server-dialog_8h.html#a766ce42bd30a18c32a39212b2f7a6049":[14,0,0,1,3,14,2],
+"caja-connect-server-dialog_8h.html#a77afd52248cde589e3378a41c63f52e2":[14,0,0,1,3,14,11],
+"caja-connect-server-dialog_8h.html#a83c5264abcff498ed77e84ad683099bf":[14,0,0,1,3,14,6],
 "caja-connect-server-dialog_8h.html#a8a4eb1a14af78312f8feb7f096bd2d00":[14,0,0,1,3,14,7],
 "caja-connect-server-dialog_8h.html#a909e8bc1201ff5e016f2fbdecccba706":[14,0,0,1,3,14,9],
 "caja-connect-server-dialog_8h.html#aba5827eb995f0aedea6db053b1c76297":[14,0,0,1,3,14,13],
@@ -246,8 +249,5 @@ var NAVTREEINDEX14 =
 "caja-directory-async_8c.html#a80970530279fa5bf836626ae987c335c":[14,0,0,1,2,32,9],
 "caja-directory-async_8c.html#a87adddc6350447d2c9d605f94b73e3dc":[14,0,0,1,2,32,24],
 "caja-directory-async_8c.html#a90e8bc1577f9ed6d5fd22ce83bc7da45":[14,0,0,1,2,32,26],
-"caja-directory-async_8c.html#a977f40212b91904db200c7b018f6bf0d":[14,0,0,1,2,32,7],
-"caja-directory-async_8c.html#a9b6d2736bc4e508e1e2ccc61448f7037":[14,0,0,1,2,32,0],
-"caja-directory-async_8c.html#a9c4eaf6c0906d86c7aabb730fea305fb":[14,0,0,1,2,32,4],
-"caja-directory-async_8c.html#aacda9daece1218429c687ba3304f93de":[14,0,0,1,2,32,22]
+"caja-directory-async_8c.html#a977f40212b91904db200c7b018f6bf0d":[14,0,0,1,2,32,7]
 };

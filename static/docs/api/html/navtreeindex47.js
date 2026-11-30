@@ -1,5 +1,8 @@
 var NAVTREEINDEX47 =
 {
+"egg-desktop-file_8h.html#a30bd35d6af6cf7bd8417b8c8f02c9558a9d4bd514bac01afc19309363f1974251":[14,0,0,2,0,1,91,23,4],
+"egg-desktop-file_8h.html#a30bd35d6af6cf7bd8417b8c8f02c9558a9db55a6ecaa50edc44d8ad3a36f16bc8":[14,0,0,2,0,1,91,23,8],
+"egg-desktop-file_8h.html#a30bd35d6af6cf7bd8417b8c8f02c9558abc43bf23741c8ceade7197f596f08d34":[14,0,0,2,0,1,91,23,1],
 "egg-desktop-file_8h.html#a30bd35d6af6cf7bd8417b8c8f02c9558af08a2880c025cdfaadad82319608b3b1":[14,0,0,2,0,1,91,23,11],
 "egg-desktop-file_8h.html#a30bd35d6af6cf7bd8417b8c8f02c9558afc584bbe1fb6c6b85d345ac034fe2d69":[14,0,0,2,0,1,91,23,7],
 "egg-desktop-file_8h.html#a3875938eea7e890b5fb1afd9a1a8ee2b":[14,0,0,2,0,1,91,11],
@@ -246,8 +249,5 @@ var NAVTREEINDEX47 =
 "eggcellrendererkeys_8c_source.html":[14,0,0,14,0,6,2],
 "eggcellrendererkeys_8h.html":[14,0,0,14,0,6,3],
 "eggcellrendererkeys_8h.html#a0940e1eb7e86d540b6a129da8066afbf":[14,0,0,14,0,6,3,2],
-"eggcellrendererkeys_8h.html#a0e003fca902dcc0f66244a185719cd46":[14,0,0,14,0,6,3,9],
-"eggcellrendererkeys_8h.html#a1a5b54c4180b7a108841a8c2cfde9ded":[14,0,0,14,0,6,3,14],
-"eggcellrendererkeys_8h.html#a1be52f20025c7c18b9669e59ac8936f7":[14,0,0,14,0,6,3,3],
-"eggcellrendererkeys_8h.html#a25b82a307f114f776dd1a67154f9ec83":[14,0,0,14,0,6,3,11]
+"eggcellrendererkeys_8h.html#a0e003fca902dcc0f66244a185719cd46":[14,0,0,14,0,6,3,9]
 };

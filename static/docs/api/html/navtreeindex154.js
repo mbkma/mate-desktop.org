@@ -1,5 +1,8 @@
 var NAVTREEINDEX154 =
 {
+"pluma-encodings_8c.html#ae6d159792b369cbcc6e37a63f62794c2a3b5d733532ebbddcf5c5b951abe1f695":[14,0,0,34,1,37,0,15],
+"pluma-encodings_8c.html#ae6d159792b369cbcc6e37a63f62794c2a3fe358b7b29f0179b8eea6e6ffeb9881":[14,0,0,34,1,37,0,2],
+"pluma-encodings_8c.html#ae6d159792b369cbcc6e37a63f62794c2a41ab19930d1283ff638b8d76747b31ed":[14,0,0,34,1,37,0,5],
 "pluma-encodings_8c.html#ae6d159792b369cbcc6e37a63f62794c2a4d967e2669ca21e38f1a4591502aaa01":[14,0,0,34,1,37,0,6],
 "pluma-encodings_8c.html#ae6d159792b369cbcc6e37a63f62794c2a4e9913b0f813bc980ae3a628dcda071e":[14,0,0,34,1,37,0,31],
 "pluma-encodings_8c.html#ae6d159792b369cbcc6e37a63f62794c2a5285506ddcb2ff48e9a10f151efc6912":[14,0,0,34,1,37,0,30],
@@ -246,8 +249,5 @@ var NAVTREEINDEX154 =
 "pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732b":[14,0,0,34,0,1,8,22],
 "pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732ba0e90f578152a66de44b9e96837137a4b":[14,0,0,34,0,1,8,22,5],
 "pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732ba2975ea056a43e400cc02bef544fa1d31":[14,0,0,34,0,1,8,22,3],
-"pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732ba4aae5eb229db0ac0406950929a3d74fc":[14,0,0,34,0,1,8,22,2],
-"pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732ba64831157588d37a53477ecff23a527c7":[14,0,0,34,0,1,8,22,4],
-"pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732ba9f34d7a0584a7813ee4ec44fde3b6606":[14,0,0,34,0,1,8,22,1],
-"pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732baabeb64f88b9949fcc753a7709adead85":[14,0,0,34,0,1,8,22,0]
+"pluma-file-browser-store_8h.html#aefb13cfd48f06897abe6a1fb038d732ba4aae5eb229db0ac0406950929a3d74fc":[14,0,0,34,0,1,8,22,2]
 };

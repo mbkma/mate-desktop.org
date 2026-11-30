@@ -1,5 +1,7 @@
 var NAVTREEINDEX195 =
 {
+"struct__GvcBalanceBarClass.html":[13,0,520],
+"struct__GvcBalanceBarClass.html#ab79586c5b918276005c5473fbcb29469":[13,0,520,0],
 "struct__GvcChannelBar.html":[13,0,521],
 "struct__GvcChannelBar.html#a41882cf9dbc64f2527e6774a57324a3b":[13,0,521,0],
 "struct__GvcChannelBar.html#a7e965a7bbc038fe9c75093feca5dbf3b":[13,0,521,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX195 =
 "struct__MateColorPickerClass.html#a22b266cd4fcbf37b8047b25bd28cd295":[13,0,574,3],
 "struct__MateColorPickerClass.html#a4b9327e39deeddfd3da6550c5dd1328a":[13,0,574,2],
 "struct__MateColorPickerClass.html#aac8e0cb209b1453df59cac92cbb19fb0":[13,0,574,1],
-"struct__MateColorPickerClass.html#aeaaf2dc3514cc4a4af38c654064a0da3":[13,0,574,0],
-"struct__MateColorSelection.html":[13,0,575],
-"struct__MateColorSelection.html#a610ebf8dabf04bb429080ff9cc26f476":[13,0,575,0]
+"struct__MateColorPickerClass.html#aeaaf2dc3514cc4a4af38c654064a0da3":[13,0,574,0]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX107 =
 {
+"mate-monitor-info_8h.html#a3105f5b199f979abcb2d50248c961473a2497f7b3afc9f522b206c199131fe599":[14,0,0,15,0,28,1,0],
+"mate-monitor-info_8h.html#a3105f5b199f979abcb2d50248c961473a8c9a889b904c83ce7b047206b1ac1c8c":[14,0,0,15,0,28,1,3],
+"mate-monitor-info_8h.html#a3105f5b199f979abcb2d50248c961473ab8894c5db51c25d137b2bf96817bc34e":[14,0,0,15,0,28,1,2],
 "mate-monitor-info_8h.html#a3105f5b199f979abcb2d50248c961473ae66fad33ed6fbd9dd17fe07e3382b713":[14,0,0,15,0,28,1,1],
 "mate-monitor-info_8h.html#a5ff8fbafad10904058c6963f66f64fab":[14,0,0,15,0,28,11],
 "mate-monitor-info_8h.html#a6599d23e2ff7fa97afc07a3b63591fde":[14,0,0,15,0,28,12],
@@ -246,8 +249,5 @@ var NAVTREEINDEX107 =
 "mate-notification-daemon_2src_2themes_2standard_2theme_8c.html#a772dbef8dbe671b070d1f2b55da281d5":[14,0,0,21,0,3,3,0,9],
 "mate-notification-daemon_2src_2themes_2standard_2theme_8c.html#a9b04e8b964f62412523058f572272508":[14,0,0,21,0,3,3,0,22],
 "mate-notification-daemon_2src_2themes_2standard_2theme_8c.html#a9d4323cc461c7b073503acdfec9ce472":[14,0,0,21,0,3,3,0,5],
-"mate-notification-daemon_2src_2themes_2standard_2theme_8c.html#aa04bc1c7097ac26666feaf83fa949b8c":[14,0,0,21,0,3,3,0,18],
-"mate-notification-daemon_2src_2themes_2standard_2theme_8c.html#aa910282b5ee7805b89749ea0599c59c4":[14,0,0,21,0,3,3,0,24],
-"mate-notification-daemon_2src_2themes_2standard_2theme_8c.html#ab2218b68da9f0a4adeb107e9724b2405":[14,0,0,21,0,3,3,0,23],
-"mate-notification-daemon_2src_2themes_2standard_2theme_8c.html#ac168ab2baf5c31345cbd38428c976fbf":[14,0,0,21,0,3,3,0,13]
+"mate-notification-daemon_2src_2themes_2standard_2theme_8c.html#aa04bc1c7097ac26666feaf83fa949b8c":[14,0,0,21,0,3,3,0,18]
 };

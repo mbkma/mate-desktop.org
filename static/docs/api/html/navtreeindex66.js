@@ -1,5 +1,8 @@
 var NAVTREEINDEX66 =
 {
+"ev-view_8c.html#abb7abf428b083b1ba823fc281efea770":[14,0,0,0,4,35,31],
+"ev-view_8c.html#abe512525bb472b40103269f290bbcf29":[14,0,0,0,4,35,49],
+"ev-view_8c.html#abe5d5a88fd3890cfe71853f5b9253af7":[14,0,0,0,4,35,68],
 "ev-view_8c.html#abf04da7d40073a3c8c77647aaeaf1c6f":[14,0,0,0,4,35,6],
 "ev-view_8c.html#ac675e02944a882f358ca2d4cddc83959":[14,0,0,0,4,35,47],
 "ev-view_8c.html#ac6da081ef72b7691ed4e6ffd1df3a230":[14,0,0,0,4,35,54],
@@ -246,8 +249,5 @@ var NAVTREEINDEX66 =
 "file-transfer-dialog_8h.html#a6ff9e5d9120e44f1ecd83f555e915ffb":[14,0,0,14,0,3,7,12],
 "file-transfer-dialog_8h.html#a7aa5600785683e07830b885649797c52":[14,0,0,14,0,3,7,4],
 "file-transfer-dialog_8h.html#a7adda967f5aa4b2d0833967b7604eab5":[14,0,0,14,0,3,7,11],
-"file-transfer-dialog_8h.html#a84d3e308bc85deeaa69f6ff252cb52b6":[14,0,0,14,0,3,7,8],
-"file-transfer-dialog_8h.html#a84d3e308bc85deeaa69f6ff252cb52b6a313faea631e48663c4bb023cef15a6cd":[14,0,0,14,0,3,7,8,0],
-"file-transfer-dialog_8h.html#a84d3e308bc85deeaa69f6ff252cb52b6a71aa408c78f10ba804a4b9fdffddd8b2":[14,0,0,14,0,3,7,8,1],
-"file-transfer-dialog_8h.html#aa9cb294d2ca6ebdbc3aea22e296c2deb":[14,0,0,14,0,3,7,5]
+"file-transfer-dialog_8h.html#a84d3e308bc85deeaa69f6ff252cb52b6":[14,0,0,14,0,3,7,8]
 };

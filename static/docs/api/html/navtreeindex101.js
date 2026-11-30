@@ -1,5 +1,8 @@
 var NAVTREEINDEX101 =
 {
+"mate-control-center_2capplets_2mouse_2msd-input-helper_8c.html":[14,0,0,14,0,8,1],
+"mate-control-center_2capplets_2mouse_2msd-input-helper_8c.html#a0af9125ab3497e31be33e21d7983b4ae":[14,0,0,14,0,8,1,2],
+"mate-control-center_2capplets_2mouse_2msd-input-helper_8c.html#a11f4bb27df71f36e62f5b47c4303ba92":[14,0,0,14,0,8,1,4],
 "mate-control-center_2capplets_2mouse_2msd-input-helper_8c.html#a1e5e4593ae5563aaa9721577c5d78594":[14,0,0,14,0,8,1,0],
 "mate-control-center_2capplets_2mouse_2msd-input-helper_8c.html#aa374b8eef911e30808509097886d9e11":[14,0,0,14,0,8,1,5],
 "mate-control-center_2capplets_2mouse_2msd-input-helper_8c.html#addbd9b34db5d9fec73cfa5b7ae59ebdf":[14,0,0,14,0,8,1,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX101 =
 "mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aa4f864b35b5fbd2b9d6c5df6ef2ab92fb":[14,0,0,15,0,14,36,0],
 "mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aa54a2b8154d54654ffe6527ef63c41631":[14,0,0,15,0,14,36,3],
 "mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aa655ae68627eaa0495f79b361689b8a25":[14,0,0,15,0,14,36,5],
-"mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aa679a47d9d46e648808044534afc0f9cd":[14,0,0,15,0,14,36,6],
-"mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aac6ed2ca5577901f51fb7d6fab259563a":[14,0,0,15,0,14,36,7],
-"mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aad62ded251c66b04698407e050813fc6c":[14,0,0,15,0,14,36,4],
-"mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aaf9ed2c2429af8e80ad72b9a66c901259":[14,0,0,15,0,14,36,2]
+"mate-desktop-item_8h.html#a94eb82617eb81522650ecfcb9a745e5aa679a47d9d46e648808044534afc0f9cd":[14,0,0,15,0,14,36,6]
 };

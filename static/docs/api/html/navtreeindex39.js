@@ -1,5 +1,8 @@
 var NAVTREEINDEX39 =
 {
+"display-private_8h.html#ab41342b9d3f21747462f0241e385f2e2a680ab305d9a0f1f668f40575fc1d58a8":[14,0,0,11,0,1,10,23,1],
+"display-private_8h.html#ab41342b9d3f21747462f0241e385f2e2a6828aeb9d5f7fa38891837312888878a":[14,0,0,11,0,1,10,23,5],
+"display-private_8h.html#ab41342b9d3f21747462f0241e385f2e2a85d2e062cf6633632e8a3096851d6849":[14,0,0,11,0,1,10,23,6],
 "display-private_8h.html#ab41342b9d3f21747462f0241e385f2e2aa511d7b7cabdae449c658331e949ddca":[14,0,0,11,0,1,10,23,0],
 "display-private_8h.html#ab41342b9d3f21747462f0241e385f2e2ace8dad832c52303618e118bf09ce8f17":[14,0,0,11,0,1,10,23,7],
 "display-private_8h.html#ab7953acae06f408681a47dcb7cdd6680":[14,0,0,11,0,1,10,40],
@@ -246,8 +249,5 @@ var NAVTREEINDEX39 =
 "dlg-password_8c_source.html":[14,0,0,5,1,20],
 "dlg-password_8h.html":[14,0,0,5,1,21],
 "dlg-password_8h.html#add39a1d6136b307ec8c5ca2f281f4a21":[14,0,0,5,1,21,0],
-"dlg-password_8h_source.html":[14,0,0,5,1,21],
-"dlg-prop_8c.html":[14,0,0,5,1,22],
-"dlg-prop_8c.html#a0f38796090b96c372b23965bd45bab83":[14,0,0,5,1,22,2],
-"dlg-prop_8c.html#a71fbc937faf169dfc0cda10fb8717fbd":[14,0,0,5,1,22,0]
+"dlg-password_8h_source.html":[14,0,0,5,1,21]
 };

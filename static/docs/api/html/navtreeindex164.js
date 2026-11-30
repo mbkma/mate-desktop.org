@@ -1,5 +1,7 @@
 var NAVTREEINDEX164 =
 {
+"pulse-connection_8c.html#a0d036c072d7aaf422b6a3ffcd293db81":[14,0,0,8,0,3,2,20],
+"pulse-connection_8c.html#a0eae04623724bf579f58a66b90ba836d":[14,0,0,8,0,3,2,28],
 "pulse-connection_8c.html#a1db921ac412ffe22738cdacea8024487":[14,0,0,8,0,3,2,14],
 "pulse-connection_8c.html#a23e0ac86a8f0736cb5e1e8f4888d4c99":[14,0,0,8,0,3,2,17],
 "pulse-connection_8c.html#a2d85e34a2ff7b8c70a2a9f53dbc6d0f7":[14,0,0,8,0,3,2,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX164 =
 "pulse-port_8h.html#ac0278219604d947dd407cb2bb0244751":[14,0,0,8,0,3,22,8],
 "pulse-port_8h.html#adbd870f028b8c42618c87a74525b0353":[14,0,0,8,0,3,22,7],
 "pulse-port_8h.html#ae1143245a8489d53b1ca8f3a942622da":[14,0,0,8,0,3,22,3],
-"pulse-port_8h.html#aee555dce7c0ab3be89c304c38dc14936":[14,0,0,8,0,3,22,13],
-"pulse-port_8h.html#af99ce8e25d94353480fbd005f8d96007":[14,0,0,8,0,3,22,6],
-"pulse-port_8h_source.html":[14,0,0,8,0,3,22]
+"pulse-port_8h.html#aee555dce7c0ab3be89c304c38dc14936":[14,0,0,8,0,3,22,13]
 };

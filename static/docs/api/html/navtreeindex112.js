@@ -1,5 +1,8 @@
 var NAVTREEINDEX112 =
 {
+"mate-settings-daemon_2plugins_2common_2eggaccelerators_8h.html#a94da4777c4befa64192ea0bbeaa83747ac41cbb726567a4d68c95be59355d9924":[14,0,0,28,1,4,1,0,9],
+"mate-settings-daemon_2plugins_2common_2eggaccelerators_8h.html#a94da4777c4befa64192ea0bbeaa83747ac43d9628bdc1ecfd48001954015421fe":[14,0,0,28,1,4,1,0,12],
+"mate-settings-daemon_2plugins_2common_2eggaccelerators_8h.html#a94da4777c4befa64192ea0bbeaa83747ad48a76acbbf527053418aa061d38b2d4":[14,0,0,28,1,4,1,0,1],
 "mate-settings-daemon_2plugins_2common_2eggaccelerators_8h.html#a94da4777c4befa64192ea0bbeaa83747ad591bfdfde967840471711f0b15bf27a":[14,0,0,28,1,4,1,0,8],
 "mate-settings-daemon_2plugins_2common_2eggaccelerators_8h.html#a94da4777c4befa64192ea0bbeaa83747ae3e3d5558d472df7a0b135d77864cc83":[14,0,0,28,1,4,1,0,14],
 "mate-settings-daemon_2plugins_2common_2eggaccelerators_8h.html#a94da4777c4befa64192ea0bbeaa83747ae83558af3b0b21e2d69d22f35d152f03":[14,0,0,28,1,4,1,0,13],
@@ -246,8 +249,5 @@ var NAVTREEINDEX112 =
 "mate-stock-icons_8h.html#a0a452c6d65c4ccf69bf61ebcd030681f":[14,0,0,9,2,73,53],
 "mate-stock-icons_8h.html#a0af2e2ce4b0484dd443aecafab7fd5ab":[14,0,0,9,2,73,102],
 "mate-stock-icons_8h.html#a0d1c713ca63479f7ed8a819a3d3a0e12":[14,0,0,9,2,73,19],
-"mate-stock-icons_8h.html#a0d902b4ec538b19b9d01da2550c2f759":[14,0,0,9,2,73,37],
-"mate-stock-icons_8h.html#a0ea4ba69a1b388a51af4d8e26b6873ac":[14,0,0,9,2,73,70],
-"mate-stock-icons_8h.html#a11fd606177cf6939e0f6208630f28076":[14,0,0,9,2,73,56],
-"mate-stock-icons_8h.html#a127af27df32c2707f78c037413fbcb6f":[14,0,0,9,2,73,85]
+"mate-stock-icons_8h.html#a0d902b4ec538b19b9d01da2550c2f759":[14,0,0,9,2,73,37]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX20 =
 {
+"caja-file_8h.html#ad70032ca0d9f83f45b2b2aca728c935b":[14,0,0,1,2,62,163],
+"caja-file_8h.html#ad7072b4766e75480c3772a1a591f31da":[14,0,0,1,2,62,186],
+"caja-file_8h.html#ad71c453c34935663e70163f17da7deb7":[14,0,0,1,2,62,127],
 "caja-file_8h.html#ad80539cebcffc1730c81005399a1249d":[14,0,0,1,2,62,38],
 "caja-file_8h.html#ad91a28418983750e2c145d9e7dff2db4":[14,0,0,1,2,62,135],
 "caja-file_8h.html#ad97b31afcb8e550fcfcb27cb8b7022b2":[14,0,0,1,2,62,178],
@@ -246,8 +249,5 @@ var NAVTREEINDEX20 =
 "caja-icon-canvas-item_8h.html#a4c8f6858ef7d47f89d0aebede57eac3e":[14,0,0,1,2,66,27],
 "caja-icon-canvas-item_8h.html#a6fa12cc2d121c09ff0a7487050ceafbb":[14,0,0,1,2,66,26],
 "caja-icon-canvas-item_8h.html#a73838152bc54120367d6732430529eca":[14,0,0,1,2,66,9],
-"caja-icon-canvas-item_8h.html#a7634073470e3e97ca212383dcc42bf00":[14,0,0,1,2,66,14],
-"caja-icon-canvas-item_8h.html#a79d512307808f6752d1c291588f47803":[14,0,0,1,2,66,31],
-"caja-icon-canvas-item_8h.html#a8d2af6cb5cf293de2cf3f909f0e64912":[14,0,0,1,2,66,17],
-"caja-icon-canvas-item_8h.html#a988ff70f42e6ea5ed41fb9c2790fd92d":[14,0,0,1,2,66,13]
+"caja-icon-canvas-item_8h.html#a7634073470e3e97ca212383dcc42bf00":[14,0,0,1,2,66,14]
 };

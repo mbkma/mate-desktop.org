@@ -1,5 +1,8 @@
 var NAVTREEINDEX75 =
 {
+"gd-main-toolbar_8h.html#ad8915721dd2b33c958bed1ea4f59e462":[14,0,0,14,1,7,15],
+"gd-main-toolbar_8h.html#ae32cc3ed797f863c182664d45e5a995a":[14,0,0,14,1,7,21],
+"gd-main-toolbar_8h.html#ae4bdd72300f4511a9736f549d6cacdad":[14,0,0,14,1,7,16],
 "gd-main-toolbar_8h_source.html":[14,0,0,14,1,7],
 "gdict-about_8c.html":[14,0,0,32,3,1,0],
 "gdict-about_8c.html#a8e009e1966d7135281344eb93204b4db":[14,0,0,32,3,1,0,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX75 =
 "gdict-database-chooser_8c.html#a8ba76414186bf6e7d2ad921c97d93b30":[14,0,0,32,3,0,5,12],
 "gdict-database-chooser_8c.html#ab9df4a5af205fee6a680afdec2a48688":[14,0,0,32,3,0,5,5],
 "gdict-database-chooser_8c.html#aca895d851afeb8c920b949c97d323b07":[14,0,0,32,3,0,5,11],
-"gdict-database-chooser_8c.html#adb67787c28e6b3c184819ad562fb4ce2":[14,0,0,32,3,0,5,1],
-"gdict-database-chooser_8c.html#adc90590cc6e33e942e81eb139eb17db6":[14,0,0,32,3,0,5,14],
-"gdict-database-chooser_8c_source.html":[14,0,0,32,3,0,5],
-"gdict-database-chooser_8h.html":[14,0,0,32,3,0,6]
+"gdict-database-chooser_8c.html#adb67787c28e6b3c184819ad562fb4ce2":[14,0,0,32,3,0,5,1]
 };

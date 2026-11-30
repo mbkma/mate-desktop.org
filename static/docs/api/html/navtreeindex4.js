@@ -1,5 +1,8 @@
 var NAVTREEINDEX4 =
 {
+"atril_2backend_2dvi_2mdvi-lib_2common_8h.html#aa39556c77c5f5f70caf97f41b2b442b2":[14,0,0,0,0,2,0,7,81],
+"atril_2backend_2dvi_2mdvi-lib_2common_8h.html#aa487c38820f9a4753fdd5d9345387d6f":[14,0,0,0,0,2,0,7,9],
+"atril_2backend_2dvi_2mdvi-lib_2common_8h.html#aa969dd43e02378ed0ed78129d6a6fe2d":[14,0,0,0,0,2,0,7,103],
 "atril_2backend_2dvi_2mdvi-lib_2common_8h.html#aaeceb236c760544f1555be571d35e267":[14,0,0,0,0,2,0,7,88],
 "atril_2backend_2dvi_2mdvi-lib_2common_8h.html#ab39a044dde5887b38acedf16d3e1cb62":[14,0,0,0,0,2,0,7,90],
 "atril_2backend_2dvi_2mdvi-lib_2common_8h.html#ab5872508b6d4614549a2842be0171c0d":[14,0,0,0,0,2,0,7,70],
@@ -246,8 +249,5 @@ var NAVTREEINDEX4 =
 "atril_2cut-n-paste_2toolbar-editor_2egg-toolbars-model_8h.html#afddfb26fd9eff42279678fe4115bb1d3":[14,0,0,0,1,0,5,27],
 "atril_2cut-n-paste_2toolbar-editor_2egg-toolbars-model_8h_source.html":[14,0,0,0,1,0,5],
 "atril_2shell_2main_8c.html":[14,0,0,0,7,65],
-"atril_2shell_2main_8c.html#a0ddf1224851353fc92bfbff6f499fa97":[14,0,0,0,7,65,0],
-"atril_2shell_2main_8c_source.html":[14,0,0,0,7,65],
-"autoscaler_8c.html":[14,0,0,12,9,0,0],
-"autoscaler_8c.html#a44045e2837117d2507633f6ba2d523c8":[14,0,0,12,9,0,0,1]
+"atril_2shell_2main_8c.html#a0ddf1224851353fc92bfbff6f499fa97":[14,0,0,0,7,65,0]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX204 =
 {
+"struct__PlumaTaglistPluginPanel.html#ab506ae60f6c3319880e12e4a526cace6":[13,0,888,0],
+"struct__PlumaTaglistPluginPanelClass.html":[13,0,889],
 "struct__PlumaTaglistPluginPanelClass.html#a9e6e5132d1de0aabd283dee01f39bcb1":[13,0,889,0],
 "struct__PlumaTextRegionIterator.html":[13,0,890],
 "struct__PlumaTextRegionIterator.html#a03ff9026827ea71eefaf99d4a983d279":[13,0,890,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX204 =
 "struct__PulseStreamControlClass.html#a33cb6803730bf5fdaa1b9f67ec096220":[13,0,944,2],
 "struct__PulseStreamControlClass.html#a386e6c53b303c73ec9008d24b46fe548":[13,0,944,1],
 "struct__SensorsApplet.html":[13,0,945],
-"struct__SensorsApplet.html#a31715ff4778353ed01d801880fefeb5e":[13,0,945,2],
-"struct__SensorsApplet.html#a378b47110e80ffc28a0ec100cdafe67b":[13,0,945,0],
-"struct__SensorsApplet.html#a4f85f90ab256386b4e2d26f30784777f":[13,0,945,5]
+"struct__SensorsApplet.html#a31715ff4778353ed01d801880fefeb5e":[13,0,945,2]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX203 =
 {
+"struct__PlumaDocInfoPlugin.html#ae4cc3bda64614571b41c465c773e9444":[13,0,811,1],
+"struct__PlumaDocInfoPlugin.html#ae74ea25a4d901bedcf2e73b9efc7e4e0":[13,0,811,0],
 "struct__PlumaDocInfoPluginClass.html":[13,0,812],
 "struct__PlumaDocInfoPluginClass.html#a4e8fa6776ed19356690a2e6d284d8e33":[13,0,812,0],
 "struct__PlumaDocument.html":[13,0,813],
@@ -247,7 +249,5 @@ var NAVTREEINDEX203 =
 "struct__PlumaTaglistPluginClass.html":[13,0,887],
 "struct__PlumaTaglistPluginClass.html#a50b66d4d6b46900dc6e71368b51c78d3":[13,0,887,0],
 "struct__PlumaTaglistPluginPanel.html":[13,0,888],
-"struct__PlumaTaglistPluginPanel.html#a2e764892497cf77e8e190da39b95fb10":[13,0,888,1],
-"struct__PlumaTaglistPluginPanel.html#ab506ae60f6c3319880e12e4a526cace6":[13,0,888,0],
-"struct__PlumaTaglistPluginPanelClass.html":[13,0,889]
+"struct__PlumaTaglistPluginPanel.html#a2e764892497cf77e8e190da39b95fb10":[13,0,888,1]
 };

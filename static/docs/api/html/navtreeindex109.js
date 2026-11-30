@@ -1,5 +1,8 @@
 var NAVTREEINDEX109 =
 {
+"mate-panel_2mate-panel_2menu_8c.html#aecc761ec5572952d2bf91cef5b075260":[14,0,0,22,2,13,10],
+"mate-panel_2mate-panel_2menu_8c.html#aeecb0b31f2bf5fb55914726401e1f655":[14,0,0,22,2,13,4],
+"mate-panel_2mate-panel_2menu_8c_source.html":[14,0,0,22,2,13],
 "mate-panel_2mate-panel_2menu_8h.html":[14,0,0,22,2,14],
 "mate-panel_2mate-panel_2menu_8h.html#a058caec9121be12c3d4ca830dd63cb64":[14,0,0,22,2,14,12],
 "mate-panel_2mate-panel_2menu_8h.html#a12c4ecc1bcdc81e494f2dba5152d603a":[14,0,0,22,2,14,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX109 =
 "mate-rr-config_8h.html#a09e22830e05cdcca0a563fa92b951191":[14,0,0,15,0,30,50],
 "mate-rr-config_8h.html#a0b5d323032a384ac7a745a571fe32765":[14,0,0,15,0,30,25],
 "mate-rr-config_8h.html#a1902d3330cb55acbe654f96afc6a5911":[14,0,0,15,0,30,7],
-"mate-rr-config_8h.html#a274815f81b6d4f5a3c87fa6db2adc5a0":[14,0,0,15,0,30,51],
-"mate-rr-config_8h.html#a2cf6a3a01218fe314265dbcbfea5b6a9":[14,0,0,15,0,30,12],
-"mate-rr-config_8h.html#a3cd6f863bcc8c2f522f3356f2127fb96":[14,0,0,15,0,30,36],
-"mate-rr-config_8h.html#a3d7d05242dd02e304a0de5dfba598490":[14,0,0,15,0,30,23]
+"mate-rr-config_8h.html#a274815f81b6d4f5a3c87fa6db2adc5a0":[14,0,0,15,0,30,51]
 };

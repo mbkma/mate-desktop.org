@@ -1,5 +1,7 @@
 var NAVTREEINDEX200 =
 {
+"struct__MetaFrameGeometry.html#a5073b7993da53f2290ecf848a9977233":[13,0,711,17],
+"struct__MetaFrameGeometry.html#a56e9e950e978b2e090a27927b39468b0":[13,0,711,7],
 "struct__MetaFrameGeometry.html#a58d1ffe6b21d385c3b513c0784ac7b76":[13,0,711,21],
 "struct__MetaFrameGeometry.html#a5baf6680aa555b1dc1e3130efb73bad8":[13,0,711,11],
 "struct__MetaFrameGeometry.html#a5c388c85d4391cfb72c15ff2391ae853":[13,0,711,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX200 =
 "struct__MetaUIFrame.html#ad6d517f8ef8e4acaf356d730b748d8c1":[13,0,729,5],
 "struct__MetaWindow.html":[13,0,730],
 "struct__MetaWindow.html#a00dad34d061eba55537b1ac21e4a2d4a":[13,0,730,26],
-"struct__MetaWindow.html#a08b5a3cf1eb5ac9f61d67671df3df31c":[13,0,730,49],
-"struct__MetaWindow.html#a09dcd1a312bf168d615367cb96c048a0":[13,0,730,42],
-"struct__MetaWindow.html#a0b64fb6ac62714bb19b5ac0511368106":[13,0,730,120]
+"struct__MetaWindow.html#a08b5a3cf1eb5ac9f61d67671df3df31c":[13,0,730,49]
 };

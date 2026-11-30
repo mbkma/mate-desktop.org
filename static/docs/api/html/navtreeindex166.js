@@ -1,5 +1,7 @@
 var NAVTREEINDEX166 =
 {
+"rfkill-glib_8c.html#a7b4638c62dca06fd8d30a43bc456869e":[14,0,0,28,1,13,4,4],
+"rfkill-glib_8c.html#a9c439ee42635b22bfe99f63f951f3ecb":[14,0,0,28,1,13,4,1],
 "rfkill-glib_8c.html#ac84bac6974aebaaf25c1ecc527282c27":[14,0,0,28,1,13,4,6],
 "rfkill-glib_8c_source.html":[14,0,0,28,1,13,4],
 "rfkill-glib_8h.html":[14,0,0,28,1,13,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX166 =
 "screenshot-utils_8h.html#a4484a5539d9f482aadb771ce9841889b":[14,0,0,32,5,0,8,7],
 "screenshot-utils_8h.html#a479c1880ed0a06f137f0eea84ba6de74":[14,0,0,32,5,0,8,6],
 "screenshot-utils_8h.html#a6ca43460173ca1b15a08ac149081bf48":[14,0,0,32,5,0,8,0],
-"screenshot-utils_8h.html#ae4ffd46a91a31a3379aecf2d428c7395":[14,0,0,32,5,0,8,1],
-"screenshot-utils_8h.html#aecf383ac08af11c46ebed9dc5381037b":[14,0,0,32,5,0,8,4],
-"screenshot-utils_8h.html#af431cd6754be7f8e8cdc9a7de079f4e4":[14,0,0,32,5,0,8,2]
+"screenshot-utils_8h.html#ae4ffd46a91a31a3379aecf2d428c7395":[14,0,0,32,5,0,8,1]
 };

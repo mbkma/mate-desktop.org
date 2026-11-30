@@ -1,5 +1,8 @@
 var NAVTREEINDEX6 =
 {
+"baobab-treeview_8h.html#aef8580023bece12812258f30de516154":[14,0,0,32,0,0,15,0],
+"baobab-treeview_8h.html#afb03d64c0e3a72f7966982fb30ffebf3":[14,0,0,32,0,0,15,1],
+"baobab-treeview_8h_source.html":[14,0,0,32,0,0,15],
 "baobab-utils_8c.html":[14,0,0,32,0,0,16],
 "baobab-utils_8c.html#a084c0029236a347aca5bd438389823c2":[14,0,0,32,0,0,16,8],
 "baobab-utils_8c.html#a18a46023cde7abb6aaec3695612f985f":[14,0,0,32,0,0,16,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX6 =
 "base-window_8c.html#a368600c3b44d20e6325518a34c8badca":[14,0,0,2,0,1,15,15],
 "base-window_8c.html#a3d33d1a20753cc9331d009b5abe538f6":[14,0,0,2,0,1,15,1],
 "base-window_8c.html#a5aea5298c78b15302488cde296bcaf4e":[14,0,0,2,0,1,15,10],
-"base-window_8c.html#a5c2bf5cdd6bb6b5822df7440de1ee1e7":[14,0,0,2,0,1,15,8],
-"base-window_8c.html#a6f0cd748cb05bfa9ccb5297970aa6e64":[14,0,0,2,0,1,15,12],
-"base-window_8c.html#a80eb48daf182145682d8d431d28086e1":[14,0,0,2,0,1,15,11],
-"base-window_8c.html#a852ac1836860d1e51d1f38f566fffc9c":[14,0,0,2,0,1,15,2]
+"base-window_8c.html#a5c2bf5cdd6bb6b5822df7440de1ee1e7":[14,0,0,2,0,1,15,8]
 };

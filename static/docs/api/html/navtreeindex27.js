@@ -1,5 +1,8 @@
 var NAVTREEINDEX27 =
 {
+"caja-search-directory_8c.html#a4302e25a14054d0680b1aeef9c1aaeff":[14,0,0,1,2,105,6],
+"caja-search-directory_8c.html#a5fffe536cdc111e19c08ed30173cd556":[14,0,0,1,2,105,5],
+"caja-search-directory_8c.html#a7dfde9b8b78e7633b2d334b2c83fdbe6":[14,0,0,1,2,105,1],
 "caja-search-directory_8c.html#aa821f814b9e08b44240f11bf0fe98517":[14,0,0,1,2,105,0],
 "caja-search-directory_8c.html#aae1e8676c4d8b0494929d73f960c61c3":[14,0,0,1,2,105,8],
 "caja-search-directory_8c.html#acc1573fbd66fae931e0b844f08c813fb":[14,0,0,1,2,105,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX27 =
 "caja-sidebar-provider_8c.html#a4bd5606b25936635325ceec4b311dcce":[14,0,0,1,2,115,1],
 "caja-sidebar-provider_8c.html#aed6f65c32532a793575a132d8037c279":[14,0,0,1,2,115,2],
 "caja-sidebar-provider_8c.html#af7fe2de05eec69f3afe0aad78d6e5293":[14,0,0,1,2,115,0],
-"caja-sidebar-provider_8c_source.html":[14,0,0,1,2,115],
-"caja-sidebar-provider_8h.html":[14,0,0,1,2,116],
-"caja-sidebar-provider_8h.html#a0519b6d371e0157c0b46a7b931e5fc7c":[14,0,0,1,2,116,6],
-"caja-sidebar-provider_8h.html#a1fd2b64a03d973ce05bbd0c94cd4f988":[14,0,0,1,2,116,1]
+"caja-sidebar-provider_8c_source.html":[14,0,0,1,2,115]
 };

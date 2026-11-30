@@ -1,5 +1,7 @@
 var NAVTREEINDEX183 =
 {
+"structStickyNote.html#a98e6eea1ecd86aa8cc0c463cf522b7cd":[13,0,1645,13],
+"structStickyNote.html#a9dc4a6680634b015622148b018ca14f1":[13,0,1645,30],
 "structStickyNote.html#aa6d83503cbf5e9e0e4e879531145ec6c":[13,0,1645,19],
 "structStickyNote.html#aa76c0a703e87f112627385936c9ee8eb":[13,0,1645,3],
 "structStickyNote.html#ac76a906aa5cf4bf54d769f75804a2893":[13,0,1645,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX183 =
 "struct__AlsaElementInterface.html#af8a958599cb848f71e4eedd6ce085682":[13,0,6,3],
 "struct__AlsaStream.html":[13,0,7],
 "struct__AlsaStream.html#a1dc17ee6793bf4b0889bfc16ec02189a":[13,0,7,1],
-"struct__AlsaStream.html#a67f81be96209439eab454e78d7e07094":[13,0,7,0],
-"struct__AlsaStreamClass.html":[13,0,8],
-"struct__AlsaStreamClass.html#a73dc7f67363656b2ea3db2d7fe5accc5":[13,0,8,0]
+"struct__AlsaStream.html#a67f81be96209439eab454e78d7e07094":[13,0,7,0]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX197 =
 {
+"struct__MateMDI.html#a952b79c42d3aff4817f53d27337d9590":[13,0,625,5],
+"struct__MateMDI.html#a96023c3c39a00d3c585f84bddce09af0":[13,0,625,7],
 "struct__MateMDI.html#a9f779acb08ff219e605cce45b1fa1deb":[13,0,625,15],
 "struct__MateMDI.html#ac83ad26c30edb01a1353279f6500c704":[13,0,625,6],
 "struct__MateMDI.html#ac9186c88440f9312297e1c514379ba8d":[13,0,625,17],
@@ -247,7 +249,5 @@ var NAVTREEINDEX197 =
 "struct__MatePropertyBox.html#a897d58894cff42b1a0dfb3151522a841":[13,0,673,4],
 "struct__MatePropertyBox.html#aa4abb4e263e615bd6221ad21a3714b27":[13,0,673,6],
 "struct__MatePropertyBox.html#ad9bd67dfe5ec61df66c6ba64f6e72652":[13,0,673,0],
-"struct__MatePropertyBoxClass.html":[13,0,674],
-"struct__MatePropertyBoxClass.html#a4a8375d14a14bf7cca01957d3ae69fe4":[13,0,674,0],
-"struct__MatePropertyBoxClass.html#ab6d35bb2762bdf16f667985a9154dea5":[13,0,674,2]
+"struct__MatePropertyBoxClass.html":[13,0,674]
 };

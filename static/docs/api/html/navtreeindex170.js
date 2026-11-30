@@ -1,5 +1,7 @@
 var NAVTREEINDEX170 =
 {
+"src_2gpm-common_8h.html#a8c48bee95fef9f79f09f5aec9d64de42":[14,0,0,24,1,22,24],
+"src_2gpm-common_8h.html#a929e0093cf5c0328c67e7fe94f3948a1":[14,0,0,24,1,22,81],
 "src_2gpm-common_8h.html#a9465ffa2a25e95fd337795a7b3d58b70":[14,0,0,24,1,22,77],
 "src_2gpm-common_8h.html#a9472a6459ce1c8a8ddbbc50bc9fdc647":[14,0,0,24,1,22,68],
 "src_2gpm-common_8h.html#a97b4c6ad7c5dd3bee864e96ed411b682":[14,0,0,24,1,22,85],
@@ -247,7 +249,5 @@ var NAVTREEINDEX170 =
 "structAlsaControlData.html#a84e52ac71e2493daf803a6f6e47fb9d4":[13,0,1003,11],
 "structAlsaControlData.html#abea2b0b0bb6e02f07fc8849b81e05e9c":[13,0,1003,6],
 "structAlsaControlData.html#ac532d30dc03456e3c70f7d001528880d":[13,0,1003,8],
-"structAlsaControlData.html#ace1dc4246dea4d16ada4c5237310b122":[13,0,1003,3],
-"structAlsaControlData.html#ae2eb1d61e203e62b25a19a6fd99ead35":[13,0,1003,1],
-"structAlsaControlInfo.html":[13,0,1004]
+"structAlsaControlData.html#ace1dc4246dea4d16ada4c5237310b122":[13,0,1003,3]
 };

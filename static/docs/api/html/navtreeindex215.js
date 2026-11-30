@@ -1,5 +1,7 @@
 var NAVTREEINDEX215 =
 {
+"time-tool_8c.html#ae9424c57697f4005b61bc6433dd6105b":[14,0,0,14,0,11,0,5,6],
+"time-tool_8c.html#af76569586f368a523fd2d8bda674566e":[14,0,0,14,0,11,0,5,2],
 "time-tool_8c_source.html":[14,0,0,14,0,11,0,5],
 "time-tool_8h.html":[14,0,0,14,0,11,0,6],
 "time-tool_8h.html#a1937cb906bf01ef551fac68463516c89":[14,0,0,14,0,11,0,6,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX215 =
 "time-zones_8h.html#a720cd86f7fdc8799d82ca26656fb80d3":[14,0,0,14,0,11,0,9,103],
 "time-zones_8h.html#a726d1a38c7c14e481f4154fa762e5b91":[14,0,0,14,0,11,0,9,115],
 "time-zones_8h.html#a72f604bddc5295c133c1795206ca5172":[14,0,0,14,0,11,0,9,2],
-"time-zones_8h.html#a735f77af523351189a2422566f8db063":[14,0,0,14,0,11,0,9,340],
-"time-zones_8h.html#a74b9976953abf21c15c88e0e10c3dc9e":[14,0,0,14,0,11,0,9,290],
-"time-zones_8h.html#a74cb9f3620489ef129cbc8fa01b85da8":[14,0,0,14,0,11,0,9,399]
+"time-zones_8h.html#a735f77af523351189a2422566f8db063":[14,0,0,14,0,11,0,9,340]
 };

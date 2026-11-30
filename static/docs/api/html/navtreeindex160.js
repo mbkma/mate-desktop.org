@@ -1,5 +1,7 @@
 var NAVTREEINDEX160 =
 {
+"pluma-utils_8c.html#a66545903f08d0c4ff0ccea13bd27a7c1":[14,0,0,34,1,88,12],
+"pluma-utils_8c.html#a6d09ae96cba107f103c931db4200b110":[14,0,0,34,1,88,21],
 "pluma-utils_8c.html#a779ee3180db78b9fe0a0087375e345ea":[14,0,0,34,1,88,29],
 "pluma-utils_8c.html#a7b3e6970d439b370dc57f6f4a3975bc7":[14,0,0,34,1,88,28],
 "pluma-utils_8c.html#a873dd8de96f72372edf715d6514f523f":[14,0,0,34,1,88,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX160 =
 "pluma_8c_source.html":[14,0,0,34,1,99],
 "plumatextregion_8c.html":[14,0,0,34,1,100],
 "plumatextregion_8c.html#a110c926d78ea383d22f9c3050d159b61":[14,0,0,34,1,100,13],
-"plumatextregion_8c.html#a33e6dcbd24e9441fff0b5d9cc7e3cc76":[14,0,0,34,1,100,15],
-"plumatextregion_8c.html#a3dfa58b1c5c2943dd49d8aa1981d377d":[14,0,0,34,1,100,0],
-"plumatextregion_8c.html#a485ee115ccef080e1ca9f82291763ab1":[14,0,0,34,1,100,2]
+"plumatextregion_8c.html#a33e6dcbd24e9441fff0b5d9cc7e3cc76":[14,0,0,34,1,100,15]
 };

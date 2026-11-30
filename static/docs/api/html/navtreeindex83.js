@@ -1,5 +1,8 @@
 var NAVTREEINDEX83 =
 {
+"gs-grab_8h.html#ae9549e1da38b3b368e501b4813d3b33f":[14,0,0,25,2,13,5],
+"gs-grab_8h.html#af6991b2a84b46b1c5db7303146dd63b7":[14,0,0,25,2,13,3],
+"gs-grab_8h.html#afa92dfd857d61390a97b8e6563aeec8c":[14,0,0,25,2,13,8],
 "gs-grab_8h_source.html":[14,0,0,25,2,13],
 "gs-idle-monitor_8c.html":[14,0,0,27,1,0],
 "gs-idle-monitor_8c.html#a50226041282b9d3d9b9778a4c20905c3":[14,0,0,27,1,0,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX83 =
 "gs-prefs_8c.html#a9aa3a60e971a14c0346d0819482beadf":[14,0,0,25,2,24,16],
 "gs-prefs_8c.html#a9da600843e9cada0f4051305337c6322":[14,0,0,25,2,24,18],
 "gs-prefs_8c.html#a9db8dc1536c2a3f254ba900990311c31":[14,0,0,25,2,24,22],
-"gs-prefs_8c.html#a9fdd95f9c1c6e7482169be3456d47826":[14,0,0,25,2,24,9],
-"gs-prefs_8c.html#aa9f214c35ba15ee2ee8b4cc566bfb0fd":[14,0,0,25,2,24,21],
-"gs-prefs_8c.html#ab4d90c31f3a9f5bab35fac527aed2e7f":[14,0,0,25,2,24,25],
-"gs-prefs_8c.html#ab549270ad34aa6fc98c461e16e4bec38":[14,0,0,25,2,24,15]
+"gs-prefs_8c.html#a9fdd95f9c1c6e7482169be3456d47826":[14,0,0,25,2,24,9]
 };

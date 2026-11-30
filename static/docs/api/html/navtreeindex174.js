@@ -1,5 +1,7 @@
 var NAVTREEINDEX174 =
 {
+"structCajaQuery.html#a520bd97ad39c50a7831f5511ca324731":[13,0,1147,0],
+"structCajaQueryClass.html":[13,0,1148],
 "structCajaQueryClass.html#a927f299454978689ea816209f67558d3":[13,0,1148,0],
 "structCajaQueryEditor.html":[13,0,1149],
 "structCajaQueryEditor.html#a3d79eca1c84bb8eef752b6b0ef521016":[13,0,1149,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX174 =
 "structClockMapClass.html#a313d620bb50b9eb3866869f451652e85":[13,0,1207,1],
 "structClockMapClass.html#a7e5e22eedeb84bf08965ee87ac436385":[13,0,1207,0],
 "structCommandData.html":[13,0,1208],
-"structCommandData.html#a13a63c5c4791af99fb320a657b6f1550":[13,0,1208,10],
-"structCommandData.html#a192f57871c25d10d852bd9af400cb770":[13,0,1208,0],
-"structCommandData.html#a1bf2a07d3cfbbdfa052e0d49ab388c07":[13,0,1208,2]
+"structCommandData.html#a13a63c5c4791af99fb320a657b6f1550":[13,0,1208,10]
 };

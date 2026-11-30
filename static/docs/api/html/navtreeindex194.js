@@ -1,5 +1,7 @@
 var NAVTREEINDEX194 =
 {
+"struct__GSearchWindowClass.html":[13,0,510],
+"struct__GSearchWindowClass.html#a29b8306ab62fcc6ce0c8e655d7bc1c2a":[13,0,510,0],
 "struct__GdMainToolbar.html":[13,0,500],
 "struct__GdMainToolbar.html#a65df0a105f7f47d88551ac157dedc5a2":[13,0,500,0],
 "struct__GdMainToolbar.html#af3f5fbbbe027b23dad71e3127e5483b2":[13,0,500,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX194 =
 "struct__GvcAppletClass.html#a364fb525268f0e1f4e91d1005b360d0b":[13,0,518,0],
 "struct__GvcBalanceBar.html":[13,0,519],
 "struct__GvcBalanceBar.html#a4733cc03d45e212db8d22ade13503d28":[13,0,519,0],
-"struct__GvcBalanceBar.html#af7b1672b5719d68fe50a66fe1672a5e2":[13,0,519,1],
-"struct__GvcBalanceBarClass.html":[13,0,520],
-"struct__GvcBalanceBarClass.html#ab79586c5b918276005c5473fbcb29469":[13,0,520,0]
+"struct__GvcBalanceBar.html#af7b1672b5719d68fe50a66fe1672a5e2":[13,0,519,1]
 };

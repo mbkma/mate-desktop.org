@@ -1,5 +1,7 @@
 var NAVTREEINDEX158 =
 {
+"pluma-settings_8h.html#aa2400e8ed332ab32c131b0007c41a208":[14,0,0,34,1,74,17],
+"pluma-settings_8h.html#aa28df2f76d3ca96deb0084323d688267":[14,0,0,34,1,74,72],
 "pluma-settings_8h.html#aa79a1496a4fb74f086ecb6fad0d377c4":[14,0,0,34,1,74,80],
 "pluma-settings_8h.html#aa930e28dde504aa7af638865f0955c31":[14,0,0,34,1,74,39],
 "pluma-settings_8h.html#ab1e695dc94fd49df7957c38304f19a0b":[14,0,0,34,1,74,68],
@@ -247,7 +249,5 @@ var NAVTREEINDEX158 =
 "pluma-statusbar_8c.html#a68da90e6489b724ad8abb89ae7f3eb04":[14,0,0,34,1,79,5],
 "pluma-statusbar_8c.html#aa1492b9ef38c1dab0bb3a137be8c2599":[14,0,0,34,1,79,4],
 "pluma-statusbar_8c.html#aba38fab06b579ce61e7a832cdac4d01a":[14,0,0,34,1,79,3],
-"pluma-statusbar_8c.html#ad79a2b471c0f1b6e61b2f54333b6f77b":[14,0,0,34,1,79,6],
-"pluma-statusbar_8c.html#afb0cd897b8024ee658edfca8e50f6921":[14,0,0,34,1,79,1],
-"pluma-statusbar_8c_source.html":[14,0,0,34,1,79]
+"pluma-statusbar_8c.html#ad79a2b471c0f1b6e61b2f54333b6f77b":[14,0,0,34,1,79,6]
 };

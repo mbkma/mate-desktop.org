@@ -1,5 +1,7 @@
 var NAVTREEINDEX186 =
 {
+"struct__CajaImageConverterClass.html#aab5c39f733e45fd3eea1ab19048fc793":[13,0,67,0],
+"struct__CajaInfoProviderIface.html":[13,0,68],
 "struct__CajaInfoProviderIface.html#a8c5ff70bc9fc801a534edae3c9a28b42":[13,0,68,0],
 "struct__CajaInfoProviderIface.html#aa1e67a4dcac098708c1113debb588a16":[13,0,68,1],
 "struct__CajaInfoProviderIface.html#ad4a7d82f4149bd5248ca31fb58039b0f":[13,0,68,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX186 =
 "struct__CajaWidgetViewProviderIface.html#a210e87afb301d9243b7f71bd704a1a1c":[13,0,117,0],
 "struct__CajaWidgetViewProviderIface.html#a239dc38a37fec8e25288cd0cd7bc9155":[13,0,117,8],
 "struct__CajaWidgetViewProviderIface.html#a67e01eefcd9566cd6479ad327c9c0ca5":[13,0,117,4],
-"struct__CajaWidgetViewProviderIface.html#a8c735cc4f711b89f546194d6be3772ad":[13,0,117,1],
-"struct__CajaWidgetViewProviderIface.html#a97a26799c162fa77e8373e1701c312ca":[13,0,117,6],
-"struct__CajaWidgetViewProviderIface.html#aafa059c9047b3e7830ee5a04066e67f5":[13,0,117,3]
+"struct__CajaWidgetViewProviderIface.html#a8c735cc4f711b89f546194d6be3772ad":[13,0,117,1]
 };
