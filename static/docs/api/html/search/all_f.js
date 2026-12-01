@@ -71,7 +71,7 @@ var searchData=
   ['map_68',['MAP',['../caja-search-engine-beagle_8c.html#ac644a494fb49beb67fae240000643bdd',1,'MAP:&#160;caja-search-engine-beagle.c'],['../caja-search-engine-tracker_8c.html#a817e742ca83c2a2204b722708f09f5e5',1,'MAP:&#160;caja-search-engine-tracker.c']]],
   ['map_69',['map',['../struct__EelCanvasItemClass.html#a814e499203dd501333e6ca600d7bc3c7',1,'_EelCanvasItemClass::map'],['../structTimeAdmin.html#a4b924900989ffd1638d9ef9f0bc48d40',1,'TimeAdmin::map']]],
   ['map_5fhash_5fsize_70',['MAP_HASH_SIZE',['../fontmap_8c.html#ad4b11d022f33415630c7429a0c80f3b5',1,'fontmap.c']]],
-  ['mapped_71',['mapped',['../struct__MetaFrame.html#a94d00bad80800acb7cdc635f6ffcc7b9',1,'_MetaFrame::mapped'],['../struct__MetaWindow.html#aabd1e571d62baeba81524ebe374e76ff',1,'_MetaWindow::mapped']]],
+  ['mapped_71',['mapped',['../struct__MetaFrame.html#a94d00bad80800acb7cdc635f6ffcc7b9',1,'_MetaFrame::mapped'],['../struct__MetaWindow.html#aabd1e571d62baeba81524ebe374e76ff',1,'_MetaWindow::mapped'],['../structGsmWaylandComponentCallbacks.html#ac00d0a3d75af91a4ec675c9dec883684',1,'GsmWaylandComponentCallbacks::mapped']]],
   ['mapping_72',['index for this mapping',['../page.html',1,'']]],
   ['marco_73',['MARCO',['../dir_85494d9b725fda5504d36ae4fcf15916.html#autotoc_md37',1,'COMPILING MARCO'],['../dir_85494d9b725fda5504d36ae4fcf15916.html#autotoc_md39',1,'SHRINKING MARCO']]],
   ['marco_74',['Marco &lt;a href=&quot;https://travis-ci.org/mate-desktop/marco&quot;&gt;&lt;img src=&quot;https://travis-ci.org/mate-desktop/marco.svg?branch=master&quot; alt=&quot;Build Status&quot; style=&quot;pointer-events: none;&quot; class=&quot;inline&quot;/&gt;&lt;/a&gt;',['../dir_85494d9b725fda5504d36ae4fcf15916.html#autotoc_md36',1,'']]],

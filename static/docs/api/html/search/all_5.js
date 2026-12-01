@@ -4493,7 +4493,7 @@ var searchData=
   ['connect_5fwith_5fflags_4490',['CONNECT_WITH_FLAGS',['../profile-editor_8c.html#a47f819c06369b6e1827abf142b3574f8',1,'profile-editor.c']]],
   ['connectcallbacksfunc_4491',['ConnectCallbacksFunc',['../caja-clipboard_8c.html#a659c8c0c4766e5664a3eaad7f80f9ccf',1,'caja-clipboard.c']]],
   ['connected_4492',['CONNECTED',['../gdict-client-context_8c.html#af37579e744b806fcf452484009fb5c0ea7a691a2430ec26878897b5fbc9c22a4c',1,'gdict-client-context.c']]],
-  ['connected_4493',['connected',['../structCajaDropboxHookserv.html#a97a2acd9f0a8ae65b350c1f5f68991e5',1,'CajaDropboxHookserv::connected'],['../structMateRROutputInfoPrivate.html#a1babe7d2fa427e93d9c49d7418616e47',1,'MateRROutputInfoPrivate::connected'],['../struct__GdictClientContextClass.html#a585ddf0ac0508c68f65b742eeea7ac8f',1,'_GdictClientContextClass::connected']]],
+  ['connected_4493',['connected',['../structCajaDropboxHookserv.html#a97a2acd9f0a8ae65b350c1f5f68991e5',1,'CajaDropboxHookserv::connected'],['../structMateRROutputInfoPrivate.html#a1babe7d2fa427e93d9c49d7418616e47',1,'MateRROutputInfoPrivate::connected'],['../structGsmWaylandComponentCallbacks.html#a499481a536eafcdb282d36031c79c464',1,'GsmWaylandComponentCallbacks::connected'],['../struct__GdictClientContextClass.html#a585ddf0ac0508c68f65b742eeea7ac8f',1,'_GdictClientContextClass::connected']]],
   ['connection_4494',['Connection',['../structTimeAdmin.html#a7db3bc54d09a397d53741522773d7161',1,'TimeAdmin']]],
   ['connection_4495',['connection',['../udisks2-plugin_8c.html#a3e5a6f8e2b8c8c0715849bec8800c8c3',1,'udisks2-plugin.c']]],
   ['connection_5ftimeout_5fsec_4496',['CONNECTION_TIMEOUT_SEC',['../gdict-client-context_8c.html#aad47cfd1fdd53f0a2c80ad52dd4a6012',1,'gdict-client-context.c']]],

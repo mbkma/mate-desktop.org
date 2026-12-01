@@ -267,7 +267,7 @@ var searchData=
   ['confirmed_5ffile_5fcount_264',['confirmed_file_count',['../struct__CajaDirectoryPrivate.html#a9b350f5502d0d82993d843b3134ba23f',1,'_CajaDirectoryPrivate']]],
   ['connect_265',['connect',['../struct__MateClientClass.html#a96410d420d0bc003ce763d6641108578',1,'_MateClientClass']]],
   ['connect_5ffunc_266',['connect_func',['../struct__MateUIBuilderData.html#a6bb605570bc0c75db3666228b3f661e7',1,'_MateUIBuilderData']]],
-  ['connected_267',['connected',['../structCajaDropboxHookserv.html#a97a2acd9f0a8ae65b350c1f5f68991e5',1,'CajaDropboxHookserv::connected'],['../structMateRROutputInfoPrivate.html#a1babe7d2fa427e93d9c49d7418616e47',1,'MateRROutputInfoPrivate::connected'],['../struct__GdictClientContextClass.html#a585ddf0ac0508c68f65b742eeea7ac8f',1,'_GdictClientContextClass::connected']]],
+  ['connected_267',['connected',['../structCajaDropboxHookserv.html#a97a2acd9f0a8ae65b350c1f5f68991e5',1,'CajaDropboxHookserv::connected'],['../structMateRROutputInfoPrivate.html#a1babe7d2fa427e93d9c49d7418616e47',1,'MateRROutputInfoPrivate::connected'],['../structGsmWaylandComponentCallbacks.html#a499481a536eafcdb282d36031c79c464',1,'GsmWaylandComponentCallbacks::connected'],['../struct__GdictClientContextClass.html#a585ddf0ac0508c68f65b742eeea7ac8f',1,'_GdictClientContextClass::connected']]],
   ['connection_268',['Connection',['../structTimeAdmin.html#a7db3bc54d09a397d53741522773d7161',1,'TimeAdmin']]],
   ['connection_269',['connection',['../udisks2-plugin_8c.html#a3e5a6f8e2b8c8c0715849bec8800c8c3',1,'udisks2-plugin.c']]],
   ['connector_270',['connector',['../structDetailedTiming.html#af50445b7b27c263d13ad0b50a450508d',1,'DetailedTiming::connector'],['../structMonitorInfo.html#a21bb677c7fcdcc69ba295b08a4885782',1,'MonitorInfo::connector']]],

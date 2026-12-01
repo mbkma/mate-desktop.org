@@ -27,10 +27,11 @@ var searchData=
   ['keysyms_5fper_5fkeycode_24',['keysyms_per_keycode',['../struct__MetaDisplay.html#a89906e35a1fc81a3035b431a13ec12bb',1,'_MetaDisplay']]],
   ['keyval_25',['keyval',['../caja-navigation-window_8c.html#a2d8b11d76edaa7e4972610c0aeb8226f',1,'keyval:&#160;caja-navigation-window.c'],['../caja-window_8c.html#a2d8b11d76edaa7e4972610c0aeb8226f',1,'keyval:&#160;caja-window.c'],['../engrampa_2src_2ui_8h.html#a888e6c5029ec136fce57590063aea630',1,'keyval:&#160;ui.h'],['../logview-window_8c.html#a888e6c5029ec136fce57590063aea630',1,'keyval:&#160;logview-window.c'],['../gdict-window_8c.html#a888e6c5029ec136fce57590063aea630',1,'keyval:&#160;gdict-window.c']]],
   ['keywords_26',['keywords',['../struct__EvDocumentInfo.html#a35a9ff984badb78f5e0d73d823d25d2e',1,'_EvDocumentInfo']]],
-  ['killid_27',['killid',['../structxPropStandardColormap.html#a3263a0caf9673ec72df187ac0fadad27',1,'xPropStandardColormap']]],
-  ['kind_28',['kind',['../structInputDeviceDescription.html#a797fbb2cede7f4899c758ca81a000f14',1,'InputDeviceDescription']]],
-  ['klass_29',['klass',['../struct__EvRenderContextClass.html#a8e7f2c8ce026cdaf7d1babc35b3069b5',1,'_EvRenderContextClass']]],
-  ['kpse_5ftype_30',['kpse_type',['../struct__DviFontInfo.html#a90a0c947b030fc589cb4ad3221e253fa',1,'_DviFontInfo']]],
-  ['kwm_5fwin_5ficon_5fdirty_31',['kwm_win_icon_dirty',['../struct__MetaIconCache.html#ab852e29e00b30828c8c00205f98d8253',1,'_MetaIconCache']]],
-  ['kwm_5fwin_5ficon_5fdirty_5fforced_32',['kwm_win_icon_dirty_forced',['../struct__MetaIconCache.html#aca5cc25fe8521de7865c7707f454d32c',1,'_MetaIconCache']]]
+  ['killed_27',['killed',['../structGsmWaylandComponentCallbacks.html#a6655a8527b3593a495fe2d61051cbb02',1,'GsmWaylandComponentCallbacks']]],
+  ['killid_28',['killid',['../structxPropStandardColormap.html#a3263a0caf9673ec72df187ac0fadad27',1,'xPropStandardColormap']]],
+  ['kind_29',['kind',['../structInputDeviceDescription.html#a797fbb2cede7f4899c758ca81a000f14',1,'InputDeviceDescription']]],
+  ['klass_30',['klass',['../struct__EvRenderContextClass.html#a8e7f2c8ce026cdaf7d1babc35b3069b5',1,'_EvRenderContextClass']]],
+  ['kpse_5ftype_31',['kpse_type',['../struct__DviFontInfo.html#a90a0c947b030fc589cb4ad3221e253fa',1,'_DviFontInfo']]],
+  ['kwm_5fwin_5ficon_5fdirty_32',['kwm_win_icon_dirty',['../struct__MetaIconCache.html#ab852e29e00b30828c8c00205f98d8253',1,'_MetaIconCache']]],
+  ['kwm_5fwin_5ficon_5fdirty_5fforced_33',['kwm_win_icon_dirty_forced',['../struct__MetaIconCache.html#aca5cc25fe8521de7865c7707f454d32c',1,'_MetaIconCache']]]
 ];

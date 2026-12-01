@@ -1365,6 +1365,7 @@ var annotated_dup =
     [ "GSManagerClass", "structGSManagerClass.html", "structGSManagerClass" ],
     [ "GSMonitor", "structGSMonitor.html", "structGSMonitor" ],
     [ "GSMonitorClass", "structGSMonitorClass.html", "structGSMonitorClass" ],
+    [ "GsmWaylandComponentCallbacks", "structGsmWaylandComponentCallbacks.html", "structGsmWaylandComponentCallbacks" ],
     [ "GSPrefs", "structGSPrefs.html", "structGSPrefs" ],
     [ "GSPrefsClass", "structGSPrefsClass.html", "structGSPrefsClass" ],
     [ "GSTEPopsquares", "structGSTEPopsquares.html", "structGSTEPopsquares" ],

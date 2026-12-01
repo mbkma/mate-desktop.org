@@ -49,8 +49,9 @@ var searchData=
   ['gsmpresenceerror_46',['GsmPresenceError',['../gsm-presence_8h.html#a3a0c4f50ec55c716ab1cd4a80a1239a0',1,'gsm-presence.h']]],
   ['gsmpresencestatus_47',['GsmPresenceStatus',['../gsm-presence_8h.html#aa8e92e6f2cd08128271a859fce85848e',1,'gsm-presence.h']]],
   ['gsmstoreerror_48',['GsmStoreError',['../gsm-store_8h.html#aaa30ddd8c574e2e477159bf4bc0ed1ff',1,'gsm-store.h']]],
-  ['gsplugresponsetype_49',['GSPlugResponseType',['../gs-lock-plug_8h.html#a8e9b8e87d5a825bac958f03cf9c63f47',1,'gs-lock-plug.h']]],
-  ['gssavermode_50',['GSSaverMode',['../gs-prefs_8h.html#a3b72aba99ce6612328988adc2d11ac25',1,'gs-prefs.h']]],
-  ['gvcbalancetype_51',['GvcBalanceType',['../gvc-balance-bar_8h.html#acec7bdbf24b3331e63b93268a4b6ab79',1,'gvc-balance-bar.h']]],
-  ['gvclevelscale_52',['GvcLevelScale',['../gvc-level-bar_8h.html#a414028e74a8220c63ee7d15d435c8495',1,'gvc-level-bar.h']]]
+  ['gsmwaylandaction_49',['GsmWaylandAction',['../gsm-wayland-session_8h.html#a7b12e6bdebb1cf4f9c25fb37f570c300',1,'gsm-wayland-session.h']]],
+  ['gsplugresponsetype_50',['GSPlugResponseType',['../gs-lock-plug_8h.html#a8e9b8e87d5a825bac958f03cf9c63f47',1,'gs-lock-plug.h']]],
+  ['gssavermode_51',['GSSaverMode',['../gs-prefs_8h.html#a3b72aba99ce6612328988adc2d11ac25',1,'gs-prefs.h']]],
+  ['gvcbalancetype_52',['GvcBalanceType',['../gvc-balance-bar_8h.html#acec7bdbf24b3331e63b93268a4b6ab79',1,'gvc-balance-bar.h']]],
+  ['gvclevelscale_53',['GvcLevelScale',['../gvc-level-bar_8h.html#a414028e74a8220c63ee7d15d435c8495',1,'gvc-level-bar.h']]]
 ];

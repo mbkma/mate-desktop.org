@@ -71,6 +71,7 @@ var NAVTREEINDEX86 =
 "gsm-autostart-app_8c.html":[14,0,0,27,1,4],
 "gsm-autostart-app_8c.html#a5a0ff716101085fa28ca0d833811a238":[14,0,0,27,1,4,2],
 "gsm-autostart-app_8c.html#a6bf47a08ee5eb4db08664871aac4f984":[14,0,0,27,1,4,0],
+"gsm-autostart-app_8c.html#a780fa1fcadb540804522a09e0d154a36":[14,0,0,27,1,4,4],
 "gsm-autostart-app_8c.html#a861e87ed2abb33ccccbb2cc70edcf24d":[14,0,0,27,1,4,3],
 "gsm-autostart-app_8c.html#accf002c50d07fec7ddcaf35fde15c5e9":[14,0,0,27,1,4,1],
 "gsm-autostart-app_8c_source.html":[14,0,0,27,1,4],
@@ -82,6 +83,7 @@ var NAVTREEINDEX86 =
 "gsm-autostart-app_8h.html#a501cc3e40117cba4cd77ced7e135f904":[14,0,0,27,1,5,1],
 "gsm-autostart-app_8h.html#a67deff846ea123d08862150dff79ce8e":[14,0,0,27,1,5,9],
 "gsm-autostart-app_8h.html#a77c05236d2937bdb014e1f4d4e99b556":[14,0,0,27,1,5,4],
+"gsm-autostart-app_8h.html#a780fa1fcadb540804522a09e0d154a36":[14,0,0,27,1,5,12],
 "gsm-autostart-app_8h.html#a82210ebd060de6587c49e16f0f03ea01":[14,0,0,27,1,5,7],
 "gsm-autostart-app_8h.html#a861e87ed2abb33ccccbb2cc70edcf24d":[14,0,0,27,1,5,11],
 "gsm-autostart-app_8h.html#ac62240ccb4e630243ce9ef5da26d7bb5":[14,0,0,27,1,5,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX86 =
 "gsm-inhibitor_8c.html#a389710cd61a7f392fb9fc94b9eb10685":[14,0,0,27,1,14,9],
 "gsm-inhibitor_8c.html#a49e0a96035c49d6f2f3bf2d829751633":[14,0,0,27,1,14,10],
 "gsm-inhibitor_8c.html#a4ab8205a323552d2791705ce43fd7626":[14,0,0,27,1,14,0],
-"gsm-inhibitor_8c.html#a4c525ba8744b4e809507ab99d9b8f146":[14,0,0,27,1,14,15],
-"gsm-inhibitor_8c.html#a5935e99c41fdb8fd2a113ea83443053c":[14,0,0,27,1,14,4],
-"gsm-inhibitor_8c.html#a5f6710560e82fe7440c6d9400e3ae41f":[14,0,0,27,1,14,17]
+"gsm-inhibitor_8c.html#a4c525ba8744b4e809507ab99d9b8f146":[14,0,0,27,1,14,15]
 };

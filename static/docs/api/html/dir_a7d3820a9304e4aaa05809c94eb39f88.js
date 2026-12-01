@@ -30,6 +30,8 @@ var dir_a7d3820a9304e4aaa05809c94eb39f88 =
     [ "gsm-systemd.h", "gsm-systemd_8h.html", "gsm-systemd_8h" ],
     [ "gsm-util.c", "gsm-util_8c.html", "gsm-util_8c" ],
     [ "gsm-util.h", "gsm-util_8h.html", "gsm-util_8h" ],
+    [ "gsm-wayland-session.c", "gsm-wayland-session_8c.html", "gsm-wayland-session_8c" ],
+    [ "gsm-wayland-session.h", "gsm-wayland-session_8h.html", "gsm-wayland-session_8h" ],
     [ "gsm-xsmp-client.c", "gsm-xsmp-client_8c.html", "gsm-xsmp-client_8c" ],
     [ "gsm-xsmp-client.h", "gsm-xsmp-client_8h.html", "gsm-xsmp-client_8h" ],
     [ "gsm-xsmp-server.c", "gsm-xsmp-server_8c.html", "gsm-xsmp-server_8c" ],

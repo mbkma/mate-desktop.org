@@ -1363,6 +1363,7 @@ var hierarchy =
     [ "GSManagerClass", "structGSManagerClass.html", null ],
     [ "GSMonitor", "structGSMonitor.html", null ],
     [ "GSMonitorClass", "structGSMonitorClass.html", null ],
+    [ "GsmWaylandComponentCallbacks", "structGsmWaylandComponentCallbacks.html", null ],
     [ "GSPrefs", "structGSPrefs.html", null ],
     [ "GSPrefsClass", "structGSPrefsClass.html", null ],
     [ "GSTEPopsquares", "structGSTEPopsquares.html", null ],

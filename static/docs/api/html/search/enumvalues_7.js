@@ -275,7 +275,15 @@ var searchData=
   ['gsm_5fstore_5ferror_5fgeneral_272',['GSM_STORE_ERROR_GENERAL',['../gsm-store_8h.html#aaa30ddd8c574e2e477159bf4bc0ed1ffa82fdd295ad729fb3aa9a3585e2bc9cc2',1,'gsm-store.h']]],
   ['gsm_5fsystemd_5ferror_5frestarting_273',['GSM_SYSTEMD_ERROR_RESTARTING',['../gsm-systemd_8h.html#a1ddc057786a8d51e1523246430a78048aa1cc4d6f6288bc64cb1060798ba740fb',1,'gsm-systemd.h']]],
   ['gsm_5fsystemd_5ferror_5fstopping_274',['GSM_SYSTEMD_ERROR_STOPPING',['../gsm-systemd_8h.html#a1ddc057786a8d51e1523246430a78048a6becc71d35436c9bb461839f4eb8a7cb',1,'gsm-systemd.h']]],
-  ['gtk_5ftree_5fmodel_5frow_275',['GTK_TREE_MODEL_ROW',['../caja-places-sidebar_8c.html#af03af14d1c555d8d0408a02c280b2999aeaf6bbec1d3c0cacdc04a3e67ad1789a',1,'caja-places-sidebar.c']]],
-  ['gvc_5flevel_5fscale_5flinear_276',['GVC_LEVEL_SCALE_LINEAR',['../gvc-level-bar_8h.html#a414028e74a8220c63ee7d15d435c8495aa6eb47a0368c36248a654e4a938f4b06',1,'gvc-level-bar.h']]],
-  ['gvc_5flevel_5fscale_5flog_277',['GVC_LEVEL_SCALE_LOG',['../gvc-level-bar_8h.html#a414028e74a8220c63ee7d15d435c8495a2e4e8d8cb32fe144d8072efb5bebd762',1,'gvc-level-bar.h']]]
+  ['gsm_5fwayland_5faction_5fhibernate_275',['GSM_WAYLAND_ACTION_HIBERNATE',['../gsm-wayland-session_8h.html#a7b12e6bdebb1cf4f9c25fb37f570c300ab913c89ec34524935bfbb611cb61b084',1,'gsm-wayland-session.h']]],
+  ['gsm_5fwayland_5faction_5flock_276',['GSM_WAYLAND_ACTION_LOCK',['../gsm-wayland-session_8h.html#a7b12e6bdebb1cf4f9c25fb37f570c300ac74ceb039330297cc375d8218baaa842',1,'gsm-wayland-session.h']]],
+  ['gsm_5fwayland_5faction_5flogout_277',['GSM_WAYLAND_ACTION_LOGOUT',['../gsm-wayland-session_8h.html#a7b12e6bdebb1cf4f9c25fb37f570c300a83ac349d7fb91f63810dbfcb758e56d8',1,'gsm-wayland-session.h']]],
+  ['gsm_5fwayland_5faction_5freboot_278',['GSM_WAYLAND_ACTION_REBOOT',['../gsm-wayland-session_8h.html#a7b12e6bdebb1cf4f9c25fb37f570c300adf693664e164938ecd836eb628a4e2a4',1,'gsm-wayland-session.h']]],
+  ['gsm_5fwayland_5faction_5fshutdown_279',['GSM_WAYLAND_ACTION_SHUTDOWN',['../gsm-wayland-session_8h.html#a7b12e6bdebb1cf4f9c25fb37f570c300ade4e873c0b84dc94c5de00a395e8843e',1,'gsm-wayland-session.h']]],
+  ['gsm_5fwayland_5faction_5fshutdown_5fdialog_280',['GSM_WAYLAND_ACTION_SHUTDOWN_DIALOG',['../gsm-wayland-session_8h.html#a7b12e6bdebb1cf4f9c25fb37f570c300a15f713fe3ec233f2cfb8460b9b185c36',1,'gsm-wayland-session.h']]],
+  ['gsm_5fwayland_5faction_5fsuspend_281',['GSM_WAYLAND_ACTION_SUSPEND',['../gsm-wayland-session_8h.html#a7b12e6bdebb1cf4f9c25fb37f570c300a6129066379480f525ad1d4dec597af12',1,'gsm-wayland-session.h']]],
+  ['gsm_5fwayland_5faction_5fswitch_5fuser_282',['GSM_WAYLAND_ACTION_SWITCH_USER',['../gsm-wayland-session_8h.html#a7b12e6bdebb1cf4f9c25fb37f570c300aecb6c488b2f20b6d8acfd6ffaef99654',1,'gsm-wayland-session.h']]],
+  ['gtk_5ftree_5fmodel_5frow_283',['GTK_TREE_MODEL_ROW',['../caja-places-sidebar_8c.html#af03af14d1c555d8d0408a02c280b2999aeaf6bbec1d3c0cacdc04a3e67ad1789a',1,'caja-places-sidebar.c']]],
+  ['gvc_5flevel_5fscale_5flinear_284',['GVC_LEVEL_SCALE_LINEAR',['../gvc-level-bar_8h.html#a414028e74a8220c63ee7d15d435c8495aa6eb47a0368c36248a654e4a938f4b06',1,'gvc-level-bar.h']]],
+  ['gvc_5flevel_5fscale_5flog_285',['GVC_LEVEL_SCALE_LOG',['../gvc-level-bar_8h.html#a414028e74a8220c63ee7d15d435c8495a2e4e8d8cb32fe144d8072efb5bebd762',1,'gvc-level-bar.h']]]
 ];

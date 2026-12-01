@@ -1946,158 +1946,178 @@ $(function(){initNavTree('mate-keybinding-properties_8c_source.html','',''); });
 <div class="line"><a id="l01850" name="l01850"></a><span class="lineno"> 1850</span>  <span class="keywordflow">if</span> (response_id == GTK_RESPONSE_OK)</div>
 <div class="line"><a id="l01851" name="l01851"></a><span class="lineno"> 1851</span>    {</div>
 <div class="line"><a id="l01852" name="l01852"></a><span class="lineno"> 1852</span>      GAppInfo *info;</div>
-<div class="line"><a id="l01853" name="l01853"></a><span class="lineno"> 1853</span>      <span class="keyword">const</span> gchar *custom_name;</div>
-<div class="line"><a id="l01854" name="l01854"></a><span class="lineno"> 1854</span> </div>
-<div class="line"><a id="l01855" name="l01855"></a><span class="lineno"> 1855</span>      info = gtk_app_chooser_get_app_info (GTK_APP_CHOOSER (dialog));</div>
-<div class="line"><a id="l01856" name="l01856"></a><span class="lineno"> 1856</span> </div>
-<div class="line"><a id="l01857" name="l01857"></a><span class="lineno"> 1857</span>      gtk_entry_set_text (GTK_ENTRY (custom_shortcut_command_entry),</div>
-<div class="line"><a id="l01858" name="l01858"></a><span class="lineno"> 1858</span>                          g_app_info_get_executable (info));</div>
-<div class="line"><a id="l01859" name="l01859"></a><span class="lineno"> 1859</span>      <span class="comment">/* if name isn&#39;t set yet, use the associated one */</span></div>
-<div class="line"><a id="l01860" name="l01860"></a><span class="lineno"> 1860</span>      custom_name = gtk_entry_get_text (GTK_ENTRY (custom_shortcut_name_entry));</div>
-<div class="line"><a id="l01861" name="l01861"></a><span class="lineno"> 1861</span>      <span class="keywordflow">if</span> (! custom_name || custom_name[0] == <span class="charliteral">&#39;\0&#39;</span>)</div>
-<div class="line"><a id="l01862" name="l01862"></a><span class="lineno"> 1862</span>        gtk_entry_set_text (GTK_ENTRY (custom_shortcut_name_entry),</div>
-<div class="line"><a id="l01863" name="l01863"></a><span class="lineno"> 1863</span>                            g_app_info_get_display_name (info));</div>
+<div class="line"><a id="l01853" name="l01853"></a><span class="lineno"> 1853</span>      <span class="keyword">const</span> gchar *app_id;</div>
+<div class="line"><a id="l01854" name="l01854"></a><span class="lineno"> 1854</span>      <span class="keyword">const</span> gchar *custom_name;</div>
+<div class="line"><a id="l01855" name="l01855"></a><span class="lineno"> 1855</span>      gchar *quoted_id;</div>
+<div class="line"><a id="l01856" name="l01856"></a><span class="lineno"> 1856</span>      gchar *command;</div>
+<div class="line"><a id="l01857" name="l01857"></a><span class="lineno"> 1857</span> </div>
+<div class="line"><a id="l01858" name="l01858"></a><span class="lineno"> 1858</span>      info = gtk_app_chooser_get_app_info (GTK_APP_CHOOSER (dialog));</div>
+<div class="line"><a id="l01859" name="l01859"></a><span class="lineno"> 1859</span>      <span class="keywordflow">if</span> (info == <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
+<div class="line"><a id="l01860" name="l01860"></a><span class="lineno"> 1860</span>        {</div>
+<div class="line"><a id="l01861" name="l01861"></a><span class="lineno"> 1861</span>          gtk_widget_hide (dialog);</div>
+<div class="line"><a id="l01862" name="l01862"></a><span class="lineno"> 1862</span>          <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01863" name="l01863"></a><span class="lineno"> 1863</span>        }</div>
 <div class="line"><a id="l01864" name="l01864"></a><span class="lineno"> 1864</span> </div>
-<div class="line"><a id="l01865" name="l01865"></a><span class="lineno"> 1865</span>      g_object_unref (info);</div>
-<div class="line"><a id="l01866" name="l01866"></a><span class="lineno"> 1866</span>    }</div>
-<div class="line"><a id="l01867" name="l01867"></a><span class="lineno"> 1867</span> </div>
-<div class="line"><a id="l01868" name="l01868"></a><span class="lineno"> 1868</span>  gtk_widget_hide (dialog);</div>
-<div class="line"><a id="l01869" name="l01869"></a><span class="lineno"> 1869</span>}</div>
-<div class="line"><a id="l01870" name="l01870"></a><span class="lineno"> 1870</span> </div>
-<div class="line"><a id="l01871" name="l01871"></a><span class="lineno"> 1871</span><span class="keyword">static</span> <span class="keywordtype">void</span></div>
-<div class="line"><a id="l01872" name="l01872"></a><span class="lineno"> 1872</span>setup_dialog (GtkBuilder *builder, GSettings *marco_settings)</div>
-<div class="line"><a id="l01873" name="l01873"></a><span class="lineno"> 1873</span>{</div>
-<div class="line"><a id="l01874" name="l01874"></a><span class="lineno"> 1874</span>  GtkCellRenderer *renderer;</div>
-<div class="line"><a id="l01875" name="l01875"></a><span class="lineno"> 1875</span>  GtkTreeViewColumn *column;</div>
-<div class="line"><a id="l01876" name="l01876"></a><span class="lineno"> 1876</span>  GtkWidget *widget;</div>
-<div class="line"><a id="l01877" name="l01877"></a><span class="lineno"> 1877</span>  GtkTreeView *treeview;</div>
-<div class="line"><a id="l01878" name="l01878"></a><span class="lineno"> 1878</span>  GtkTreeSelection *selection;</div>
-<div class="line"><a id="l01879" name="l01879"></a><span class="lineno"> 1879</span>  GtkWidget *button;</div>
-<div class="line"><a id="l01880" name="l01880"></a><span class="lineno"> 1880</span> </div>
-<div class="line"><a id="l01881" name="l01881"></a><span class="lineno"> 1881</span>  treeview = GTK_TREE_VIEW (gtk_builder_get_object (builder,</div>
-<div class="line"><a id="l01882" name="l01882"></a><span class="lineno"> 1882</span>                                                    <span class="stringliteral">&quot;shortcut_treeview&quot;</span>));</div>
-<div class="line"><a id="l01883" name="l01883"></a><span class="lineno"> 1883</span> </div>
-<div class="line"><a id="l01884" name="l01884"></a><span class="lineno"> 1884</span>  g_signal_connect (treeview, <span class="stringliteral">&quot;button_press_event&quot;</span>,</div>
-<div class="line"><a id="l01885" name="l01885"></a><span class="lineno"> 1885</span>            G_CALLBACK (start_editing_cb), builder);</div>
-<div class="line"><a id="l01886" name="l01886"></a><span class="lineno"> 1886</span>  g_signal_connect (treeview, <span class="stringliteral">&quot;row-activated&quot;</span>,</div>
-<div class="line"><a id="l01887" name="l01887"></a><span class="lineno"> 1887</span>            G_CALLBACK (start_editing_kb_cb), <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
-<div class="line"><a id="l01888" name="l01888"></a><span class="lineno"> 1888</span> </div>
-<div class="line"><a id="l01889" name="l01889"></a><span class="lineno"> 1889</span>  renderer = gtk_cell_renderer_text_new ();</div>
+<div class="line"><a id="l01865" name="l01865"></a><span class="lineno"> 1865</span>      app_id = g_app_info_get_id (info);</div>
+<div class="line"><a id="l01866" name="l01866"></a><span class="lineno"> 1866</span>      <span class="keywordflow">if</span> (app_id != <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a> &amp;&amp; app_id[0] != <span class="charliteral">&#39;\0&#39;</span>)</div>
+<div class="line"><a id="l01867" name="l01867"></a><span class="lineno"> 1867</span>        {</div>
+<div class="line"><a id="l01868" name="l01868"></a><span class="lineno"> 1868</span>          quoted_id = g_shell_quote (app_id);</div>
+<div class="line"><a id="l01869" name="l01869"></a><span class="lineno"> 1869</span>          command = g_strdup_printf (<span class="stringliteral">&quot;gtk-launch %s&quot;</span>, quoted_id);</div>
+<div class="line"><a id="l01870" name="l01870"></a><span class="lineno"> 1870</span>          gtk_entry_set_text (GTK_ENTRY (custom_shortcut_command_entry), command);</div>
+<div class="line"><a id="l01871" name="l01871"></a><span class="lineno"> 1871</span>          g_free (command);</div>
+<div class="line"><a id="l01872" name="l01872"></a><span class="lineno"> 1872</span>          g_free (quoted_id);</div>
+<div class="line"><a id="l01873" name="l01873"></a><span class="lineno"> 1873</span>        }</div>
+<div class="line"><a id="l01874" name="l01874"></a><span class="lineno"> 1874</span>      <span class="keywordflow">else</span></div>
+<div class="line"><a id="l01875" name="l01875"></a><span class="lineno"> 1875</span>        {</div>
+<div class="line"><a id="l01876" name="l01876"></a><span class="lineno"> 1876</span>          gtk_entry_set_text (GTK_ENTRY (custom_shortcut_command_entry),</div>
+<div class="line"><a id="l01877" name="l01877"></a><span class="lineno"> 1877</span>                              g_app_info_get_executable (info));</div>
+<div class="line"><a id="l01878" name="l01878"></a><span class="lineno"> 1878</span>        }</div>
+<div class="line"><a id="l01879" name="l01879"></a><span class="lineno"> 1879</span>      <span class="comment">/* if name isn&#39;t set yet, use the associated one */</span></div>
+<div class="line"><a id="l01880" name="l01880"></a><span class="lineno"> 1880</span>      custom_name = gtk_entry_get_text (GTK_ENTRY (custom_shortcut_name_entry));</div>
+<div class="line"><a id="l01881" name="l01881"></a><span class="lineno"> 1881</span>      <span class="keywordflow">if</span> (! custom_name || custom_name[0] == <span class="charliteral">&#39;\0&#39;</span>)</div>
+<div class="line"><a id="l01882" name="l01882"></a><span class="lineno"> 1882</span>        gtk_entry_set_text (GTK_ENTRY (custom_shortcut_name_entry),</div>
+<div class="line"><a id="l01883" name="l01883"></a><span class="lineno"> 1883</span>                            g_app_info_get_display_name (info));</div>
+<div class="line"><a id="l01884" name="l01884"></a><span class="lineno"> 1884</span> </div>
+<div class="line"><a id="l01885" name="l01885"></a><span class="lineno"> 1885</span>      g_object_unref (info);</div>
+<div class="line"><a id="l01886" name="l01886"></a><span class="lineno"> 1886</span>    }</div>
+<div class="line"><a id="l01887" name="l01887"></a><span class="lineno"> 1887</span> </div>
+<div class="line"><a id="l01888" name="l01888"></a><span class="lineno"> 1888</span>  gtk_widget_hide (dialog);</div>
+<div class="line"><a id="l01889" name="l01889"></a><span class="lineno"> 1889</span>}</div>
 <div class="line"><a id="l01890" name="l01890"></a><span class="lineno"> 1890</span> </div>
-<div class="line"><a id="l01891" name="l01891"></a><span class="lineno"> 1891</span>  g_signal_connect (renderer, <span class="stringliteral">&quot;edited&quot;</span>,</div>
-<div class="line"><a id="l01892" name="l01892"></a><span class="lineno"> 1892</span>                    G_CALLBACK (description_edited_callback),</div>
-<div class="line"><a id="l01893" name="l01893"></a><span class="lineno"> 1893</span>                    treeview);</div>
-<div class="line"><a id="l01894" name="l01894"></a><span class="lineno"> 1894</span> </div>
-<div class="line"><a id="l01895" name="l01895"></a><span class="lineno"> 1895</span>  column = gtk_tree_view_column_new_with_attributes (<a class="code hl_define" href="mate-app-helper_8c.html#af20b8d139279b360b0fdeae71f8f43bc">_</a>(<span class="stringliteral">&quot;Action&quot;</span>),</div>
-<div class="line"><a id="l01896" name="l01896"></a><span class="lineno"> 1896</span>                             renderer,</div>
-<div class="line"><a id="l01897" name="l01897"></a><span class="lineno"> 1897</span>                             <span class="stringliteral">&quot;text&quot;</span>, <a class="code hl_enumvalue" href="mate-keybinding-properties_8c.html#a818ac0bc6d35f2f91061aa19050daa75ad45b2d3f86e7ce891c1b3e396f9a2f53">DESCRIPTION_COLUMN</a>,</div>
-<div class="line"><a id="l01898" name="l01898"></a><span class="lineno"> 1898</span>                             <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
-<div class="line"><a id="l01899" name="l01899"></a><span class="lineno"> 1899</span>  gtk_tree_view_column_set_cell_data_func (column, renderer, description_set_func, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
-<div class="line"><a id="l01900" name="l01900"></a><span class="lineno"> 1900</span>  gtk_tree_view_column_set_resizable (column, <a class="code hl_define" href="afmparse_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a>);</div>
-<div class="line"><a id="l01901" name="l01901"></a><span class="lineno"> 1901</span> </div>
-<div class="line"><a id="l01902" name="l01902"></a><span class="lineno"> 1902</span>  gtk_tree_view_append_column (treeview, column);</div>
-<div class="line"><a id="l01903" name="l01903"></a><span class="lineno"> 1903</span>  gtk_tree_view_column_set_sort_column_id (column, <a class="code hl_enumvalue" href="mate-keybinding-properties_8c.html#a818ac0bc6d35f2f91061aa19050daa75ad45b2d3f86e7ce891c1b3e396f9a2f53">DESCRIPTION_COLUMN</a>);</div>
-<div class="line"><a id="l01904" name="l01904"></a><span class="lineno"> 1904</span> </div>
-<div class="line"><a id="l01905" name="l01905"></a><span class="lineno"> 1905</span>  renderer = (GtkCellRenderer *) g_object_new (<a class="code hl_define" href="eggcellrendererkeys_8h.html#acc7c5bf95dc4642c1182445f6d647529">EGG_TYPE_CELL_RENDERER_KEYS</a>,</div>
-<div class="line"><a id="l01906" name="l01906"></a><span class="lineno"> 1906</span>                           <span class="stringliteral">&quot;accel_mode&quot;</span>, <a class="code hl_enumvalue" href="eggcellrendererkeys_8h.html#a57ee6d83b0958e89f35249c1aa12531aa8ba76a75c32efa72ac75407b5467d17a">EGG_CELL_RENDERER_KEYS_MODE_X</a>,</div>
-<div class="line"><a id="l01907" name="l01907"></a><span class="lineno"> 1907</span>                           <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l01891" name="l01891"></a><span class="lineno"> 1891</span><span class="keyword">static</span> <span class="keywordtype">void</span></div>
+<div class="line"><a id="l01892" name="l01892"></a><span class="lineno"> 1892</span>setup_dialog (GtkBuilder *builder, GSettings *marco_settings)</div>
+<div class="line"><a id="l01893" name="l01893"></a><span class="lineno"> 1893</span>{</div>
+<div class="line"><a id="l01894" name="l01894"></a><span class="lineno"> 1894</span>  GtkCellRenderer *renderer;</div>
+<div class="line"><a id="l01895" name="l01895"></a><span class="lineno"> 1895</span>  GtkTreeViewColumn *column;</div>
+<div class="line"><a id="l01896" name="l01896"></a><span class="lineno"> 1896</span>  GtkWidget *widget;</div>
+<div class="line"><a id="l01897" name="l01897"></a><span class="lineno"> 1897</span>  GtkTreeView *treeview;</div>
+<div class="line"><a id="l01898" name="l01898"></a><span class="lineno"> 1898</span>  GtkTreeSelection *selection;</div>
+<div class="line"><a id="l01899" name="l01899"></a><span class="lineno"> 1899</span>  GtkWidget *button;</div>
+<div class="line"><a id="l01900" name="l01900"></a><span class="lineno"> 1900</span> </div>
+<div class="line"><a id="l01901" name="l01901"></a><span class="lineno"> 1901</span>  treeview = GTK_TREE_VIEW (gtk_builder_get_object (builder,</div>
+<div class="line"><a id="l01902" name="l01902"></a><span class="lineno"> 1902</span>                                                    <span class="stringliteral">&quot;shortcut_treeview&quot;</span>));</div>
+<div class="line"><a id="l01903" name="l01903"></a><span class="lineno"> 1903</span> </div>
+<div class="line"><a id="l01904" name="l01904"></a><span class="lineno"> 1904</span>  g_signal_connect (treeview, <span class="stringliteral">&quot;button_press_event&quot;</span>,</div>
+<div class="line"><a id="l01905" name="l01905"></a><span class="lineno"> 1905</span>            G_CALLBACK (start_editing_cb), builder);</div>
+<div class="line"><a id="l01906" name="l01906"></a><span class="lineno"> 1906</span>  g_signal_connect (treeview, <span class="stringliteral">&quot;row-activated&quot;</span>,</div>
+<div class="line"><a id="l01907" name="l01907"></a><span class="lineno"> 1907</span>            G_CALLBACK (start_editing_kb_cb), <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
 <div class="line"><a id="l01908" name="l01908"></a><span class="lineno"> 1908</span> </div>
-<div class="line"><a id="l01909" name="l01909"></a><span class="lineno"> 1909</span>  g_signal_connect (renderer, <span class="stringliteral">&quot;accel_edited&quot;</span>,</div>
-<div class="line"><a id="l01910" name="l01910"></a><span class="lineno"> 1910</span>                    G_CALLBACK (accel_edited_callback),</div>
-<div class="line"><a id="l01911" name="l01911"></a><span class="lineno"> 1911</span>                    treeview);</div>
-<div class="line"><a id="l01912" name="l01912"></a><span class="lineno"> 1912</span> </div>
-<div class="line"><a id="l01913" name="l01913"></a><span class="lineno"> 1913</span>  g_signal_connect (renderer, <span class="stringliteral">&quot;accel_cleared&quot;</span>,</div>
-<div class="line"><a id="l01914" name="l01914"></a><span class="lineno"> 1914</span>                    G_CALLBACK (accel_cleared_callback),</div>
-<div class="line"><a id="l01915" name="l01915"></a><span class="lineno"> 1915</span>                    treeview);</div>
-<div class="line"><a id="l01916" name="l01916"></a><span class="lineno"> 1916</span> </div>
-<div class="line"><a id="l01917" name="l01917"></a><span class="lineno"> 1917</span>  column = gtk_tree_view_column_new_with_attributes (<a class="code hl_define" href="mate-app-helper_8c.html#af20b8d139279b360b0fdeae71f8f43bc">_</a>(<span class="stringliteral">&quot;Shortcut&quot;</span>), renderer, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
-<div class="line"><a id="l01918" name="l01918"></a><span class="lineno"> 1918</span>  gtk_tree_view_column_set_cell_data_func (column, renderer, accel_set_func, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
-<div class="line"><a id="l01919" name="l01919"></a><span class="lineno"> 1919</span>  gtk_tree_view_column_set_resizable (column, <a class="code hl_define" href="afmparse_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a>);</div>
-<div class="line"><a id="l01920" name="l01920"></a><span class="lineno"> 1920</span> </div>
-<div class="line"><a id="l01921" name="l01921"></a><span class="lineno"> 1921</span>  gtk_tree_view_append_column (treeview, column);</div>
-<div class="line"><a id="l01922" name="l01922"></a><span class="lineno"> 1922</span>  gtk_tree_view_column_set_sort_column_id (column, <a class="code hl_enumvalue" href="mate-keybinding-properties_8c.html#a818ac0bc6d35f2f91061aa19050daa75a90d12a32a258ab6f659877264536ba4a">KEYENTRY_COLUMN</a>);</div>
-<div class="line"><a id="l01923" name="l01923"></a><span class="lineno"> 1923</span> </div>
-<div class="line"><a id="l01924" name="l01924"></a><span class="lineno"> 1924</span>  g_signal_connect (marco_settings,</div>
-<div class="line"><a id="l01925" name="l01925"></a><span class="lineno"> 1925</span>                    <span class="stringliteral">&quot;changed::num-workspaces&quot;</span>,</div>
-<div class="line"><a id="l01926" name="l01926"></a><span class="lineno"> 1926</span>                    G_CALLBACK (key_entry_controlling_key_changed),</div>
-<div class="line"><a id="l01927" name="l01927"></a><span class="lineno"> 1927</span>                    builder);</div>
+<div class="line"><a id="l01909" name="l01909"></a><span class="lineno"> 1909</span>  renderer = gtk_cell_renderer_text_new ();</div>
+<div class="line"><a id="l01910" name="l01910"></a><span class="lineno"> 1910</span> </div>
+<div class="line"><a id="l01911" name="l01911"></a><span class="lineno"> 1911</span>  g_signal_connect (renderer, <span class="stringliteral">&quot;edited&quot;</span>,</div>
+<div class="line"><a id="l01912" name="l01912"></a><span class="lineno"> 1912</span>                    G_CALLBACK (description_edited_callback),</div>
+<div class="line"><a id="l01913" name="l01913"></a><span class="lineno"> 1913</span>                    treeview);</div>
+<div class="line"><a id="l01914" name="l01914"></a><span class="lineno"> 1914</span> </div>
+<div class="line"><a id="l01915" name="l01915"></a><span class="lineno"> 1915</span>  column = gtk_tree_view_column_new_with_attributes (<a class="code hl_define" href="mate-app-helper_8c.html#af20b8d139279b360b0fdeae71f8f43bc">_</a>(<span class="stringliteral">&quot;Action&quot;</span>),</div>
+<div class="line"><a id="l01916" name="l01916"></a><span class="lineno"> 1916</span>                             renderer,</div>
+<div class="line"><a id="l01917" name="l01917"></a><span class="lineno"> 1917</span>                             <span class="stringliteral">&quot;text&quot;</span>, <a class="code hl_enumvalue" href="mate-keybinding-properties_8c.html#a818ac0bc6d35f2f91061aa19050daa75ad45b2d3f86e7ce891c1b3e396f9a2f53">DESCRIPTION_COLUMN</a>,</div>
+<div class="line"><a id="l01918" name="l01918"></a><span class="lineno"> 1918</span>                             <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l01919" name="l01919"></a><span class="lineno"> 1919</span>  gtk_tree_view_column_set_cell_data_func (column, renderer, description_set_func, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l01920" name="l01920"></a><span class="lineno"> 1920</span>  gtk_tree_view_column_set_resizable (column, <a class="code hl_define" href="afmparse_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a>);</div>
+<div class="line"><a id="l01921" name="l01921"></a><span class="lineno"> 1921</span> </div>
+<div class="line"><a id="l01922" name="l01922"></a><span class="lineno"> 1922</span>  gtk_tree_view_append_column (treeview, column);</div>
+<div class="line"><a id="l01923" name="l01923"></a><span class="lineno"> 1923</span>  gtk_tree_view_column_set_sort_column_id (column, <a class="code hl_enumvalue" href="mate-keybinding-properties_8c.html#a818ac0bc6d35f2f91061aa19050daa75ad45b2d3f86e7ce891c1b3e396f9a2f53">DESCRIPTION_COLUMN</a>);</div>
+<div class="line"><a id="l01924" name="l01924"></a><span class="lineno"> 1924</span> </div>
+<div class="line"><a id="l01925" name="l01925"></a><span class="lineno"> 1925</span>  renderer = (GtkCellRenderer *) g_object_new (<a class="code hl_define" href="eggcellrendererkeys_8h.html#acc7c5bf95dc4642c1182445f6d647529">EGG_TYPE_CELL_RENDERER_KEYS</a>,</div>
+<div class="line"><a id="l01926" name="l01926"></a><span class="lineno"> 1926</span>                           <span class="stringliteral">&quot;accel_mode&quot;</span>, <a class="code hl_enumvalue" href="eggcellrendererkeys_8h.html#a57ee6d83b0958e89f35249c1aa12531aa8ba76a75c32efa72ac75407b5467d17a">EGG_CELL_RENDERER_KEYS_MODE_X</a>,</div>
+<div class="line"><a id="l01927" name="l01927"></a><span class="lineno"> 1927</span>                           <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
 <div class="line"><a id="l01928" name="l01928"></a><span class="lineno"> 1928</span> </div>
-<div class="line"><a id="l01929" name="l01929"></a><span class="lineno"> 1929</span>  <span class="comment">/* set up the dialog */</span></div>
-<div class="line"><a id="l01930" name="l01930"></a><span class="lineno"> 1930</span>  reload_key_entries (builder);</div>
-<div class="line"><a id="l01931" name="l01931"></a><span class="lineno"> 1931</span> </div>
-<div class="line"><a id="l01932" name="l01932"></a><span class="lineno"> 1932</span>  widget = _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;mate-keybinding-dialog&quot;</span>);</div>
-<div class="line"><a id="l01933" name="l01933"></a><span class="lineno"> 1933</span>  gtk_window_set_default_size (GTK_WINDOW (widget), 400, 500);</div>
-<div class="line"><a id="l01934" name="l01934"></a><span class="lineno"> 1934</span>  widget = _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;label-suggest&quot;</span>);</div>
-<div class="line"><a id="l01935" name="l01935"></a><span class="lineno"> 1935</span>  gtk_label_set_line_wrap (GTK_LABEL (widget), <a class="code hl_define" href="afmparse_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a>);</div>
-<div class="line"><a id="l01936" name="l01936"></a><span class="lineno"> 1936</span>  gtk_label_set_max_width_chars (GTK_LABEL (widget), 60);</div>
-<div class="line"><a id="l01937" name="l01937"></a><span class="lineno"> 1937</span> </div>
-<div class="line"><a id="l01938" name="l01938"></a><span class="lineno"> 1938</span>  widget = _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;mate-keybinding-dialog&quot;</span>);</div>
-<div class="line"><a id="l01939" name="l01939"></a><span class="lineno"> 1939</span>  <a class="code hl_function" href="capplet-util_8c.html#a116c9b89862571190532b2b18fd5f022">capplet_set_icon</a> (widget, <span class="stringliteral">&quot;preferences-desktop-keyboard-shortcuts&quot;</span>);</div>
-<div class="line"><a id="l01940" name="l01940"></a><span class="lineno"> 1940</span>  gtk_widget_show (widget);</div>
-<div class="line"><a id="l01941" name="l01941"></a><span class="lineno"> 1941</span> </div>
-<div class="line"><a id="l01942" name="l01942"></a><span class="lineno"> 1942</span>  g_signal_connect (widget, <span class="stringliteral">&quot;key_press_event&quot;</span>, G_CALLBACK (maybe_block_accels), <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
-<div class="line"><a id="l01943" name="l01943"></a><span class="lineno"> 1943</span>  g_signal_connect (widget, <span class="stringliteral">&quot;response&quot;</span>, G_CALLBACK (cb_dialog_response), builder);</div>
-<div class="line"><a id="l01944" name="l01944"></a><span class="lineno"> 1944</span> </div>
-<div class="line"><a id="l01945" name="l01945"></a><span class="lineno"> 1945</span>  selection = gtk_tree_view_get_selection (GTK_TREE_VIEW (treeview));</div>
-<div class="line"><a id="l01946" name="l01946"></a><span class="lineno"> 1946</span>  g_signal_connect (selection, <span class="stringliteral">&quot;changed&quot;</span>,</div>
-<div class="line"><a id="l01947" name="l01947"></a><span class="lineno"> 1947</span>                    G_CALLBACK (selection_changed),</div>
-<div class="line"><a id="l01948" name="l01948"></a><span class="lineno"> 1948</span>            _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;remove-button&quot;</span>));</div>
-<div class="line"><a id="l01949" name="l01949"></a><span class="lineno"> 1949</span> </div>
-<div class="line"><a id="l01950" name="l01950"></a><span class="lineno"> 1950</span>  <span class="comment">/* setup the custom shortcut dialog */</span></div>
-<div class="line"><a id="l01951" name="l01951"></a><span class="lineno"> 1951</span>  custom_shortcut_dialog = _gtk_builder_get_widget (builder,</div>
-<div class="line"><a id="l01952" name="l01952"></a><span class="lineno"> 1952</span>                                                    <span class="stringliteral">&quot;custom-shortcut-dialog&quot;</span>);</div>
-<div class="line"><a id="l01953" name="l01953"></a><span class="lineno"> 1953</span>  custom_shortcut_name_entry = _gtk_builder_get_widget (builder,</div>
-<div class="line"><a id="l01954" name="l01954"></a><span class="lineno"> 1954</span>                                                        <span class="stringliteral">&quot;custom-shortcut-name-entry&quot;</span>);</div>
-<div class="line"><a id="l01955" name="l01955"></a><span class="lineno"> 1955</span>  custom_shortcut_command_entry = _gtk_builder_get_widget (builder,</div>
-<div class="line"><a id="l01956" name="l01956"></a><span class="lineno"> 1956</span>                                                           <span class="stringliteral">&quot;custom-shortcut-command-entry&quot;</span>);</div>
-<div class="line"><a id="l01957" name="l01957"></a><span class="lineno"> 1957</span>  gtk_dialog_set_default_response (GTK_DIALOG (custom_shortcut_dialog),</div>
-<div class="line"><a id="l01958" name="l01958"></a><span class="lineno"> 1958</span>                   GTK_RESPONSE_OK);</div>
-<div class="line"><a id="l01959" name="l01959"></a><span class="lineno"> 1959</span>  gtk_window_set_transient_for (GTK_WINDOW (custom_shortcut_dialog),</div>
-<div class="line"><a id="l01960" name="l01960"></a><span class="lineno"> 1960</span>                                GTK_WINDOW (widget));</div>
-<div class="line"><a id="l01961" name="l01961"></a><span class="lineno"> 1961</span>  button = _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;custom-shortcut-command-button&quot;</span>);</div>
-<div class="line"><a id="l01962" name="l01962"></a><span class="lineno"> 1962</span>  widget = _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;custom-shortcut-application-dialog&quot;</span>);</div>
-<div class="line"><a id="l01963" name="l01963"></a><span class="lineno"> 1963</span>  g_signal_connect_swapped (button, <span class="stringliteral">&quot;clicked&quot;</span>, G_CALLBACK (gtk_dialog_run), widget);</div>
-<div class="line"><a id="l01964" name="l01964"></a><span class="lineno"> 1964</span>  g_signal_connect (widget, <span class="stringliteral">&quot;response&quot;</span>, G_CALLBACK (cb_app_dialog_response), <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
-<div class="line"><a id="l01965" name="l01965"></a><span class="lineno"> 1965</span>  widget = gtk_app_chooser_dialog_get_widget (GTK_APP_CHOOSER_DIALOG (widget));</div>
-<div class="line"><a id="l01966" name="l01966"></a><span class="lineno"> 1966</span>  gtk_app_chooser_widget_set_show_all (GTK_APP_CHOOSER_WIDGET (widget), <a class="code hl_define" href="afmparse_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a>);</div>
-<div class="line"><a id="l01967" name="l01967"></a><span class="lineno"> 1967</span>}</div>
-<div class="line"><a id="l01968" name="l01968"></a><span class="lineno"> 1968</span> </div>
-<div class="line"><a id="l01969" name="l01969"></a><span class="lineno"> 1969</span><span class="keyword">static</span> <span class="keywordtype">void</span></div>
-<div class="line"><a id="l01970" name="l01970"></a><span class="lineno"> 1970</span>on_window_manager_change (<span class="keyword">const</span> <span class="keywordtype">char</span> *wm_name, GtkBuilder *builder)</div>
-<div class="line"><a id="l01971" name="l01971"></a><span class="lineno"> 1971</span>{</div>
-<div class="line"><a id="l01972" name="l01972"></a><span class="lineno"> 1972</span>  reload_key_entries (builder);</div>
-<div class="line"><a id="l01973" name="l01973"></a><span class="lineno"> 1973</span>}</div>
-<div class="line"><a id="l01974" name="l01974"></a><span class="lineno"> 1974</span> </div>
-<div class="line"><a id="l01975" name="l01975"></a><span class="lineno"> 1975</span><span class="keywordtype">int</span></div>
-<div class="foldopen" id="foldopen01976" data-start="{" data-end="}">
-<div class="line"><a id="l01976" name="l01976"></a><span class="lineno"><a class="line" href="mate-keybinding-properties_8c.html#a0ddf1224851353fc92bfbff6f499fa97"> 1976</a></span><a class="code hl_function" href="testboxes_8c.html#a840291bc02cba5474a4cb46a9b9566fe">main</a> (<span class="keywordtype">int</span> argc, <span class="keywordtype">char</span> *argv[])</div>
-<div class="line"><a id="l01977" name="l01977"></a><span class="lineno"> 1977</span>{</div>
-<div class="line"><a id="l01978" name="l01978"></a><span class="lineno"> 1978</span>  GtkBuilder *builder;</div>
-<div class="line"><a id="l01979" name="l01979"></a><span class="lineno"> 1979</span>  GSettings *marco_settings;</div>
-<div class="line"><a id="l01980" name="l01980"></a><span class="lineno"> 1980</span> </div>
-<div class="line"><a id="l01981" name="l01981"></a><span class="lineno"> 1981</span>  <a class="code hl_function" href="capplet-util_8c.html#aa5bf2ec8e7c6cd774c17285cb5e8ca63">capplet_init</a> (<a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>, &amp;argc, &amp;argv);</div>
-<div class="line"><a id="l01982" name="l01982"></a><span class="lineno"> 1982</span> </div>
-<div class="line"><a id="l01983" name="l01983"></a><span class="lineno"> 1983</span>  <a class="code hl_function" href="activate-settings-daemon_8c.html#aabdad2b2078cf534ddfad254fdd80ca9">activate_settings_daemon</a> ();</div>
-<div class="line"><a id="l01984" name="l01984"></a><span class="lineno"> 1984</span> </div>
-<div class="line"><a id="l01985" name="l01985"></a><span class="lineno"> 1985</span>  builder = gtk_builder_new_from_resource (<span class="stringliteral">&quot;/org/mate/mcc/keybindings/mate-keybinding-properties.ui&quot;</span>);</div>
-<div class="line"><a id="l01986" name="l01986"></a><span class="lineno"> 1986</span> </div>
-<div class="line"><a id="l01987" name="l01987"></a><span class="lineno"> 1987</span>  <a class="code hl_function" href="mate-control-center_2capplets_2common_2wm-common_8c.html#afa00dd6e9af24e12015d0f2fa30921c1">wm_common_register_window_manager_change</a> ((GFunc) on_window_manager_change, builder);</div>
+<div class="line"><a id="l01929" name="l01929"></a><span class="lineno"> 1929</span>  g_signal_connect (renderer, <span class="stringliteral">&quot;accel_edited&quot;</span>,</div>
+<div class="line"><a id="l01930" name="l01930"></a><span class="lineno"> 1930</span>                    G_CALLBACK (accel_edited_callback),</div>
+<div class="line"><a id="l01931" name="l01931"></a><span class="lineno"> 1931</span>                    treeview);</div>
+<div class="line"><a id="l01932" name="l01932"></a><span class="lineno"> 1932</span> </div>
+<div class="line"><a id="l01933" name="l01933"></a><span class="lineno"> 1933</span>  g_signal_connect (renderer, <span class="stringliteral">&quot;accel_cleared&quot;</span>,</div>
+<div class="line"><a id="l01934" name="l01934"></a><span class="lineno"> 1934</span>                    G_CALLBACK (accel_cleared_callback),</div>
+<div class="line"><a id="l01935" name="l01935"></a><span class="lineno"> 1935</span>                    treeview);</div>
+<div class="line"><a id="l01936" name="l01936"></a><span class="lineno"> 1936</span> </div>
+<div class="line"><a id="l01937" name="l01937"></a><span class="lineno"> 1937</span>  column = gtk_tree_view_column_new_with_attributes (<a class="code hl_define" href="mate-app-helper_8c.html#af20b8d139279b360b0fdeae71f8f43bc">_</a>(<span class="stringliteral">&quot;Shortcut&quot;</span>), renderer, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l01938" name="l01938"></a><span class="lineno"> 1938</span>  gtk_tree_view_column_set_cell_data_func (column, renderer, accel_set_func, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l01939" name="l01939"></a><span class="lineno"> 1939</span>  gtk_tree_view_column_set_resizable (column, <a class="code hl_define" href="afmparse_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a>);</div>
+<div class="line"><a id="l01940" name="l01940"></a><span class="lineno"> 1940</span> </div>
+<div class="line"><a id="l01941" name="l01941"></a><span class="lineno"> 1941</span>  gtk_tree_view_append_column (treeview, column);</div>
+<div class="line"><a id="l01942" name="l01942"></a><span class="lineno"> 1942</span>  gtk_tree_view_column_set_sort_column_id (column, <a class="code hl_enumvalue" href="mate-keybinding-properties_8c.html#a818ac0bc6d35f2f91061aa19050daa75a90d12a32a258ab6f659877264536ba4a">KEYENTRY_COLUMN</a>);</div>
+<div class="line"><a id="l01943" name="l01943"></a><span class="lineno"> 1943</span> </div>
+<div class="line"><a id="l01944" name="l01944"></a><span class="lineno"> 1944</span>  g_signal_connect (marco_settings,</div>
+<div class="line"><a id="l01945" name="l01945"></a><span class="lineno"> 1945</span>                    <span class="stringliteral">&quot;changed::num-workspaces&quot;</span>,</div>
+<div class="line"><a id="l01946" name="l01946"></a><span class="lineno"> 1946</span>                    G_CALLBACK (key_entry_controlling_key_changed),</div>
+<div class="line"><a id="l01947" name="l01947"></a><span class="lineno"> 1947</span>                    builder);</div>
+<div class="line"><a id="l01948" name="l01948"></a><span class="lineno"> 1948</span> </div>
+<div class="line"><a id="l01949" name="l01949"></a><span class="lineno"> 1949</span>  <span class="comment">/* set up the dialog */</span></div>
+<div class="line"><a id="l01950" name="l01950"></a><span class="lineno"> 1950</span>  reload_key_entries (builder);</div>
+<div class="line"><a id="l01951" name="l01951"></a><span class="lineno"> 1951</span> </div>
+<div class="line"><a id="l01952" name="l01952"></a><span class="lineno"> 1952</span>  widget = _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;mate-keybinding-dialog&quot;</span>);</div>
+<div class="line"><a id="l01953" name="l01953"></a><span class="lineno"> 1953</span>  gtk_window_set_default_size (GTK_WINDOW (widget), 400, 500);</div>
+<div class="line"><a id="l01954" name="l01954"></a><span class="lineno"> 1954</span>  widget = _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;label-suggest&quot;</span>);</div>
+<div class="line"><a id="l01955" name="l01955"></a><span class="lineno"> 1955</span>  gtk_label_set_line_wrap (GTK_LABEL (widget), <a class="code hl_define" href="afmparse_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a>);</div>
+<div class="line"><a id="l01956" name="l01956"></a><span class="lineno"> 1956</span>  gtk_label_set_max_width_chars (GTK_LABEL (widget), 60);</div>
+<div class="line"><a id="l01957" name="l01957"></a><span class="lineno"> 1957</span> </div>
+<div class="line"><a id="l01958" name="l01958"></a><span class="lineno"> 1958</span>  widget = _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;mate-keybinding-dialog&quot;</span>);</div>
+<div class="line"><a id="l01959" name="l01959"></a><span class="lineno"> 1959</span>  <a class="code hl_function" href="capplet-util_8c.html#a116c9b89862571190532b2b18fd5f022">capplet_set_icon</a> (widget, <span class="stringliteral">&quot;preferences-desktop-keyboard-shortcuts&quot;</span>);</div>
+<div class="line"><a id="l01960" name="l01960"></a><span class="lineno"> 1960</span>  gtk_widget_show (widget);</div>
+<div class="line"><a id="l01961" name="l01961"></a><span class="lineno"> 1961</span> </div>
+<div class="line"><a id="l01962" name="l01962"></a><span class="lineno"> 1962</span>  g_signal_connect (widget, <span class="stringliteral">&quot;key_press_event&quot;</span>, G_CALLBACK (maybe_block_accels), <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l01963" name="l01963"></a><span class="lineno"> 1963</span>  g_signal_connect (widget, <span class="stringliteral">&quot;response&quot;</span>, G_CALLBACK (cb_dialog_response), builder);</div>
+<div class="line"><a id="l01964" name="l01964"></a><span class="lineno"> 1964</span> </div>
+<div class="line"><a id="l01965" name="l01965"></a><span class="lineno"> 1965</span>  selection = gtk_tree_view_get_selection (GTK_TREE_VIEW (treeview));</div>
+<div class="line"><a id="l01966" name="l01966"></a><span class="lineno"> 1966</span>  g_signal_connect (selection, <span class="stringliteral">&quot;changed&quot;</span>,</div>
+<div class="line"><a id="l01967" name="l01967"></a><span class="lineno"> 1967</span>                    G_CALLBACK (selection_changed),</div>
+<div class="line"><a id="l01968" name="l01968"></a><span class="lineno"> 1968</span>            _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;remove-button&quot;</span>));</div>
+<div class="line"><a id="l01969" name="l01969"></a><span class="lineno"> 1969</span> </div>
+<div class="line"><a id="l01970" name="l01970"></a><span class="lineno"> 1970</span>  <span class="comment">/* setup the custom shortcut dialog */</span></div>
+<div class="line"><a id="l01971" name="l01971"></a><span class="lineno"> 1971</span>  custom_shortcut_dialog = _gtk_builder_get_widget (builder,</div>
+<div class="line"><a id="l01972" name="l01972"></a><span class="lineno"> 1972</span>                                                    <span class="stringliteral">&quot;custom-shortcut-dialog&quot;</span>);</div>
+<div class="line"><a id="l01973" name="l01973"></a><span class="lineno"> 1973</span>  custom_shortcut_name_entry = _gtk_builder_get_widget (builder,</div>
+<div class="line"><a id="l01974" name="l01974"></a><span class="lineno"> 1974</span>                                                        <span class="stringliteral">&quot;custom-shortcut-name-entry&quot;</span>);</div>
+<div class="line"><a id="l01975" name="l01975"></a><span class="lineno"> 1975</span>  custom_shortcut_command_entry = _gtk_builder_get_widget (builder,</div>
+<div class="line"><a id="l01976" name="l01976"></a><span class="lineno"> 1976</span>                                                           <span class="stringliteral">&quot;custom-shortcut-command-entry&quot;</span>);</div>
+<div class="line"><a id="l01977" name="l01977"></a><span class="lineno"> 1977</span>  gtk_dialog_set_default_response (GTK_DIALOG (custom_shortcut_dialog),</div>
+<div class="line"><a id="l01978" name="l01978"></a><span class="lineno"> 1978</span>                   GTK_RESPONSE_OK);</div>
+<div class="line"><a id="l01979" name="l01979"></a><span class="lineno"> 1979</span>  gtk_window_set_transient_for (GTK_WINDOW (custom_shortcut_dialog),</div>
+<div class="line"><a id="l01980" name="l01980"></a><span class="lineno"> 1980</span>                                GTK_WINDOW (widget));</div>
+<div class="line"><a id="l01981" name="l01981"></a><span class="lineno"> 1981</span>  button = _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;custom-shortcut-command-button&quot;</span>);</div>
+<div class="line"><a id="l01982" name="l01982"></a><span class="lineno"> 1982</span>  widget = _gtk_builder_get_widget (builder, <span class="stringliteral">&quot;custom-shortcut-application-dialog&quot;</span>);</div>
+<div class="line"><a id="l01983" name="l01983"></a><span class="lineno"> 1983</span>  g_signal_connect_swapped (button, <span class="stringliteral">&quot;clicked&quot;</span>, G_CALLBACK (gtk_dialog_run), widget);</div>
+<div class="line"><a id="l01984" name="l01984"></a><span class="lineno"> 1984</span>  g_signal_connect (widget, <span class="stringliteral">&quot;response&quot;</span>, G_CALLBACK (cb_app_dialog_response), <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l01985" name="l01985"></a><span class="lineno"> 1985</span>  widget = gtk_app_chooser_dialog_get_widget (GTK_APP_CHOOSER_DIALOG (widget));</div>
+<div class="line"><a id="l01986" name="l01986"></a><span class="lineno"> 1986</span>  gtk_app_chooser_widget_set_show_all (GTK_APP_CHOOSER_WIDGET (widget), <a class="code hl_define" href="afmparse_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a>);</div>
+<div class="line"><a id="l01987" name="l01987"></a><span class="lineno"> 1987</span>}</div>
 <div class="line"><a id="l01988" name="l01988"></a><span class="lineno"> 1988</span> </div>
-<div class="line"><a id="l01989" name="l01989"></a><span class="lineno"> 1989</span>  marco_settings = g_settings_new (<span class="stringliteral">&quot;org.mate.Marco.general&quot;</span>);</div>
-<div class="line"><a id="l01990" name="l01990"></a><span class="lineno"> 1990</span> </div>
-<div class="line"><a id="l01991" name="l01991"></a><span class="lineno"> 1991</span>  setup_dialog (builder, marco_settings);</div>
-<div class="line"><a id="l01992" name="l01992"></a><span class="lineno"> 1992</span> </div>
-<div class="line"><a id="l01993" name="l01993"></a><span class="lineno"> 1993</span>  gtk_main ();</div>
+<div class="line"><a id="l01989" name="l01989"></a><span class="lineno"> 1989</span><span class="keyword">static</span> <span class="keywordtype">void</span></div>
+<div class="line"><a id="l01990" name="l01990"></a><span class="lineno"> 1990</span>on_window_manager_change (<span class="keyword">const</span> <span class="keywordtype">char</span> *wm_name, GtkBuilder *builder)</div>
+<div class="line"><a id="l01991" name="l01991"></a><span class="lineno"> 1991</span>{</div>
+<div class="line"><a id="l01992" name="l01992"></a><span class="lineno"> 1992</span>  reload_key_entries (builder);</div>
+<div class="line"><a id="l01993" name="l01993"></a><span class="lineno"> 1993</span>}</div>
 <div class="line"><a id="l01994" name="l01994"></a><span class="lineno"> 1994</span> </div>
-<div class="line"><a id="l01995" name="l01995"></a><span class="lineno"> 1995</span>  g_object_unref (marco_settings);</div>
-<div class="line"><a id="l01996" name="l01996"></a><span class="lineno"> 1996</span>  g_object_unref (builder);</div>
-<div class="line"><a id="l01997" name="l01997"></a><span class="lineno"> 1997</span>  <span class="keywordflow">return</span> 0;</div>
-<div class="line"><a id="l01998" name="l01998"></a><span class="lineno"> 1998</span>}</div>
+<div class="line"><a id="l01995" name="l01995"></a><span class="lineno"> 1995</span><span class="keywordtype">int</span></div>
+<div class="foldopen" id="foldopen01996" data-start="{" data-end="}">
+<div class="line"><a id="l01996" name="l01996"></a><span class="lineno"><a class="line" href="mate-keybinding-properties_8c.html#a0ddf1224851353fc92bfbff6f499fa97"> 1996</a></span><a class="code hl_function" href="testboxes_8c.html#a840291bc02cba5474a4cb46a9b9566fe">main</a> (<span class="keywordtype">int</span> argc, <span class="keywordtype">char</span> *argv[])</div>
+<div class="line"><a id="l01997" name="l01997"></a><span class="lineno"> 1997</span>{</div>
+<div class="line"><a id="l01998" name="l01998"></a><span class="lineno"> 1998</span>  GtkBuilder *builder;</div>
+<div class="line"><a id="l01999" name="l01999"></a><span class="lineno"> 1999</span>  GSettings *marco_settings;</div>
+<div class="line"><a id="l02000" name="l02000"></a><span class="lineno"> 2000</span> </div>
+<div class="line"><a id="l02001" name="l02001"></a><span class="lineno"> 2001</span>  <a class="code hl_function" href="capplet-util_8c.html#aa5bf2ec8e7c6cd774c17285cb5e8ca63">capplet_init</a> (<a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>, &amp;argc, &amp;argv);</div>
+<div class="line"><a id="l02002" name="l02002"></a><span class="lineno"> 2002</span> </div>
+<div class="line"><a id="l02003" name="l02003"></a><span class="lineno"> 2003</span>  <a class="code hl_function" href="activate-settings-daemon_8c.html#aabdad2b2078cf534ddfad254fdd80ca9">activate_settings_daemon</a> ();</div>
+<div class="line"><a id="l02004" name="l02004"></a><span class="lineno"> 2004</span> </div>
+<div class="line"><a id="l02005" name="l02005"></a><span class="lineno"> 2005</span>  builder = gtk_builder_new_from_resource (<span class="stringliteral">&quot;/org/mate/mcc/keybindings/mate-keybinding-properties.ui&quot;</span>);</div>
+<div class="line"><a id="l02006" name="l02006"></a><span class="lineno"> 2006</span> </div>
+<div class="line"><a id="l02007" name="l02007"></a><span class="lineno"> 2007</span>  <a class="code hl_function" href="mate-control-center_2capplets_2common_2wm-common_8c.html#afa00dd6e9af24e12015d0f2fa30921c1">wm_common_register_window_manager_change</a> ((GFunc) on_window_manager_change, builder);</div>
+<div class="line"><a id="l02008" name="l02008"></a><span class="lineno"> 2008</span> </div>
+<div class="line"><a id="l02009" name="l02009"></a><span class="lineno"> 2009</span>  marco_settings = g_settings_new (<span class="stringliteral">&quot;org.mate.Marco.general&quot;</span>);</div>
+<div class="line"><a id="l02010" name="l02010"></a><span class="lineno"> 2010</span> </div>
+<div class="line"><a id="l02011" name="l02011"></a><span class="lineno"> 2011</span>  setup_dialog (builder, marco_settings);</div>
+<div class="line"><a id="l02012" name="l02012"></a><span class="lineno"> 2012</span> </div>
+<div class="line"><a id="l02013" name="l02013"></a><span class="lineno"> 2013</span>  gtk_main ();</div>
+<div class="line"><a id="l02014" name="l02014"></a><span class="lineno"> 2014</span> </div>
+<div class="line"><a id="l02015" name="l02015"></a><span class="lineno"> 2015</span>  g_object_unref (marco_settings);</div>
+<div class="line"><a id="l02016" name="l02016"></a><span class="lineno"> 2016</span>  g_object_unref (builder);</div>
+<div class="line"><a id="l02017" name="l02017"></a><span class="lineno"> 2017</span>  <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l02018" name="l02018"></a><span class="lineno"> 2018</span>}</div>
 </div>
-<div class="line"><a id="l01999" name="l01999"></a><span class="lineno"> 1999</span> </div>
-<div class="line"><a id="l02000" name="l02000"></a><span class="lineno"> 2000</span><span class="comment">/*</span></div>
-<div class="line"><a id="l02001" name="l02001"></a><span class="lineno"> 2001</span><span class="comment"> * vim: sw=2 ts=8 cindent noai bs=2</span></div>
-<div class="line"><a id="l02002" name="l02002"></a><span class="lineno"> 2002</span><span class="comment"> */</span></div>
+<div class="line"><a id="l02019" name="l02019"></a><span class="lineno"> 2019</span> </div>
+<div class="line"><a id="l02020" name="l02020"></a><span class="lineno"> 2020</span><span class="comment">/*</span></div>
+<div class="line"><a id="l02021" name="l02021"></a><span class="lineno"> 2021</span><span class="comment"> * vim: sw=2 ts=8 cindent noai bs=2</span></div>
+<div class="line"><a id="l02022" name="l02022"></a><span class="lineno"> 2022</span><span class="comment"> */</span></div>
 <div class="ttc" id="aacme_8h_html_a53ba42873949ed19f570feb354c80069"><div class="ttname"><a href="acme_8h.html#a53ba42873949ed19f570feb354c80069">key</a></div><div class="ttdeci">Key * key</div><div class="ttdef"><b>Definition</b> <a href="acme_8h_source.html#l00075">acme.h:75</a></div></div>
 <div class="ttc" id="aactivate-settings-daemon_8c_html_aabdad2b2078cf534ddfad254fdd80ca9"><div class="ttname"><a href="activate-settings-daemon_8c.html#aabdad2b2078cf534ddfad254fdd80ca9">activate_settings_daemon</a></div><div class="ttdeci">gboolean activate_settings_daemon(void)</div><div class="ttdef"><b>Definition</b> <a href="activate-settings-daemon_8c_source.html#l00026">activate-settings-daemon.c:26</a></div></div>
 <div class="ttc" id="aactivate-settings-daemon_8h_html"><div class="ttname"><a href="activate-settings-daemon_8h.html">activate-settings-daemon.h</a></div></div>
