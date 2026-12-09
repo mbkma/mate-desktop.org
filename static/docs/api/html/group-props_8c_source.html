@@ -271,10 +271,10 @@ $(function(){initNavTree('group-props_8c_source.html','',''); });
 <div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>  <span class="keywordtype">int</span> i;</div>
 <div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>  <a class="code hl_typedef" href="display-private_8h.html#a632d87b373fe4d9d13829e4584949f62">MetaGroupPropHooks</a> *hooks;</div>
 <div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span> </div>
-<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>  g_assert (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8694d56ca81bc745684449ef570d5cf8">group_prop_hooks</a> == <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>  g_assert (display-&gt;group_prop_hooks == <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
 <div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span> </div>
-<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>  display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8694d56ca81bc745684449ef570d5cf8">group_prop_hooks</a> = g_new0 (<a class="code hl_typedef" href="display-private_8h.html#a632d87b373fe4d9d13829e4584949f62">MetaGroupPropHooks</a>, <a class="code hl_define" href="group-props_8c.html#a61256b6eb1df2d3621df40241464980b">N_HOOKS</a>);</div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>  hooks = display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8694d56ca81bc745684449ef570d5cf8">group_prop_hooks</a>;</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>  display-&gt;group_prop_hooks = g_new0 (<a class="code hl_typedef" href="display-private_8h.html#a632d87b373fe4d9d13829e4584949f62">MetaGroupPropHooks</a>, <a class="code hl_define" href="group-props_8c.html#a61256b6eb1df2d3621df40241464980b">N_HOOKS</a>);</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>  hooks = display-&gt;group_prop_hooks;</div>
 <div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span> </div>
 <div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>  i = 0;</div>
 <div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span> </div>
@@ -304,10 +304,10 @@ $(function(){initNavTree('group-props_8c_source.html','',''); });
 <div class="foldopen" id="foldopen00204" data-start="{" data-end="}">
 <div class="line"><a id="l00204" name="l00204"></a><span class="lineno"><a class="line" href="group-props_8c.html#a60fa8278549066fb9363eac5fc472723">  204</a></span><a class="code hl_function" href="group-props_8c.html#a60fa8278549066fb9363eac5fc472723">meta_display_free_group_prop_hooks</a> (<a class="code hl_typedef" href="types_8h.html#ae50e85fc87a845eeb59e09c5fcfb02ed">MetaDisplay</a> *display)</div>
 <div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>{</div>
-<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  g_assert (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8694d56ca81bc745684449ef570d5cf8">group_prop_hooks</a> != <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  g_assert (display-&gt;group_prop_hooks != <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
 <div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span> </div>
-<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>  g_free (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8694d56ca81bc745684449ef570d5cf8">group_prop_hooks</a>);</div>
-<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>  display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8694d56ca81bc745684449ef570d5cf8">group_prop_hooks</a> = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>  g_free (display-&gt;group_prop_hooks);</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>  display-&gt;group_prop_hooks = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>}</div>
 </div>
 <div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span> </div>
@@ -324,8 +324,8 @@ $(function(){initNavTree('group-props_8c_source.html','',''); });
 <div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>  i = 0;</div>
 <div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>  <span class="keywordflow">while</span> (i &lt; <a class="code hl_define" href="group-props_8c.html#a61256b6eb1df2d3621df40241464980b">N_HOOKS</a>)</div>
 <div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>    {</div>
-<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>      <span class="keywordflow">if</span> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8694d56ca81bc745684449ef570d5cf8">group_prop_hooks</a>[i].property == property)</div>
-<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>        <span class="keywordflow">return</span> &amp;display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8694d56ca81bc745684449ef570d5cf8">group_prop_hooks</a>[i];</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>      <span class="keywordflow">if</span> (display-&gt;group_prop_hooks[i].property == property)</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>        <span class="keywordflow">return</span> &amp;display-&gt;group_prop_hooks[i];</div>
 <div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span> </div>
 <div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>      ++i;</div>
 <div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>    }</div>
@@ -344,7 +344,6 @@ $(function(){initNavTree('group-props_8c_source.html','',''); });
 <div class="ttc" id="agroup-props_8c_html_abb692bdf217dfa4c489935f575a5e607"><div class="ttname"><a href="group-props_8c.html#abb692bdf217dfa4c489935f575a5e607">InitValueFunc</a></div><div class="ttdeci">void(* InitValueFunc)(MetaDisplay *display, Atom property, MetaPropValue *value)</div><div class="ttdef"><b>Definition</b> <a href="#l00030">group-props.c:30</a></div></div>
 <div class="ttc" id="agroup-props_8h_html"><div class="ttname"><a href="group-props_8h.html">group-props.h</a></div></div>
 <div class="ttc" id="astructMetaPropValue_html"><div class="ttname"><a href="structMetaPropValue.html">MetaPropValue</a></div><div class="ttdef"><b>Definition</b> <a href="xprops_8h_source.html#l00164">xprops.h:165</a></div></div>
-<div class="ttc" id="astruct__MetaDisplay_html_a8694d56ca81bc745684449ef570d5cf8"><div class="ttname"><a href="struct__MetaDisplay.html#a8694d56ca81bc745684449ef570d5cf8">_MetaDisplay::group_prop_hooks</a></div><div class="ttdeci">MetaGroupPropHooks * group_prop_hooks</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00348">display-private.h:348</a></div></div>
 <div class="ttc" id="astruct__MetaGroup_html_a1edb2eb3f53645632140c5aba8210650"><div class="ttname"><a href="struct__MetaGroup.html#a1edb2eb3f53645632140c5aba8210650">_MetaGroup::startup_id</a></div><div class="ttdeci">char * startup_id</div><div class="ttdef"><b>Definition</b> <a href="group-private_8h_source.html#l00035">group-private.h:35</a></div></div>
 <div class="ttc" id="astruct__MetaGroup_html_a8a1e3c3706626867cdbf883e41375b2d"><div class="ttname"><a href="struct__MetaGroup.html#a8a1e3c3706626867cdbf883e41375b2d">_MetaGroup::display</a></div><div class="ttdeci">MetaDisplay * display</div><div class="ttdef"><b>Definition</b> <a href="group-private_8h_source.html#l00032">group-private.h:32</a></div></div>
 <div class="ttc" id="astruct__MetaGroup_html_a96c099f8977e1b6c613c52854e80cbad"><div class="ttname"><a href="struct__MetaGroup.html#a96c099f8977e1b6c613c52854e80cbad">_MetaGroup::group_leader</a></div><div class="ttdeci">Window group_leader</div><div class="ttdef"><b>Definition</b> <a href="group-private_8h_source.html#l00034">group-private.h:34</a></div></div>

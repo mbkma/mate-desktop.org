@@ -92,6 +92,8 @@ var dir_ef4a2a680895ee400abaed0d8fd92203 =
     [ "panel-util.h", "panel-util_8h.html", "panel-util_8h" ],
     [ "panel-widget.c", "panel-widget_8c.html", "panel-widget_8c" ],
     [ "panel-widget.h", "panel-widget_8h.html", "panel-widget_8h" ],
+    [ "panel-xdg-output.c", "panel-xdg-output_8c.html", "panel-xdg-output_8c" ],
+    [ "panel-xdg-output.h", "panel-xdg-output_8h.html", "panel-xdg-output_8h" ],
     [ "panel-xutils.c", "panel-xutils_8c.html", "panel-xutils_8c" ],
     [ "panel-xutils.h", "panel-xutils_8h.html", "panel-xutils_8h" ],
     [ "panel.c", "panel_8c.html", "panel_8c" ],

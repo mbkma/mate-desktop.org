@@ -1,5 +1,7 @@
 var NAVTREEINDEX121 =
 {
+"mateweather-timezone_8c.html#a8ff1584c8e9f7c00a932652d508832b7":[14,0,0,10,0,6,1],
+"mateweather-timezone_8c.html#a9f5b593f037661325e4f379adeb45f7c":[14,0,0,10,0,6,13],
 "mateweather-timezone_8c.html#a9feeac4d19060f371e6d4dcc323eff01":[14,0,0,10,0,6,15],
 "mateweather-timezone_8c.html#ac07fc9d0991fc1d2c9f8ec3b4e8e1630":[14,0,0,10,0,6,14],
 "mateweather-timezone_8c.html#ad35c552dc7ca22594eb4b34d13f20da0":[14,0,0,10,0,6,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX121 =
 "math-equation_8h.html#ac9c59cb183eb0b55d10d21b611660d85":[14,0,0,13,0,19,30],
 "math-equation_8h.html#ad152397785f92ddb82f37d2a9022ccb7":[14,0,0,13,0,19,46],
 "math-equation_8h.html#ad17af02d7ca7623e3d3405186c3309bc":[14,0,0,13,0,19,12],
-"math-equation_8h.html#ad18b878912e9d4481df20f29c9897abc":[14,0,0,13,0,19,17],
-"math-equation_8h.html#ae314afe4abf7b69a0e2c36d496693a24":[14,0,0,13,0,19,8],
-"math-equation_8h.html#aeadde25af859a225eced9654283432b6":[14,0,0,13,0,19,10]
+"math-equation_8h.html#ad18b878912e9d4481df20f29c9897abc":[14,0,0,13,0,19,17]
 };

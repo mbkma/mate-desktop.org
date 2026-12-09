@@ -37,6 +37,7 @@ var panel_widget_8h =
     [ "panel_widget_get_new_pack_index", "panel-widget_8h.html#adde6b64dd8d90705dede3906b9efb1a3", null ],
     [ "panel_widget_get_type", "panel-widget_8h.html#acf539e8e8d3f780d637049ade918d473", null ],
     [ "panel_widget_is_cursor", "panel-widget_8h.html#afbd3bcc34f0724cff92b6eb6801bad35", null ],
+    [ "panel_widget_move_applet", "panel-widget_8h.html#a17da5e36e79c4b41864e450234b82d94", null ],
     [ "panel_widget_new", "panel-widget_8h.html#a42147075b0403b0d235bb30e84a799dd", null ],
     [ "panel_widget_register_open_dialog", "panel-widget_8h.html#a4c96358fe53be2a25c4e73046436ef24", null ],
     [ "panel_widget_reparent", "panel-widget_8h.html#a6f5821c4e85622cdbfca5bc5c40d6142", null ],

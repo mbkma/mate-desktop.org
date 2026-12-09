@@ -18,6 +18,7 @@ var panel_widget_8c =
     [ "panel_widget_get_insert_at_pos", "panel-widget_8c.html#a96d174b445b77641c65697d4f5467d11", null ],
     [ "panel_widget_get_new_pack_index", "panel-widget_8c.html#adde6b64dd8d90705dede3906b9efb1a3", null ],
     [ "panel_widget_is_cursor", "panel-widget_8c.html#afbd3bcc34f0724cff92b6eb6801bad35", null ],
+    [ "panel_widget_move_applet", "panel-widget_8c.html#a17da5e36e79c4b41864e450234b82d94", null ],
     [ "panel_widget_new", "panel-widget_8c.html#a42147075b0403b0d235bb30e84a799dd", null ],
     [ "panel_widget_register_open_dialog", "panel-widget_8c.html#a4c96358fe53be2a25c4e73046436ef24", null ],
     [ "panel_widget_reparent", "panel-widget_8c.html#aa56513e60e7aeee9ebae1b4fa40a8c99", null ],

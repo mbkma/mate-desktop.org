@@ -95,11 +95,12 @@ $(function(){initNavTree('panel-multimonitor_8c.html','',''); });
 <div class="textblock"><code>#include &lt;config.h&gt;</code><br />
 <code>#include &lt;gdk/gdkwayland.h&gt;</code><br />
 <code>#include &quot;<a class="el" href="panel-multimonitor_8h_source.html">panel-multimonitor.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="panel-shell_8h_source.html">panel-shell.h</a>&quot;</code><br />
 <code>#include &lt;string.h&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for panel-multimonitor.c:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="panel-multimonitor_8c__incl.svg" width="526" height="266"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="panel-multimonitor_8c__incl.svg" width="575" height="266"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="panel-multimonitor_8c_source.html">Go to the source code of this file.</a></p>
@@ -117,6 +118,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a432be053ce2be88534108c01657ee5cc" id="r_a432be053ce2be88534108c01657ee5cc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a432be053ce2be88534108c01657ee5cc">panel_multimonitor_y</a> (int monitor)</td></tr>
 <tr class="memitem:a1a709b9613b823e32e16ca0f7214e240" id="r_a1a709b9613b823e32e16ca0f7214e240"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a709b9613b823e32e16ca0f7214e240">panel_multimonitor_width</a> (int monitor)</td></tr>
 <tr class="memitem:a6624592c02d6413ea2749dc8bf0fc02e" id="r_a6624592c02d6413ea2749dc8bf0fc02e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6624592c02d6413ea2749dc8bf0fc02e">panel_multimonitor_height</a> (int monitor)</td></tr>
+<tr class="memitem:aafd922b1cf4a324f71dbcc01a9a87492" id="r_aafd922b1cf4a324f71dbcc01a9a87492"><td class="memItemLeft" align="right" valign="top">char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafd922b1cf4a324f71dbcc01a9a87492">panel_multimonitor_get_monitor_id</a> (int monitor)</td></tr>
+<tr class="memitem:afba41f2b92886af064087bc789d06d2a" id="r_afba41f2b92886af064087bc789d06d2a"><td class="memItemLeft" align="right" valign="top">char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afba41f2b92886af064087bc789d06d2a">panel_multimonitor_get_connector</a> (int monitor)</td></tr>
+<tr class="memitem:a6ba9610b64a5211ac1623c264d485b4c" id="r_a6ba9610b64a5211ac1623c264d485b4c"><td class="memItemLeft" align="right" valign="top">char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ba9610b64a5211ac1623c264d485b4c">panel_multimonitor_get_display_name</a> (int monitor)</td></tr>
 <tr class="memitem:aeabaef3372fa44bbbaba9f538fca7b1b" id="r_aeabaef3372fa44bbbaba9f538fca7b1b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeabaef3372fa44bbbaba9f538fca7b1b">panel_multimonitor_locate_widget_monitor</a> (GtkWidget *widget)</td></tr>
 <tr class="memitem:a28c36045e9656c730a1994fb55c02b3c" id="r_a28c36045e9656c730a1994fb55c02b3c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28c36045e9656c730a1994fb55c02b3c">panel_multimonitor_get_monitor_at_point</a> (int x, int y)</td></tr>
 <tr class="memitem:a3fdd804b2c0122d1a9c687be871550eb" id="r_a3fdd804b2c0122d1a9c687be871550eb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fdd804b2c0122d1a9c687be871550eb">panel_multimonitor_is_at_visible_extreme</a> (int n_monitor, gboolean *leftmost, gboolean *rightmost, gboolean *topmost, gboolean *bottommost)</td></tr>
@@ -145,7 +149,7 @@ Functions</h2></td></tr>
 </div><!-- fragment -->
 <p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00038">38</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="panel-multimonitor_8c_source.html#l00789">panel_multimonitor_has_monitor_ids()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="panel-multimonitor_8c_source.html#l00901">panel_multimonitor_has_monitor_ids()</a>.</p>
 
 </div>
 </div>
@@ -169,9 +173,51 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00726">726</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00838">838</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 <p class="reference">References <a class="el" href="jpegint-8a_8h_source.html#l00262">MAX</a>, and <a class="el" href="jpegint-8a_8h_source.html#l00264">MIN</a>.</p>
+
+</div>
+</div>
+<a id="afba41f2b92886af064087bc789d06d2a" name="afba41f2b92886af064087bc789d06d2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afba41f2b92886af064087bc789d06d2a">&#9670;&#160;</a></span>panel_multimonitor_get_connector()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char * panel_multimonitor_get_connector </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>monitor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00653">653</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+
+<p class="reference">References <a class="el" href="clock_8c_source.html#l00065">GDK_IS_X11_DISPLAY</a>, <a class="el" href="async-getprop_8c_source.html#l00044">NULL</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00884">panel_multimonitor_get_gdk_monitor()</a>, and <a class="el" href="panel-xdg-output_8c_source.html#l00190">panel_xdg_output_get_name()</a>.</p>
+
+</div>
+</div>
+<a id="a6ba9610b64a5211ac1623c264d485b4c" name="a6ba9610b64a5211ac1623c264d485b4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ba9610b64a5211ac1623c264d485b4c">&#9670;&#160;</a></span>panel_multimonitor_get_display_name()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char * panel_multimonitor_get_display_name </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>monitor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00672">672</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+
+<p class="reference">References <a class="el" href="clock_8c_source.html#l00065">GDK_IS_X11_DISPLAY</a>, <a class="el" href="mate-monitor-info_8c_source.html#l00557">mate_monitor_info_get_display_name()</a>, <a class="el" href="mate-monitor-info_8c_source.html#l00381">mate_monitor_info_get_for_display()</a>, <a class="el" href="mate-monitor-info_8c_source.html#l00423">mate_monitor_info_has_protocol()</a>, <a class="el" href="async-getprop_8c_source.html#l00044">NULL</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00884">panel_multimonitor_get_gdk_monitor()</a>, and <a class="el" href="panel-xdg-output_8c_source.html#l00198">panel_xdg_output_get_description()</a>.</p>
 
 </div>
 </div>
@@ -190,9 +236,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00800">800</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00912">912</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
-<p class="reference">References <a class="el" href="mate-monitor-info_8c_source.html#l00381">mate_monitor_info_get_for_display()</a>, <a class="el" href="mate-monitor-info_8c_source.html#l00537">mate_monitor_info_get_id()</a>, <a class="el" href="jpegint-8a_8h_source.html#l00262">MAX</a>, <a class="el" href="async-getprop_8c_source.html#l00044">NULL</a>, and <a class="el" href="panel-multimonitor_8c_source.html#l00789">panel_multimonitor_has_monitor_ids()</a>.</p>
+<p class="reference">References <a class="el" href="mate-monitor-info_8c_source.html#l00381">mate_monitor_info_get_for_display()</a>, <a class="el" href="mate-monitor-info_8c_source.html#l00537">mate_monitor_info_get_id()</a>, <a class="el" href="jpegint-8a_8h_source.html#l00262">MAX</a>, <a class="el" href="async-getprop_8c_source.html#l00044">NULL</a>, and <a class="el" href="panel-multimonitor_8c_source.html#l00901">panel_multimonitor_has_monitor_ids()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="panel-toplevel_8c_source.html#l05727">panel_toplevel_adopt_monitor_index()</a>.</p>
 
@@ -213,11 +259,11 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00772">772</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00884">884</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 <p class="reference">References <a class="el" href="async-getprop_8c_source.html#l00044">NULL</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="mate-panel_2wayland-backend_8c_source.html#l00159">wayland_panel_toplevel_update_placement()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="panel-multimonitor_8c_source.html#l00653">panel_multimonitor_get_connector()</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00672">panel_multimonitor_get_display_name()</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00602">panel_multimonitor_get_monitor_id()</a>, and <a class="el" href="mate-panel_2wayland-backend_8c_source.html#l00159">wayland_panel_toplevel_update_placement()</a>.</p>
 
 </div>
 </div>
@@ -240,7 +286,28 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00624">624</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00736">736</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+
+</div>
+</div>
+<a id="aafd922b1cf4a324f71dbcc01a9a87492" name="aafd922b1cf4a324f71dbcc01a9a87492"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafd922b1cf4a324f71dbcc01a9a87492">&#9670;&#160;</a></span>panel_multimonitor_get_monitor_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char * panel_multimonitor_get_monitor_id </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>monitor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00602">602</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+
+<p class="reference">References <a class="el" href="mate-monitor-info_8c_source.html#l00381">mate_monitor_info_get_for_display()</a>, <a class="el" href="mate-monitor-info_8c_source.html#l00537">mate_monitor_info_get_id()</a>, <a class="el" href="async-getprop_8c_source.html#l00044">NULL</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00884">panel_multimonitor_get_gdk_monitor()</a>, and <a class="el" href="panel-multimonitor_8c_source.html#l00901">panel_multimonitor_has_monitor_ids()</a>.</p>
 
 </div>
 </div>
@@ -259,7 +326,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00828">828</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00940">940</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 <p class="reference">References <a class="el" href="mate-monitor-info_8c_source.html#l00381">mate_monitor_info_get_for_display()</a>, and <a class="el" href="mate-monitor-info_8c_source.html#l00598">mate_monitor_info_is_primary()</a>.</p>
 
@@ -282,11 +349,11 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00789">789</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00901">901</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 <p class="reference">References <a class="el" href="afmparse_8h_source.html#l00086">FALSE</a>, and <a class="el" href="panel-multimonitor_8c_source.html#l00038">GDK_IS_X11_DISPLAY</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="panel-multimonitor_8c_source.html#l00800">panel_multimonitor_get_entries()</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00475">panel_multimonitor_init()</a>, <a class="el" href="panel-toplevel_8c_source.html#l05727">panel_toplevel_adopt_monitor_index()</a>, and <a class="el" href="panel-toplevel_8c_source.html#l05755">panel_toplevel_set_monitor()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="panel-multimonitor_8c_source.html#l00912">panel_multimonitor_get_entries()</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00602">panel_multimonitor_get_monitor_id()</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00480">panel_multimonitor_init()</a>, <a class="el" href="panel-toplevel_8c_source.html#l05727">panel_toplevel_adopt_monitor_index()</a>, and <a class="el" href="panel-toplevel_8c_source.html#l05755">panel_toplevel_set_monitor()</a>.</p>
 
 </div>
 </div>
@@ -305,7 +372,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00588">588</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00595">595</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 </div>
 </div>
@@ -324,11 +391,11 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00475">475</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00480">480</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
-<p class="reference">References <a class="el" href="afmparse_8h_source.html#l00086">FALSE</a>, <a class="el" href="clock_8c_source.html#l00065">GDK_IS_X11_DISPLAY</a>, <a class="el" href="mate-monitor-info_8c_source.html#l00381">mate_monitor_info_get_for_display()</a>, <a class="el" href="async-getprop_8c_source.html#l00044">NULL</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00789">panel_multimonitor_has_monitor_ids()</a>, and <a class="el" href="afmparse_8h_source.html#l00085">TRUE</a>.</p>
+<p class="reference">References <a class="el" href="afmparse_8h_source.html#l00086">FALSE</a>, <a class="el" href="clock_8c_source.html#l00065">GDK_IS_X11_DISPLAY</a>, <a class="el" href="mate-monitor-info_8c_source.html#l00381">mate_monitor_info_get_for_display()</a>, <a class="el" href="async-getprop_8c_source.html#l00044">NULL</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00901">panel_multimonitor_has_monitor_ids()</a>, and <a class="el" href="afmparse_8h_source.html#l00085">TRUE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="mate-panel_2mate-panel_2main_8c_source.html#l00075">main()</a>, and <a class="el" href="panel-multimonitor_8c_source.html#l00542">panel_multimonitor_reinit()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="mate-panel_2mate-panel_2main_8c_source.html#l00075">main()</a>, and <a class="el" href="panel-multimonitor_8c_source.html#l00547">panel_multimonitor_reinit()</a>.</p>
 
 </div>
 </div>
@@ -366,7 +433,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00678">678</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00790">790</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 <p class="reference">References <a class="el" href="afmparse_8h_source.html#l00086">FALSE</a>, and <a class="el" href="afmparse_8h_source.html#l00085">TRUE</a>.</p>
 
@@ -389,7 +456,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00595">595</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00707">707</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 <p class="reference">References <a class="el" href="async-getprop_8c_source.html#l00044">NULL</a>.</p>
 
@@ -410,7 +477,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00561">561</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00568">568</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="panel-toplevel_8c_source.html#l05727">panel_toplevel_adopt_monitor_index()</a>, and <a class="el" href="panel-toplevel_8c_source.html#l05755">panel_toplevel_set_monitor()</a>.</p>
 
@@ -431,9 +498,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00542">542</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00547">547</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
-<p class="reference">References <a class="el" href="afmparse_8h_source.html#l00086">FALSE</a>, and <a class="el" href="panel-multimonitor_8c_source.html#l00475">panel_multimonitor_init()</a>.</p>
+<p class="reference">References <a class="el" href="afmparse_8h_source.html#l00086">FALSE</a>, <a class="el" href="panel-multimonitor_8c_source.html#l00480">panel_multimonitor_init()</a>, and <a class="el" href="panel-shell_8c_source.html#l00282">panel_shell_monitors_changed()</a>.</p>
 
 </div>
 </div>
@@ -452,7 +519,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00581">581</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00588">588</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 </div>
 </div>
@@ -471,7 +538,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00567">567</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00574">574</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 </div>
 </div>
@@ -490,7 +557,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00574">574</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="panel-multimonitor_8c_source.html#l00581">581</a> of file <a class="el" href="panel-multimonitor_8c_source.html">panel-multimonitor.c</a>.</p>
 
 </div>
 </div>

@@ -1,5 +1,7 @@
 var NAVTREEINDEX137 =
 {
+"na-updater_8h_source.html":[14,0,0,2,0,2,68],
+"nameplate-tile_8c.html":[14,0,0,14,2,15],
 "nameplate-tile_8c.html#aaca485bfa8b5ab80472d8060080ed9c0":[14,0,0,14,2,15,0],
 "nameplate-tile_8c_source.html":[14,0,0,14,2,15],
 "nameplate-tile_8h.html":[14,0,0,14,2,16],
@@ -247,7 +249,5 @@ var NAVTREEINDEX137 =
 "nl80211_8h.html#a1b394ff0f621e37deb5dcc5121adf8d7a5f2f0e265d3d86f50cd24a3736c32db0":[14,0,0,12,10,0,7,133,116],
 "nl80211_8h.html#a1b394ff0f621e37deb5dcc5121adf8d7a614901ea4e882cb7f677bf2613b929f9":[14,0,0,12,10,0,7,133,85],
 "nl80211_8h.html#a1b394ff0f621e37deb5dcc5121adf8d7a625b921274405d56b51fe8c51057733a":[14,0,0,12,10,0,7,133,57],
-"nl80211_8h.html#a1b394ff0f621e37deb5dcc5121adf8d7a62cdba55fd00f895a2a2dfc6ed54e0de":[14,0,0,12,10,0,7,133,126],
-"nl80211_8h.html#a1b394ff0f621e37deb5dcc5121adf8d7a65076df36c5a1d148b3ee1ddf747cf28":[14,0,0,12,10,0,7,133,99],
-"nl80211_8h.html#a1b394ff0f621e37deb5dcc5121adf8d7a65cabab576db333744226edcf4fcc0c7":[14,0,0,12,10,0,7,133,94]
+"nl80211_8h.html#a1b394ff0f621e37deb5dcc5121adf8d7a62cdba55fd00f895a2a2dfc6ed54e0de":[14,0,0,12,10,0,7,133,126]
 };

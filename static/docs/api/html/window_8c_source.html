@@ -316,7 +316,7 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span> </div>
 <div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>  <a class="code hl_function" href="errors_8c.html#ae67782990aafa4526068c521df77e21e">meta_error_trap_push</a> (display);</div>
 <div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span> </div>
-<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>  <span class="keywordflow">if</span> (XGetWindowAttributes (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,xwindow, &amp;attrs))</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>  <span class="keywordflow">if</span> (XGetWindowAttributes (display-&gt;xdisplay,xwindow, &amp;attrs))</div>
 <div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>   {</div>
 <div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>      <span class="keywordflow">if</span>(<a class="code hl_function" href="errors_8c.html#a2348672e01c01213bb1ac3d9b127eef9">meta_error_trap_pop_with_return</a> (display, <a class="code hl_define" href="afmparse_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a>) != Success)</div>
 <div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>       {</div>
@@ -425,13 +425,13 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span> </div>
 <div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>  <a class="code hl_function" href="errors_8c.html#ae67782990aafa4526068c521df77e21e">meta_error_trap_push</a> (display);</div>
 <div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span> </div>
-<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>  XAddToSaveSet (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, xwindow);</div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>  XAddToSaveSet (display-&gt;xdisplay, xwindow);</div>
 <div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span> </div>
 <div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>  event_mask =</div>
 <div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>    PropertyChangeMask | EnterWindowMask | LeaveWindowMask |</div>
 <div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>    FocusChangeMask | ColormapChangeMask;</div>
 <div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span> </div>
-<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>  XSelectInput (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, xwindow, event_mask);</div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>  XSelectInput (display-&gt;xdisplay, xwindow, event_mask);</div>
 <div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span> </div>
 <div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>  has_shape = <a class="code hl_define" href="afmparse_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a>;</div>
 <div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span><span class="preprocessor">#ifdef HAVE_SHAPE</span></div>
@@ -441,9 +441,9 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>      <span class="keywordtype">unsigned</span> w_bounding, h_bounding, w_clip, h_clip;</div>
 <div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>      <span class="keywordtype">int</span> bounding_shaped, clip_shaped;</div>
 <div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span> </div>
-<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>      XShapeSelectInput (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, xwindow, ShapeNotifyMask);</div>
+<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>      XShapeSelectInput (display-&gt;xdisplay, xwindow, ShapeNotifyMask);</div>
 <div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span> </div>
-<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>      XShapeQueryExtents (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, xwindow,</div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>      XShapeQueryExtents (display-&gt;xdisplay, xwindow,</div>
 <div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>                          &amp;bounding_shaped, &amp;x_bounding, &amp;y_bounding,</div>
 <div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>                          &amp;w_bounding, &amp;h_bounding,</div>
 <div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>                          &amp;clip_shaped, &amp;x_clip, &amp;y_clip,</div>
@@ -460,7 +460,7 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span> </div>
 <div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>  <span class="comment">/* Get rid of any borders */</span></div>
 <div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>  <span class="keywordflow">if</span> (attrs-&gt;border_width != 0)</div>
-<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span>    XSetWindowBorderWidth (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, xwindow, 0);</div>
+<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span>    XSetWindowBorderWidth (display-&gt;xdisplay, xwindow, 0);</div>
 <div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span> </div>
 <div class="line"><a id="l00368" name="l00368"></a><span class="lineno">  368</span>  <span class="comment">/* Get rid of weird gravities */</span></div>
 <div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span>  <span class="keywordflow">if</span> (attrs-&gt;win_gravity != NorthWestGravity)</div>
@@ -469,7 +469,7 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span> </div>
 <div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span>      set_attrs.win_gravity = NorthWestGravity;</div>
 <div class="line"><a id="l00374" name="l00374"></a><span class="lineno">  374</span> </div>
-<div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>      XChangeWindowAttributes (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>      XChangeWindowAttributes (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00376" name="l00376"></a><span class="lineno">  376</span>                               xwindow,</div>
 <div class="line"><a id="l00377" name="l00377"></a><span class="lineno">  377</span>                               CWWinGravity,</div>
 <div class="line"><a id="l00378" name="l00378"></a><span class="lineno">  378</span>                               &amp;set_attrs);</div>
@@ -507,7 +507,7 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l00410" name="l00410"></a><span class="lineno">  410</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00411" name="l00411"></a><span class="lineno">  411</span> </div>
 <div class="line"><a id="l00412" name="l00412"></a><span class="lineno">  412</span>  window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a81e84528ab7970f830815a05e5ebfe2f">screen</a> = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
-<div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span>  tmp = display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a3c9361faac6299e7941837fc19594075">screens</a>;</div>
+<div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span>  tmp = display-&gt;screens;</div>
 <div class="line"><a id="l00414" name="l00414"></a><span class="lineno">  414</span>  <span class="keywordflow">while</span> (tmp != <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
 <div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span>    {</div>
 <div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span>      <a class="code hl_typedef" href="types_8h.html#aae2847f3f4fee92c0873123018cfe3ce">MetaScreen</a> *scr = tmp-&gt;data;</div>
@@ -948,7 +948,7 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l00851" name="l00851"></a><span class="lineno">  851</span><span class="comment">   * And we shouldn&#39;t unminimize windows if they were initially</span></div>
 <div class="line"><a id="l00852" name="l00852"></a><span class="lineno">  852</span><span class="comment">   * iconic.</span></div>
 <div class="line"><a id="l00853" name="l00853"></a><span class="lineno">  853</span><span class="comment">   */</span></div>
-<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span>  <span class="keywordflow">if</span> (!display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a48b543b22a9ff9ede2600657062ace47">display_opening</a> &amp;&amp; !window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a7694bd7db53515661a50c0f80e0de958">initially_iconic</a>)</div>
+<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span>  <span class="keywordflow">if</span> (!display-&gt;display_opening &amp;&amp; !window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a7694bd7db53515661a50c0f80e0de958">initially_iconic</a>)</div>
 <div class="line"><a id="l00855" name="l00855"></a><span class="lineno">  855</span>    unminimize_window_and_all_transient_parents (window);</div>
 <div class="line"><a id="l00856" name="l00856"></a><span class="lineno">  856</span> </div>
 <div class="line"><a id="l00857" name="l00857"></a><span class="lineno">  857</span>  <a class="code hl_function" href="errors_8c.html#afaf2e3185905b75661b7fca098501b70">meta_error_trap_pop</a> (display, <a class="code hl_define" href="afmparse_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a>); <span class="comment">/* pop the XSync()-reducing trap */</span></div>
@@ -3546,7 +3546,7 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l03409" name="l03409"></a><span class="lineno"> 3409</span><span class="keyword">static</span> gboolean</div>
 <div class="line"><a id="l03410" name="l03410"></a><span class="lineno"> 3410</span>static_gravity_works (<a class="code hl_typedef" href="types_8h.html#ae50e85fc87a845eeb59e09c5fcfb02ed">MetaDisplay</a> *display)</div>
 <div class="line"><a id="l03411" name="l03411"></a><span class="lineno"> 3411</span>{</div>
-<div class="line"><a id="l03412" name="l03412"></a><span class="lineno"> 3412</span>  <span class="keywordflow">return</span> display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a841a4b5e13edd26bd81a72f7363da297">static_gravity_works</a>;</div>
+<div class="line"><a id="l03412" name="l03412"></a><span class="lineno"> 3412</span>  <span class="keywordflow">return</span> display-&gt;static_gravity_works;</div>
 <div class="line"><a id="l03413" name="l03413"></a><span class="lineno"> 3413</span>}</div>
 <div class="line"><a id="l03414" name="l03414"></a><span class="lineno"> 3414</span> </div>
 <div class="line"><a id="l03415" name="l03415"></a><span class="lineno"> 3415</span><span class="preprocessor">#ifdef HAVE_XSYNC</span></div>
@@ -5396,12 +5396,12 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l05219" name="l05219"></a><span class="lineno"> 5219</span>          <span class="keywordtype">char</span> *str2;</div>
 <div class="line"><a id="l05220" name="l05220"></a><span class="lineno"> 5220</span> </div>
 <div class="line"><a id="l05221" name="l05221"></a><span class="lineno"> 5221</span>          <a class="code hl_function" href="errors_8c.html#ae67782990aafa4526068c521df77e21e">meta_error_trap_push</a> (display);</div>
-<div class="line"><a id="l05222" name="l05222"></a><span class="lineno"> 5222</span>          str1 = XGetAtomName (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, first);</div>
+<div class="line"><a id="l05222" name="l05222"></a><span class="lineno"> 5222</span>          str1 = XGetAtomName (display-&gt;xdisplay, first);</div>
 <div class="line"><a id="l05223" name="l05223"></a><span class="lineno"> 5223</span>          <span class="keywordflow">if</span> (<a class="code hl_function" href="errors_8c.html#a2348672e01c01213bb1ac3d9b127eef9">meta_error_trap_pop_with_return</a> (display, <a class="code hl_define" href="afmparse_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a>) != Success)</div>
 <div class="line"><a id="l05224" name="l05224"></a><span class="lineno"> 5224</span>            str1 = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a id="l05225" name="l05225"></a><span class="lineno"> 5225</span> </div>
 <div class="line"><a id="l05226" name="l05226"></a><span class="lineno"> 5226</span>          <a class="code hl_function" href="errors_8c.html#ae67782990aafa4526068c521df77e21e">meta_error_trap_push</a> (display);</div>
-<div class="line"><a id="l05227" name="l05227"></a><span class="lineno"> 5227</span>          str2 = XGetAtomName (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, second);</div>
+<div class="line"><a id="l05227" name="l05227"></a><span class="lineno"> 5227</span>          str2 = XGetAtomName (display-&gt;xdisplay, second);</div>
 <div class="line"><a id="l05228" name="l05228"></a><span class="lineno"> 5228</span>          <span class="keywordflow">if</span> (<a class="code hl_function" href="errors_8c.html#a2348672e01c01213bb1ac3d9b127eef9">meta_error_trap_pop_with_return</a> (display, <a class="code hl_define" href="afmparse_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a>) != Success)</div>
 <div class="line"><a id="l05229" name="l05229"></a><span class="lineno"> 5229</span>            str2 = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a id="l05230" name="l05230"></a><span class="lineno"> 5230</span> </div>
@@ -7271,10 +7271,10 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l07071" name="l07071"></a><span class="lineno"> 7071</span>      meta_verbose (<span class="stringliteral">&quot;Menu callback on nonexistent window\n&quot;</span>);</div>
 <div class="line"><a id="l07072" name="l07072"></a><span class="lineno"> 7072</span>    }</div>
 <div class="line"><a id="l07073" name="l07073"></a><span class="lineno"> 7073</span> </div>
-<div class="line"><a id="l07074" name="l07074"></a><span class="lineno"> 7074</span>  <span class="keywordflow">if</span> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a93bf59f075a73e0407741cf377220273">window_menu</a> == menu)</div>
+<div class="line"><a id="l07074" name="l07074"></a><span class="lineno"> 7074</span>  <span class="keywordflow">if</span> (display-&gt;window_menu == menu)</div>
 <div class="line"><a id="l07075" name="l07075"></a><span class="lineno"> 7075</span>    {</div>
-<div class="line"><a id="l07076" name="l07076"></a><span class="lineno"> 7076</span>      display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a93bf59f075a73e0407741cf377220273">window_menu</a> = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
-<div class="line"><a id="l07077" name="l07077"></a><span class="lineno"> 7077</span>      display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a1b514b39002532fe271386ccb5f7ca94">window_with_menu</a> = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a id="l07076" name="l07076"></a><span class="lineno"> 7076</span>      display-&gt;window_menu = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a id="l07077" name="l07077"></a><span class="lineno"> 7077</span>      display-&gt;window_with_menu = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a id="l07078" name="l07078"></a><span class="lineno"> 7078</span>    }</div>
 <div class="line"><a id="l07079" name="l07079"></a><span class="lineno"> 7079</span> </div>
 <div class="line"><a id="l07080" name="l07080"></a><span class="lineno"> 7080</span>  <a class="code hl_function" href="marco_2src_2include_2ui_8h.html#a0857a8bc2bcb4ae9d1b8bd77d6ca7d1c">meta_ui_window_menu_free</a> (menu);</div>
@@ -7610,20 +7610,20 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l07404" name="l07404"></a><span class="lineno"> 7404</span>  <a class="code hl_typedef" href="types_8h.html#ae50e85fc87a845eeb59e09c5fcfb02ed">MetaDisplay</a> *display = window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#aa2f790c239155a4de37ee2d5c7f76f48">display</a>;</div>
 <div class="line"><a id="l07405" name="l07405"></a><span class="lineno"> 7405</span> </div>
 <div class="line"><a id="l07406" name="l07406"></a><span class="lineno"> 7406</span>  display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a0038e4bd535dcab280407034d1db630c">grab_latest_motion_x</a> = x;</div>
-<div class="line"><a id="l07407" name="l07407"></a><span class="lineno"> 7407</span>  display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af527a36f4a3b07be0ee9de60bb6b7595">grab_latest_motion_y</a> = y;</div>
+<div class="line"><a id="l07407" name="l07407"></a><span class="lineno"> 7407</span>  display-&gt;grab_latest_motion_y = y;</div>
 <div class="line"><a id="l07408" name="l07408"></a><span class="lineno"> 7408</span> </div>
-<div class="line"><a id="l07409" name="l07409"></a><span class="lineno"> 7409</span>  dx = x - display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a2a7e6b75a74ad1d28bf37ab94c490226">grab_anchor_root_x</a>;</div>
-<div class="line"><a id="l07410" name="l07410"></a><span class="lineno"> 7410</span>  dy = y - display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a41eae5008ab21b21afd2448ce444816b">grab_anchor_root_y</a>;</div>
+<div class="line"><a id="l07409" name="l07409"></a><span class="lineno"> 7409</span>  dx = x - display-&gt;grab_anchor_root_x;</div>
+<div class="line"><a id="l07410" name="l07410"></a><span class="lineno"> 7410</span>  dy = y - display-&gt;grab_anchor_root_y;</div>
 <div class="line"><a id="l07411" name="l07411"></a><span class="lineno"> 7411</span> </div>
-<div class="line"><a id="l07412" name="l07412"></a><span class="lineno"> 7412</span>  new_x = display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ae6e2f87cd155df7eecd4016b90368c68">grab_anchor_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#ab3b49066128c5d88511b4ba010245688">x</a> + dx;</div>
-<div class="line"><a id="l07413" name="l07413"></a><span class="lineno"> 7413</span>  new_y = display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ae6e2f87cd155df7eecd4016b90368c68">grab_anchor_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#abff8168ccac9c4e05d5618af59c70f59">y</a> + dy;</div>
+<div class="line"><a id="l07412" name="l07412"></a><span class="lineno"> 7412</span>  new_x = display-&gt;grab_anchor_window_pos.x + dx;</div>
+<div class="line"><a id="l07413" name="l07413"></a><span class="lineno"> 7413</span>  new_y = display-&gt;grab_anchor_window_pos.y + dy;</div>
 <div class="line"><a id="l07414" name="l07414"></a><span class="lineno"> 7414</span> </div>
 <div class="line"><a id="l07415" name="l07415"></a><span class="lineno"> 7415</span>  meta_verbose (<span class="stringliteral">&quot;x,y = %d,%d anchor ptr %d,%d anchor pos %d,%d dx,dy %d,%d\n&quot;</span>,</div>
 <div class="line"><a id="l07416" name="l07416"></a><span class="lineno"> 7416</span>                x, y,</div>
-<div class="line"><a id="l07417" name="l07417"></a><span class="lineno"> 7417</span>                display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a2a7e6b75a74ad1d28bf37ab94c490226">grab_anchor_root_x</a>,</div>
-<div class="line"><a id="l07418" name="l07418"></a><span class="lineno"> 7418</span>                display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a41eae5008ab21b21afd2448ce444816b">grab_anchor_root_y</a>,</div>
-<div class="line"><a id="l07419" name="l07419"></a><span class="lineno"> 7419</span>                display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ae6e2f87cd155df7eecd4016b90368c68">grab_anchor_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#ab3b49066128c5d88511b4ba010245688">x</a>,</div>
-<div class="line"><a id="l07420" name="l07420"></a><span class="lineno"> 7420</span>                display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ae6e2f87cd155df7eecd4016b90368c68">grab_anchor_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#abff8168ccac9c4e05d5618af59c70f59">y</a>,</div>
+<div class="line"><a id="l07417" name="l07417"></a><span class="lineno"> 7417</span>                display-&gt;grab_anchor_root_x,</div>
+<div class="line"><a id="l07418" name="l07418"></a><span class="lineno"> 7418</span>                display-&gt;grab_anchor_root_y,</div>
+<div class="line"><a id="l07419" name="l07419"></a><span class="lineno"> 7419</span>                display-&gt;grab_anchor_window_pos.x,</div>
+<div class="line"><a id="l07420" name="l07420"></a><span class="lineno"> 7420</span>                display-&gt;grab_anchor_window_pos.y,</div>
 <div class="line"><a id="l07421" name="l07421"></a><span class="lineno"> 7421</span>                dx, dy);</div>
 <div class="line"><a id="l07422" name="l07422"></a><span class="lineno"> 7422</span> </div>
 <div class="line"><a id="l07423" name="l07423"></a><span class="lineno"> 7423</span>  <span class="comment">/* Don&#39;t bother doing anything if no move has been specified.  (This</span></div>
@@ -7714,22 +7714,22 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l07508" name="l07508"></a><span class="lineno"> 7508</span> </div>
 <div class="line"><a id="l07509" name="l07509"></a><span class="lineno"> 7509</span>      <span class="comment">/* move the unmaximized window to the cursor */</span></div>
 <div class="line"><a id="l07510" name="l07510"></a><span class="lineno"> 7510</span>      prop =</div>
-<div class="line"><a id="l07511" name="l07511"></a><span class="lineno"> 7511</span>        ((double)(x - display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8eccfe2fb5975ed6a88d4e9b09fc9242">grab_initial_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#ab3b49066128c5d88511b4ba010245688">x</a>)) /</div>
-<div class="line"><a id="l07512" name="l07512"></a><span class="lineno"> 7512</span>        ((<span class="keywordtype">double</span>)display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8eccfe2fb5975ed6a88d4e9b09fc9242">grab_initial_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#adf562e95ca7d7c23145ec7c2d1317423">width</a>);</div>
+<div class="line"><a id="l07511" name="l07511"></a><span class="lineno"> 7511</span>        ((double)(x - display-&gt;grab_initial_window_pos.x)) /</div>
+<div class="line"><a id="l07512" name="l07512"></a><span class="lineno"> 7512</span>        ((<span class="keywordtype">double</span>)display-&gt;grab_initial_window_pos.width);</div>
 <div class="line"><a id="l07513" name="l07513"></a><span class="lineno"> 7513</span> </div>
-<div class="line"><a id="l07514" name="l07514"></a><span class="lineno"> 7514</span>      display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8eccfe2fb5975ed6a88d4e9b09fc9242">grab_initial_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#ab3b49066128c5d88511b4ba010245688">x</a> =</div>
+<div class="line"><a id="l07514" name="l07514"></a><span class="lineno"> 7514</span>      display-&gt;grab_initial_window_pos.x =</div>
 <div class="line"><a id="l07515" name="l07515"></a><span class="lineno"> 7515</span>        x - (int) (prop * (<span class="keywordtype">double</span>) window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a21d7f7102e0966a9ba3078ff70225d78">saved_rect</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#adf562e95ca7d7c23145ec7c2d1317423">width</a>);</div>
-<div class="line"><a id="l07516" name="l07516"></a><span class="lineno"> 7516</span>      display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8eccfe2fb5975ed6a88d4e9b09fc9242">grab_initial_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#abff8168ccac9c4e05d5618af59c70f59">y</a> = y;</div>
+<div class="line"><a id="l07516" name="l07516"></a><span class="lineno"> 7516</span>      display-&gt;grab_initial_window_pos.y = y;</div>
 <div class="line"><a id="l07517" name="l07517"></a><span class="lineno"> 7517</span> </div>
 <div class="line"><a id="l07518" name="l07518"></a><span class="lineno"> 7518</span>      <span class="keywordflow">if</span> (window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a28648b3efca67ddf4f80b58793a12755">frame</a>)</div>
 <div class="line"><a id="l07519" name="l07519"></a><span class="lineno"> 7519</span>        {</div>
-<div class="line"><a id="l07520" name="l07520"></a><span class="lineno"> 7520</span>          display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8eccfe2fb5975ed6a88d4e9b09fc9242">grab_initial_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#abff8168ccac9c4e05d5618af59c70f59">y</a> += window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a28648b3efca67ddf4f80b58793a12755">frame</a>-&gt;<a class="code hl_variable" href="struct__MetaFrame.html#ade681f638568f83004d98edb24346f32">child_y</a> / 2;</div>
+<div class="line"><a id="l07520" name="l07520"></a><span class="lineno"> 7520</span>          display-&gt;grab_initial_window_pos.y += window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a28648b3efca67ddf4f80b58793a12755">frame</a>-&gt;<a class="code hl_variable" href="struct__MetaFrame.html#ade681f638568f83004d98edb24346f32">child_y</a> / 2;</div>
 <div class="line"><a id="l07521" name="l07521"></a><span class="lineno"> 7521</span>        }</div>
 <div class="line"><a id="l07522" name="l07522"></a><span class="lineno"> 7522</span> </div>
-<div class="line"><a id="l07523" name="l07523"></a><span class="lineno"> 7523</span>      window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a21d7f7102e0966a9ba3078ff70225d78">saved_rect</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#ab3b49066128c5d88511b4ba010245688">x</a> = display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8eccfe2fb5975ed6a88d4e9b09fc9242">grab_initial_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#ab3b49066128c5d88511b4ba010245688">x</a>;</div>
-<div class="line"><a id="l07524" name="l07524"></a><span class="lineno"> 7524</span>      window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a21d7f7102e0966a9ba3078ff70225d78">saved_rect</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#abff8168ccac9c4e05d5618af59c70f59">y</a> = display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8eccfe2fb5975ed6a88d4e9b09fc9242">grab_initial_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#abff8168ccac9c4e05d5618af59c70f59">y</a>;</div>
-<div class="line"><a id="l07525" name="l07525"></a><span class="lineno"> 7525</span>      display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a2a7e6b75a74ad1d28bf37ab94c490226">grab_anchor_root_x</a> = x;</div>
-<div class="line"><a id="l07526" name="l07526"></a><span class="lineno"> 7526</span>      display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a41eae5008ab21b21afd2448ce444816b">grab_anchor_root_y</a> = y;</div>
+<div class="line"><a id="l07523" name="l07523"></a><span class="lineno"> 7523</span>      window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a21d7f7102e0966a9ba3078ff70225d78">saved_rect</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#ab3b49066128c5d88511b4ba010245688">x</a> = display-&gt;grab_initial_window_pos.x;</div>
+<div class="line"><a id="l07524" name="l07524"></a><span class="lineno"> 7524</span>      window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a21d7f7102e0966a9ba3078ff70225d78">saved_rect</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#abff8168ccac9c4e05d5618af59c70f59">y</a> = display-&gt;grab_initial_window_pos.y;</div>
+<div class="line"><a id="l07525" name="l07525"></a><span class="lineno"> 7525</span>      display-&gt;grab_anchor_root_x = x;</div>
+<div class="line"><a id="l07526" name="l07526"></a><span class="lineno"> 7526</span>      display-&gt;grab_anchor_root_y = y;</div>
 <div class="line"><a id="l07527" name="l07527"></a><span class="lineno"> 7527</span> </div>
 <div class="line"><a id="l07528" name="l07528"></a><span class="lineno"> 7528</span>      <a class="code hl_function" href="window_8c.html#a64d46057aaff4b6910c29bc7f85da46e">meta_window_unmaximize</a> (window,</div>
 <div class="line"><a id="l07529" name="l07529"></a><span class="lineno"> 7529</span>                              <a class="code hl_enumvalue" href="window-private_8h.html#a17e67a2cc1a49b75e282237ccbf89dbcafcba159d24dab1e8377f69a7636f7373">META_MAXIMIZE_HORIZONTAL</a> |</div>
@@ -7780,9 +7780,9 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l07574" name="l07574"></a><span class="lineno"> 7574</span>                                          <a class="code hl_enumvalue" href="window-private_8h.html#a17e67a2cc1a49b75e282237ccbf89dbca5ce2d3926a77e15e425a6e4659176b05">META_MAXIMIZE_VERTICAL</a>);</div>
 <div class="line"><a id="l07575" name="l07575"></a><span class="lineno"> 7575</span>                }</div>
 <div class="line"><a id="l07576" name="l07576"></a><span class="lineno"> 7576</span> </div>
-<div class="line"><a id="l07577" name="l07577"></a><span class="lineno"> 7577</span>              display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a8eccfe2fb5975ed6a88d4e9b09fc9242">grab_initial_window_pos</a> = work_area;</div>
-<div class="line"><a id="l07578" name="l07578"></a><span class="lineno"> 7578</span>              display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a2a7e6b75a74ad1d28bf37ab94c490226">grab_anchor_root_x</a> = x;</div>
-<div class="line"><a id="l07579" name="l07579"></a><span class="lineno"> 7579</span>              display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a41eae5008ab21b21afd2448ce444816b">grab_anchor_root_y</a> = y;</div>
+<div class="line"><a id="l07577" name="l07577"></a><span class="lineno"> 7577</span>              display-&gt;grab_initial_window_pos = work_area;</div>
+<div class="line"><a id="l07578" name="l07578"></a><span class="lineno"> 7578</span>              display-&gt;grab_anchor_root_x = x;</div>
+<div class="line"><a id="l07579" name="l07579"></a><span class="lineno"> 7579</span>              display-&gt;grab_anchor_root_y = y;</div>
 <div class="line"><a id="l07580" name="l07580"></a><span class="lineno"> 7580</span>              window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a80d2bccd6d26a939a930f0365113128c">shaken_loose</a> = <a class="code hl_define" href="afmparse_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a>;</div>
 <div class="line"><a id="l07581" name="l07581"></a><span class="lineno"> 7581</span> </div>
 <div class="line"><a id="l07582" name="l07582"></a><span class="lineno"> 7582</span>              window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#aed165fd23e3f02b5a52f7a7391ab3ee6">tile_mode</a> = <a class="code hl_enumvalue" href="display-private_8h.html#ab41342b9d3f21747462f0241e385f2e2aa511d7b7cabdae449c658331e949ddca">META_TILE_NONE</a>;</div>
@@ -7805,8 +7805,8 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l07599" name="l07599"></a><span class="lineno"> 7599</span>  <a class="code hl_function" href="screen-private_8h.html#ab9cce2968857945876d6bafe425f37ec">meta_screen_tile_preview_update</a> (window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a81e84528ab7970f830815a05e5ebfe2f">screen</a>,</div>
 <div class="line"><a id="l07600" name="l07600"></a><span class="lineno"> 7600</span>                                   window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#aed165fd23e3f02b5a52f7a7391ab3ee6">tile_mode</a> != <a class="code hl_enumvalue" href="display-private_8h.html#ab41342b9d3f21747462f0241e385f2e2aa511d7b7cabdae449c658331e949ddca">META_TILE_NONE</a>);</div>
 <div class="line"><a id="l07601" name="l07601"></a><span class="lineno"> 7601</span> </div>
-<div class="line"><a id="l07602" name="l07602"></a><span class="lineno"> 7602</span>  <span class="keywordflow">if</span> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a69c1bb0f48c5180fb52ebd6623f85e37">grab_wireframe_active</a>)</div>
-<div class="line"><a id="l07603" name="l07603"></a><span class="lineno"> 7603</span>    old = display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ad094cffaafc85c20ff50454beb2061e2">grab_wireframe_rect</a>;</div>
+<div class="line"><a id="l07602" name="l07602"></a><span class="lineno"> 7602</span>  <span class="keywordflow">if</span> (display-&gt;grab_wireframe_active)</div>
+<div class="line"><a id="l07603" name="l07603"></a><span class="lineno"> 7603</span>    old = display-&gt;grab_wireframe_rect;</div>
 <div class="line"><a id="l07604" name="l07604"></a><span class="lineno"> 7604</span>  <span class="keywordflow">else</span></div>
 <div class="line"><a id="l07605" name="l07605"></a><span class="lineno"> 7605</span>    <a class="code hl_function" href="window_8c.html#ae07a3443f806861ed02c09fbb22eb0da">meta_window_get_client_root_coords</a> (window, &amp;old);</div>
 <div class="line"><a id="l07606" name="l07606"></a><span class="lineno"> 7606</span> </div>
@@ -7832,19 +7832,19 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l07626" name="l07626"></a><span class="lineno"> 7626</span>                                        snap,</div>
 <div class="line"><a id="l07627" name="l07627"></a><span class="lineno"> 7627</span>                                        <a class="code hl_define" href="afmparse_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a>);</div>
 <div class="line"><a id="l07628" name="l07628"></a><span class="lineno"> 7628</span> </div>
-<div class="line"><a id="l07629" name="l07629"></a><span class="lineno"> 7629</span>  <span class="keywordflow">if</span> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a237d29a5f70e0f54cca72fbb24b7fc1b">compositor</a>)</div>
+<div class="line"><a id="l07629" name="l07629"></a><span class="lineno"> 7629</span>  <span class="keywordflow">if</span> (display-&gt;compositor)</div>
 <div class="line"><a id="l07630" name="l07630"></a><span class="lineno"> 7630</span>    {</div>
-<div class="line"><a id="l07631" name="l07631"></a><span class="lineno"> 7631</span>      <span class="keywordtype">int</span> root_x = new_x - display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ae6e2f87cd155df7eecd4016b90368c68">grab_anchor_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#ab3b49066128c5d88511b4ba010245688">x</a> + display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a2a7e6b75a74ad1d28bf37ab94c490226">grab_anchor_root_x</a>;</div>
-<div class="line"><a id="l07632" name="l07632"></a><span class="lineno"> 7632</span>      <span class="keywordtype">int</span> root_y = new_y - display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ae6e2f87cd155df7eecd4016b90368c68">grab_anchor_window_pos</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#abff8168ccac9c4e05d5618af59c70f59">y</a> + display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a41eae5008ab21b21afd2448ce444816b">grab_anchor_root_y</a>;</div>
+<div class="line"><a id="l07631" name="l07631"></a><span class="lineno"> 7631</span>      <span class="keywordtype">int</span> root_x = new_x - display-&gt;grab_anchor_window_pos.x + display-&gt;grab_anchor_root_x;</div>
+<div class="line"><a id="l07632" name="l07632"></a><span class="lineno"> 7632</span>      <span class="keywordtype">int</span> root_y = new_y - display-&gt;grab_anchor_window_pos.y + display-&gt;grab_anchor_root_y;</div>
 <div class="line"><a id="l07633" name="l07633"></a><span class="lineno"> 7633</span> </div>
-<div class="line"><a id="l07634" name="l07634"></a><span class="lineno"> 7634</span>      <a class="code hl_function" href="compositor_8c.html#af5a62590f153753a8b11004e4053197e">meta_compositor_update_move</a> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a237d29a5f70e0f54cca72fbb24b7fc1b">compositor</a>,</div>
+<div class="line"><a id="l07634" name="l07634"></a><span class="lineno"> 7634</span>      <a class="code hl_function" href="compositor_8c.html#af5a62590f153753a8b11004e4053197e">meta_compositor_update_move</a> (display-&gt;compositor,</div>
 <div class="line"><a id="l07635" name="l07635"></a><span class="lineno"> 7635</span>                   window, root_x, root_y);</div>
 <div class="line"><a id="l07636" name="l07636"></a><span class="lineno"> 7636</span>    }</div>
 <div class="line"><a id="l07637" name="l07637"></a><span class="lineno"> 7637</span> </div>
-<div class="line"><a id="l07638" name="l07638"></a><span class="lineno"> 7638</span>  <span class="keywordflow">if</span> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a69c1bb0f48c5180fb52ebd6623f85e37">grab_wireframe_active</a>)</div>
+<div class="line"><a id="l07638" name="l07638"></a><span class="lineno"> 7638</span>  <span class="keywordflow">if</span> (display-&gt;grab_wireframe_active)</div>
 <div class="line"><a id="l07639" name="l07639"></a><span class="lineno"> 7639</span>    <a class="code hl_function" href="window_8c.html#a2da116b988f3f132c4c708a25c2c22d7">meta_window_update_wireframe</a> (window, new_x, new_y,</div>
-<div class="line"><a id="l07640" name="l07640"></a><span class="lineno"> 7640</span>                                  display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ad094cffaafc85c20ff50454beb2061e2">grab_wireframe_rect</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#adf562e95ca7d7c23145ec7c2d1317423">width</a>,</div>
-<div class="line"><a id="l07641" name="l07641"></a><span class="lineno"> 7641</span>                                  display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ad094cffaafc85c20ff50454beb2061e2">grab_wireframe_rect</a>.<a class="code hl_variable" href="struct__MetaRectangle.html#a9fda2e4786d6752d8a1fcf3e8f14a9b3">height</a>);</div>
+<div class="line"><a id="l07640" name="l07640"></a><span class="lineno"> 7640</span>                                  display-&gt;grab_wireframe_rect.width,</div>
+<div class="line"><a id="l07641" name="l07641"></a><span class="lineno"> 7641</span>                                  display-&gt;grab_wireframe_rect.height);</div>
 <div class="line"><a id="l07642" name="l07642"></a><span class="lineno"> 7642</span>  <span class="keywordflow">else</span></div>
 <div class="line"><a id="l07643" name="l07643"></a><span class="lineno"> 7643</span>    <a class="code hl_function" href="window_8c.html#a16023c45e53ec2095f8fb6ceae1158cf">meta_window_move</a> (window, <a class="code hl_define" href="afmparse_8h.html#aa8cecfc5c5c054d2875c03e77b7be15d">TRUE</a>, new_x, new_y);</div>
 <div class="line"><a id="l07644" name="l07644"></a><span class="lineno"> 7644</span>}</div>
@@ -8970,9 +8970,9 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l08740" name="l08740"></a><span class="lineno"> 8740</span>  <span class="comment">/* We may not have done begin_grab_op yet, i.e. may not be in a grab</span></div>
 <div class="line"><a id="l08741" name="l08741"></a><span class="lineno"> 8741</span><span class="comment">   */</span></div>
 <div class="line"><a id="l08742" name="l08742"></a><span class="lineno"> 8742</span> </div>
-<div class="line"><a id="l08743" name="l08743"></a><span class="lineno"> 8743</span>  <span class="keywordflow">if</span> (window == display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a9112690b12a6b1c9b206450be469a845">grab_window</a> &amp;&amp; display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a69c1bb0f48c5180fb52ebd6623f85e37">grab_wireframe_active</a>)</div>
+<div class="line"><a id="l08743" name="l08743"></a><span class="lineno"> 8743</span>  <span class="keywordflow">if</span> (window == display-&gt;grab_window &amp;&amp; display-&gt;grab_wireframe_active)</div>
 <div class="line"><a id="l08744" name="l08744"></a><span class="lineno"> 8744</span>    {</div>
-<div class="line"><a id="l08745" name="l08745"></a><span class="lineno"> 8745</span>      <a class="code hl_function" href="window_8c.html#a1ee8a7848795a4cfddb05cf69fee9c7f">meta_window_get_xor_rect</a> (window, &amp;display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ad094cffaafc85c20ff50454beb2061e2">grab_wireframe_rect</a>, &amp;rect);</div>
+<div class="line"><a id="l08745" name="l08745"></a><span class="lineno"> 8745</span>      <a class="code hl_function" href="window_8c.html#a1ee8a7848795a4cfddb05cf69fee9c7f">meta_window_get_xor_rect</a> (window, &amp;display-&gt;grab_wireframe_rect, &amp;rect);</div>
 <div class="line"><a id="l08746" name="l08746"></a><span class="lineno"> 8746</span>    }</div>
 <div class="line"><a id="l08747" name="l08747"></a><span class="lineno"> 8747</span>  <span class="keywordflow">else</span></div>
 <div class="line"><a id="l08748" name="l08748"></a><span class="lineno"> 8748</span>    {</div>
@@ -9048,17 +9048,17 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="line"><a id="l08818" name="l08818"></a><span class="lineno"> 8818</span><span class="comment">   * events generated by the XWarpPointer() call below don&#39;t cause complete</span></div>
 <div class="line"><a id="l08819" name="l08819"></a><span class="lineno"> 8819</span><span class="comment">   * funkiness.  See bug 124582 and bug 122670.</span></div>
 <div class="line"><a id="l08820" name="l08820"></a><span class="lineno"> 8820</span><span class="comment">   */</span></div>
-<div class="line"><a id="l08821" name="l08821"></a><span class="lineno"> 8821</span>  display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a2a7e6b75a74ad1d28bf37ab94c490226">grab_anchor_root_x</a> = *x;</div>
-<div class="line"><a id="l08822" name="l08822"></a><span class="lineno"> 8822</span>  display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a41eae5008ab21b21afd2448ce444816b">grab_anchor_root_y</a> = *y;</div>
-<div class="line"><a id="l08823" name="l08823"></a><span class="lineno"> 8823</span>  display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a0038e4bd535dcab280407034d1db630c">grab_latest_motion_x</a> = *x;</div>
-<div class="line"><a id="l08824" name="l08824"></a><span class="lineno"> 8824</span>  display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af527a36f4a3b07be0ee9de60bb6b7595">grab_latest_motion_y</a> = *y;</div>
-<div class="line"><a id="l08825" name="l08825"></a><span class="lineno"> 8825</span>  <span class="keywordflow">if</span> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a69c1bb0f48c5180fb52ebd6623f85e37">grab_wireframe_active</a>)</div>
-<div class="line"><a id="l08826" name="l08826"></a><span class="lineno"> 8826</span>    display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ae6e2f87cd155df7eecd4016b90368c68">grab_anchor_window_pos</a> = display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ad094cffaafc85c20ff50454beb2061e2">grab_wireframe_rect</a>;</div>
+<div class="line"><a id="l08821" name="l08821"></a><span class="lineno"> 8821</span>  display-&gt;grab_anchor_root_x = *x;</div>
+<div class="line"><a id="l08822" name="l08822"></a><span class="lineno"> 8822</span>  display-&gt;grab_anchor_root_y = *y;</div>
+<div class="line"><a id="l08823" name="l08823"></a><span class="lineno"> 8823</span>  display-&gt;grab_latest_motion_x = *x;</div>
+<div class="line"><a id="l08824" name="l08824"></a><span class="lineno"> 8824</span>  display-&gt;grab_latest_motion_y = *y;</div>
+<div class="line"><a id="l08825" name="l08825"></a><span class="lineno"> 8825</span>  <span class="keywordflow">if</span> (display-&gt;grab_wireframe_active)</div>
+<div class="line"><a id="l08826" name="l08826"></a><span class="lineno"> 8826</span>    display-&gt;grab_anchor_window_pos = display-&gt;grab_wireframe_rect;</div>
 <div class="line"><a id="l08827" name="l08827"></a><span class="lineno"> 8827</span>  <span class="keywordflow">else</span></div>
 <div class="line"><a id="l08828" name="l08828"></a><span class="lineno"> 8828</span>    <a class="code hl_function" href="window_8c.html#ae07a3443f806861ed02c09fbb22eb0da">meta_window_get_client_root_coords</a> (window,</div>
-<div class="line"><a id="l08829" name="l08829"></a><span class="lineno"> 8829</span>                                        &amp;display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#ae6e2f87cd155df7eecd4016b90368c68">grab_anchor_window_pos</a>);</div>
+<div class="line"><a id="l08829" name="l08829"></a><span class="lineno"> 8829</span>                                        &amp;display-&gt;grab_anchor_window_pos);</div>
 <div class="line"><a id="l08830" name="l08830"></a><span class="lineno"> 8830</span> </div>
-<div class="line"><a id="l08831" name="l08831"></a><span class="lineno"> 8831</span>  XWarpPointer (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l08831" name="l08831"></a><span class="lineno"> 8831</span>  XWarpPointer (display-&gt;xdisplay,</div>
 <div class="line"><a id="l08832" name="l08832"></a><span class="lineno"> 8832</span>                None,</div>
 <div class="line"><a id="l08833" name="l08833"></a><span class="lineno"> 8833</span>                window-&gt;<a class="code hl_variable" href="struct__MetaWindow.html#a81e84528ab7970f830815a05e5ebfe2f">screen</a>-&gt;<a class="code hl_variable" href="struct__MetaScreen.html#a26220300ebdc0b52a2a6d16938486468">xroot</a>,</div>
 <div class="line"><a id="l08834" name="l08834"></a><span class="lineno"> 8834</span>                0, 0, 0, 0,</div>
@@ -9796,17 +9796,13 @@ $(function(){initNavTree('window_8c_source.html','',''); });
 <div class="ttc" id="astruct__MetaDisplay_html_a3134233dfb6c3586c567c90cd2400a49"><div class="ttname"><a href="struct__MetaDisplay.html#a3134233dfb6c3586c567c90cd2400a49">_MetaDisplay::grab_op</a></div><div class="ttdeci">MetaGrabOp grab_op</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00251">display-private.h:251</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a35135fd86764c5897a222c01d7692a45"><div class="ttname"><a href="struct__MetaDisplay.html#a35135fd86764c5897a222c01d7692a45">_MetaDisplay::allow_terminal_deactivation</a></div><div class="ttdeci">guint allow_terminal_deactivation</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00215">display-private.h:215</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a3b545ef6be483f9a9756ae353e69571f"><div class="ttname"><a href="struct__MetaDisplay.html#a3b545ef6be483f9a9756ae353e69571f">_MetaDisplay::grab_wireframe_last_xor_rect</a></div><div class="ttdeci">MetaRectangle grab_wireframe_last_xor_rect</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00272">display-private.h:272</a></div></div>
-<div class="ttc" id="astruct__MetaDisplay_html_a3c9361faac6299e7941837fc19594075"><div class="ttname"><a href="struct__MetaDisplay.html#a3c9361faac6299e7941837fc19594075">_MetaDisplay::screens</a></div><div class="ttdeci">GSList * screens</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00224">display-private.h:224</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a41eae5008ab21b21afd2448ce444816b"><div class="ttname"><a href="struct__MetaDisplay.html#a41eae5008ab21b21afd2448ce444816b">_MetaDisplay::grab_anchor_root_y</a></div><div class="ttdeci">int grab_anchor_root_y</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00257">display-private.h:257</a></div></div>
-<div class="ttc" id="astruct__MetaDisplay_html_a48b543b22a9ff9ede2600657062ace47"><div class="ttname"><a href="struct__MetaDisplay.html#a48b543b22a9ff9ede2600657062ace47">_MetaDisplay::display_opening</a></div><div class="ttdeci">unsigned int display_opening</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00321">display-private.h:321</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a66e1d4288572d65a3809a0c25ea97ce6"><div class="ttname"><a href="struct__MetaDisplay.html#a66e1d4288572d65a3809a0c25ea97ce6">_MetaDisplay::grab_resize_popup</a></div><div class="ttdeci">MetaResizePopup * grab_resize_popup</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00276">display-private.h:276</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a69c1bb0f48c5180fb52ebd6623f85e37"><div class="ttname"><a href="struct__MetaDisplay.html#a69c1bb0f48c5180fb52ebd6623f85e37">_MetaDisplay::grab_wireframe_active</a></div><div class="ttdeci">guint grab_wireframe_active</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00266">display-private.h:266</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a6f9bd011f3d50b5bf7e5c073a7dc2785"><div class="ttname"><a href="struct__MetaDisplay.html#a6f9bd011f3d50b5bf7e5c073a7dc2785">_MetaDisplay::expected_focus_window</a></div><div class="ttdeci">MetaWindow * expected_focus_window</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00195">display-private.h:195</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a7177b8261d932833aa6079b4d002629e"><div class="ttname"><a href="struct__MetaDisplay.html#a7177b8261d932833aa6079b4d002629e">_MetaDisplay::grab_last_user_action_was_snap</a></div><div class="ttdeci">guint grab_last_user_action_was_snap</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00269">display-private.h:269</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a75bb0f0607da630c83c9cd77c5b1a5d1"><div class="ttname"><a href="struct__MetaDisplay.html#a75bb0f0607da630c83c9cd77c5b1a5d1">_MetaDisplay::grab_wireframe_last_display_width</a></div><div class="ttdeci">int grab_wireframe_last_display_width</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00279">display-private.h:279</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a79c9efda772936a24db7f065a5c77155"><div class="ttname"><a href="struct__MetaDisplay.html#a79c9efda772936a24db7f065a5c77155">_MetaDisplay::mouse_mode</a></div><div class="ttdeci">guint mouse_mode</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00206">display-private.h:206</a></div></div>
-<div class="ttc" id="astruct__MetaDisplay_html_a841a4b5e13edd26bd81a72f7363da297"><div class="ttname"><a href="struct__MetaDisplay.html#a841a4b5e13edd26bd81a72f7363da297">_MetaDisplay::static_gravity_works</a></div><div class="ttdeci">guint static_gravity_works</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00217">display-private.h:217</a></div></div>
-<div class="ttc" id="astruct__MetaDisplay_html_a8eccfe2fb5975ed6a88d4e9b09fc9242"><div class="ttname"><a href="struct__MetaDisplay.html#a8eccfe2fb5975ed6a88d4e9b09fc9242">_MetaDisplay::grab_initial_window_pos</a></div><div class="ttdeci">MetaRectangle grab_initial_window_pos</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00273">display-private.h:273</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a90e0660152eb3a93bf7074d43dcb9d3d"><div class="ttname"><a href="struct__MetaDisplay.html#a90e0660152eb3a93bf7074d43dcb9d3d">_MetaDisplay::grab_tile_match</a></div><div class="ttdeci">MetaWindow * grab_tile_match</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00283">display-private.h:283</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a9112690b12a6b1c9b206450be469a845"><div class="ttname"><a href="struct__MetaDisplay.html#a9112690b12a6b1c9b206450be469a845">_MetaDisplay::grab_window</a></div><div class="ttdeci">MetaWindow * grab_window</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00253">display-private.h:253</a></div></div>
 <div class="ttc" id="astruct__MetaDisplay_html_a93bf59f075a73e0407741cf377220273"><div class="ttname"><a href="struct__MetaDisplay.html#a93bf59f075a73e0407741cf377220273">_MetaDisplay::window_menu</a></div><div class="ttdeci">MetaWindowMenu * window_menu</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00340">display-private.h:340</a></div></div>

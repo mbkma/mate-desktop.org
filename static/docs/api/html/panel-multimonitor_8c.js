@@ -2,9 +2,12 @@ var panel_multimonitor_8c =
 [
     [ "GDK_IS_X11_DISPLAY", "panel-multimonitor_8c.html#a59ad01704f8b88ba9fac520818f2b921", null ],
     [ "panel_multimonitor_get_bounds", "panel-multimonitor_8c.html#a61220572f9fdad10ed74a5586635cc00", null ],
+    [ "panel_multimonitor_get_connector", "panel-multimonitor_8c.html#afba41f2b92886af064087bc789d06d2a", null ],
+    [ "panel_multimonitor_get_display_name", "panel-multimonitor_8c.html#a6ba9610b64a5211ac1623c264d485b4c", null ],
     [ "panel_multimonitor_get_entries", "panel-multimonitor_8c.html#ab98dffd36ec0410acd48cce67d4b2efd", null ],
     [ "panel_multimonitor_get_gdk_monitor", "panel-multimonitor_8c.html#a2372e73f1af301135918ded0d740a782", null ],
     [ "panel_multimonitor_get_monitor_at_point", "panel-multimonitor_8c.html#a28c36045e9656c730a1994fb55c02b3c", null ],
+    [ "panel_multimonitor_get_monitor_id", "panel-multimonitor_8c.html#aafd922b1cf4a324f71dbcc01a9a87492", null ],
     [ "panel_multimonitor_get_primary", "panel-multimonitor_8c.html#a4d50783c1b2641e440f40472221d2d71", null ],
     [ "panel_multimonitor_has_monitor_ids", "panel-multimonitor_8c.html#abcb623243e3d608770590e58315cb56a", null ],
     [ "panel_multimonitor_height", "panel-multimonitor_8c.html#a6624592c02d6413ea2749dc8bf0fc02e", null ],

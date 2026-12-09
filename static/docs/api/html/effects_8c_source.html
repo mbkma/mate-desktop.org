@@ -310,7 +310,7 @@ $(function(){initNavTree('effects_8c_source.html','',''); });
 <div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>                         Window               xwindow,</div>
 <div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>                         <span class="keyword">const</span> <a class="code hl_typedef" href="boxes_8h.html#a4bcf1d5340d86324fbab7856a88722d3">MetaRectangle</a> *rect)</div>
 <div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>{</div>
-<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>  XMoveResizeWindow (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>  XMoveResizeWindow (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>                     xwindow,</div>
 <div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>                     rect-&gt;<a class="code hl_variable" href="struct__MetaRectangle.html#ab3b49066128c5d88511b4ba010245688">x</a>, rect-&gt;<a class="code hl_variable" href="struct__MetaRectangle.html#abff8168ccac9c4e05d5618af59c70f59">y</a>,</div>
 <div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>                     rect-&gt;<a class="code hl_variable" href="struct__MetaRectangle.html#adf562e95ca7d7c23145ec7c2d1317423">width</a>, rect-&gt;<a class="code hl_variable" href="struct__MetaRectangle.html#a9fda2e4786d6752d8a1fcf3e8f14a9b3">height</a>);</div>
@@ -343,7 +343,7 @@ $(function(){initNavTree('effects_8c_source.html','',''); });
 <div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span> </div>
 <div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>      XSubtractRegion (outer_xregion, inner_xregion, outer_xregion);</div>
 <div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span> </div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>      XShapeCombineRegion (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, xwindow,</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>      XShapeCombineRegion (display-&gt;xdisplay, xwindow,</div>
 <div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>                           ShapeBounding, 0, 0, outer_xregion, ShapeSet);</div>
 <div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span> </div>
 <div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>      XDestroyRegion (outer_xregion);</div>
@@ -352,7 +352,7 @@ $(function(){initNavTree('effects_8c_source.html','',''); });
 <div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>  <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>    {</div>
 <div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>      <span class="comment">/* Unset the shape */</span></div>
-<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>      XShapeCombineMask (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, xwindow,</div>
+<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>      XShapeCombineMask (display-&gt;xdisplay, xwindow,</div>
 <div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>                         ShapeBounding, 0, 0, None, ShapeSet);</div>
 <div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>    }</div>
 <div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>}</div>
@@ -793,7 +793,6 @@ $(function(){initNavTree('effects_8c_source.html','',''); });
 <div class="ttc" id="aprefs_8c_html_a26c77610097f38f57a2eda39952037b4"><div class="ttname"><a href="prefs_8c.html#a26c77610097f38f57a2eda39952037b4">meta_prefs_get_mate_animations</a></div><div class="ttdeci">gboolean meta_prefs_get_mate_animations()</div><div class="ttdef"><b>Definition</b> <a href="prefs_8c_source.html#l02406">prefs.c:2406</a></div></div>
 <div class="ttc" id="aprefs_8h_html"><div class="ttname"><a href="prefs_8h.html">prefs.h</a></div></div>
 <div class="ttc" id="ascreen_8c_html_a38a1f439739ede11aa608ea45eaf24e5"><div class="ttname"><a href="screen_8c.html#a38a1f439739ede11aa608ea45eaf24e5">OUTLINE_WIDTH</a></div><div class="ttdeci">#define OUTLINE_WIDTH</div></div>
-<div class="ttc" id="astruct__MetaDisplay_html_af077ec2b20a84a52c1ae61df243fbfed"><div class="ttname"><a href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">_MetaDisplay::xdisplay</a></div><div class="ttdeci">Display * xdisplay</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00082">display-private.h:82</a></div></div>
 <div class="ttc" id="astruct__MetaRectangle_html_a9fda2e4786d6752d8a1fcf3e8f14a9b3"><div class="ttname"><a href="struct__MetaRectangle.html#a9fda2e4786d6752d8a1fcf3e8f14a9b3">_MetaRectangle::height</a></div><div class="ttdeci">int height</div><div class="ttdef"><b>Definition</b> <a href="boxes_8h_source.html#l00043">boxes.h:43</a></div></div>
 <div class="ttc" id="astruct__MetaRectangle_html_ab3b49066128c5d88511b4ba010245688"><div class="ttname"><a href="struct__MetaRectangle.html#ab3b49066128c5d88511b4ba010245688">_MetaRectangle::x</a></div><div class="ttdeci">int x</div><div class="ttdef"><b>Definition</b> <a href="boxes_8h_source.html#l00040">boxes.h:40</a></div></div>
 <div class="ttc" id="astruct__MetaRectangle_html_abff8168ccac9c4e05d5618af59c70f59"><div class="ttname"><a href="struct__MetaRectangle.html#abff8168ccac9c4e05d5618af59c70f59">_MetaRectangle::y</a></div><div class="ttdeci">int y</div><div class="ttdef"><b>Definition</b> <a href="boxes_8h_source.html#l00041">boxes.h:41</a></div></div>

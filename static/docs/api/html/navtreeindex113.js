@@ -1,5 +1,7 @@
 var NAVTREEINDEX113 =
 {
+"mate-settings-plugin_8h.html#a183009cebb36c1f3ef93dcb43c4a3b85":[14,0,0,28,0,10,4],
+"mate-settings-plugin_8h.html#a2daa3fd4a39e7a02974222cdf8b49881":[14,0,0,28,0,10,12],
 "mate-settings-plugin_8h.html#a5b16cf9e5d2810beee4e47a9b7ac60ba":[14,0,0,28,0,10,9],
 "mate-settings-plugin_8h.html#a7af7d71582e0b93d7dfc6e24603a9619":[14,0,0,28,0,10,6],
 "mate-settings-plugin_8h.html#ab004f810a914c9221d871ae8d6df611a":[14,0,0,28,0,10,11],
@@ -247,7 +249,5 @@ var NAVTREEINDEX113 =
 "mate-system-monitor_2src_2load-graph_8h.html":[14,0,0,29,0,16],
 "mate-system-monitor_2src_2load-graph_8h.html#a29320a4a1071fff49549f71225fb6b06":[14,0,0,29,0,16,5],
 "mate-system-monitor_2src_2load-graph_8h.html#a391decc7c8af073e495f458f6bef2237":[14,0,0,29,0,16,6],
-"mate-system-monitor_2src_2load-graph_8h.html#a4f084e4b33b2a44714cbfda9186d44f5":[14,0,0,29,0,16,2],
-"mate-system-monitor_2src_2load-graph_8h.html#a5e7b13ae6471a714f22f2a797a3167a3":[14,0,0,29,0,16,7],
-"mate-system-monitor_2src_2load-graph_8h.html#a74d1925a7a94688f9c9d160d20ead5b6":[14,0,0,29,0,16,4]
+"mate-system-monitor_2src_2load-graph_8h.html#a4f084e4b33b2a44714cbfda9186d44f5":[14,0,0,29,0,16,2]
 };

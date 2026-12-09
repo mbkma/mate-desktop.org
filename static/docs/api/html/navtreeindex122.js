@@ -1,5 +1,7 @@
 var NAVTREEINDEX122 =
 {
+"math-equation_8h.html#ae314afe4abf7b69a0e2c36d496693a24":[14,0,0,13,0,19,8],
+"math-equation_8h.html#aeadde25af859a225eced9654283432b6":[14,0,0,13,0,19,10],
 "math-equation_8h.html#aec005c8eb7115585e39ac4b929d9eb08":[14,0,0,13,0,19,27],
 "math-equation_8h.html#aef0a2f63435df1e59659802764f8e90c":[14,0,0,13,0,19,37],
 "math-equation_8h.html#aefdc5d2941993daa2e2511c5f3569ef0":[14,0,0,13,0,19,65],
@@ -247,7 +249,5 @@ var NAVTREEINDEX122 =
 "md__2home_2runner_2work_2mate-desktop_8org_2mate-src_2eom_2HACKING-PLUGINS.html#autotoc_md29":[5,3,1],
 "md__2home_2runner_2work_2mate-desktop_8org_2mate-src_2eom_2HACKING-PLUGINS.html#autotoc_md30":[5,4],
 "md__2home_2runner_2work_2mate-desktop_8org_2mate-src_2eom_2HACKING-PLUGINS.html#autotoc_md31":[5,5],
-"md__2home_2runner_2work_2mate-desktop_8org_2mate-src_2eom_2HACKING-PLUGINS.html#autotoc_md32":[5,6],
-"md__2home_2runner_2work_2mate-desktop_8org_2mate-src_2eom_2HACKING-PLUGINS.html#autotoc_md33":[5,7],
-"md__2home_2runner_2work_2mate-desktop_8org_2mate-src_2eom_2HACKING-PLUGINS.html#autotoc_md34":[5,8]
+"md__2home_2runner_2work_2mate-desktop_8org_2mate-src_2eom_2HACKING-PLUGINS.html#autotoc_md32":[5,6]
 };

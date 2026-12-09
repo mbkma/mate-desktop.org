@@ -335,7 +335,7 @@ $(function(){initNavTree('iconcache_8c_source.html','',''); });
 <div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>  <a class="code hl_function" href="errors_8c.html#ae67782990aafa4526068c521df77e21e">meta_error_trap_push</a> (display);</div>
 <div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>  type = None;</div>
 <div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>  <a class="code hl_variable" href="mdm-signal-handler_8h.html#a10fb496e4431487bd53ab5a192614a0e">data</a> = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
-<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>  result = XGetWindowProperty (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>  result = XGetWindowProperty (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>                   xwindow,</div>
 <div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>                               display-&gt;atom__NET_WM_ICON,</div>
 <div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>                   0, G_MAXLONG,</div>
@@ -411,7 +411,7 @@ $(function(){initNavTree('iconcache_8c_source.html','',''); });
 <div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>  <span class="keywordflow">if</span> (d)</div>
 <div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>    *d = 1;</div>
 <div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span> </div>
-<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>  XGetGeometry (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>  XGetGeometry (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>                pixmap, &amp;root_ignored, &amp;x_ignored, &amp;y_ignored,</div>
 <div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>                &amp;width, &amp;height, &amp;border_width_ignored, &amp;depth);</div>
 <div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span> </div>
@@ -575,7 +575,7 @@ $(function(){initNavTree('iconcache_8c_source.html','',''); });
 <div class="line"><a id="l00481" name="l00481"></a><span class="lineno">  481</span> </div>
 <div class="line"><a id="l00482" name="l00482"></a><span class="lineno">  482</span>  <a class="code hl_function" href="errors_8c.html#ae67782990aafa4526068c521df77e21e">meta_error_trap_push</a> (display);</div>
 <div class="line"><a id="l00483" name="l00483"></a><span class="lineno">  483</span>  icons = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
-<div class="line"><a id="l00484" name="l00484"></a><span class="lineno">  484</span>  result = XGetWindowProperty (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, xwindow,</div>
+<div class="line"><a id="l00484" name="l00484"></a><span class="lineno">  484</span>  result = XGetWindowProperty (display-&gt;xdisplay, xwindow,</div>
 <div class="line"><a id="l00485" name="l00485"></a><span class="lineno">  485</span>                               display-&gt;atom__KWM_WIN_ICON,</div>
 <div class="line"><a id="l00486" name="l00486"></a><span class="lineno">  486</span>                   0, G_MAXLONG,</div>
 <div class="line"><a id="l00487" name="l00487"></a><span class="lineno">  487</span>                   False,</div>
@@ -1049,7 +1049,6 @@ $(function(){initNavTree('iconcache_8c_source.html','',''); });
 <div class="ttc" id="amarco_2src_2include_2ui_8h_html_abbb910cb8f518296d21b58fb7eda56eb"><div class="ttname"><a href="marco_2src_2include_2ui_8h.html#abbb910cb8f518296d21b58fb7eda56eb">meta_ui_get_default_mini_icon</a></div><div class="ttdeci">GdkPixbuf * meta_ui_get_default_mini_icon(MetaUI *ui)</div><div class="ttdef"><b>Definition</b> <a href="ui_8c_source.html#l00636">ui.c:636</a></div></div>
 <div class="ttc" id="amdm-signal-handler_8h_html_a10fb496e4431487bd53ab5a192614a0e"><div class="ttname"><a href="mdm-signal-handler_8h.html#a10fb496e4431487bd53ab5a192614a0e">data</a></div><div class="ttdeci">gpointer data</div><div class="ttdef"><b>Definition</b> <a href="mdm-signal-handler_8h_source.html#l00032">mdm-signal-handler.h:32</a></div></div>
 <div class="ttc" id="anl80211_8h_html_a12b1ee8c5efcba4a2341cc1d49f58b71"><div class="ttname"><a href="nl80211_8h.html#a12b1ee8c5efcba4a2341cc1d49f58b71">mask</a></div><div class="ttdeci">__u32 mask</div><div class="ttdef"><b>Definition</b> <a href="nl80211_8h_source.html#l00000">nl80211.h:0</a></div></div>
-<div class="ttc" id="astruct__MetaDisplay_html_af077ec2b20a84a52c1ae61df243fbfed"><div class="ttname"><a href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">_MetaDisplay::xdisplay</a></div><div class="ttdeci">Display * xdisplay</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00082">display-private.h:82</a></div></div>
 <div class="ttc" id="astruct__MetaIconCache_html_a2e0ea19338ec07efa0b12aa5a47a51d4"><div class="ttname"><a href="struct__MetaIconCache.html#a2e0ea19338ec07efa0b12aa5a47a51d4">_MetaIconCache::wm_hints_dirty_forced</a></div><div class="ttdeci">guint wm_hints_dirty_forced</div><div class="ttdef"><b>Definition</b> <a href="iconcache_8h_source.html#l00057">iconcache.h:57</a></div></div>
 <div class="ttc" id="astruct__MetaIconCache_html_a83d4201eda579a8c7a2858f0b3ed18fe"><div class="ttname"><a href="struct__MetaIconCache.html#a83d4201eda579a8c7a2858f0b3ed18fe">_MetaIconCache::wm_hints_dirty</a></div><div class="ttdeci">guint wm_hints_dirty</div><div class="ttdef"><b>Definition</b> <a href="iconcache_8h_source.html#l00052">iconcache.h:52</a></div></div>
 <div class="ttc" id="astruct__MetaIconCache_html_a847d1f40422b412fec4ae9cef080a36d"><div class="ttname"><a href="struct__MetaIconCache.html#a847d1f40422b412fec4ae9cef080a36d">_MetaIconCache::net_wm_icon_dirty</a></div><div class="ttdeci">guint net_wm_icon_dirty</div><div class="ttdef"><b>Definition</b> <a href="iconcache_8h_source.html#l00054">iconcache.h:54</a></div></div>

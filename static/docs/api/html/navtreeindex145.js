@@ -1,5 +1,7 @@
 var NAVTREEINDEX145 =
 {
+"panel-applet-container_8h.html#a97d49be82b6c358d6471d579fa108ec2":[14,0,0,22,2,0,1,22],
+"panel-applet-container_8h.html#ab3c1635463bbe19f7f4370d6d1e77c4b":[14,0,0,22,2,0,1,14],
 "panel-applet-container_8h.html#ac0d60e15aaccecd28bd07aed3c101734":[14,0,0,22,2,0,1,18],
 "panel-applet-container_8h.html#aeb5685209379b25452c6bc3750d06d81":[14,0,0,22,2,0,1,13],
 "panel-applet-container_8h.html#af2a19d4717980390aaefad3c544f702f":[14,0,0,22,2,0,1,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX145 =
 "panel-config-global_8h.html#a60c730a7cdd38ba25a164c2af6d07708":[14,0,0,22,2,34,4],
 "panel-config-global_8h.html#acb2e3f1138244bfcba0a2bcf6b45c3ba":[14,0,0,22,2,34,5],
 "panel-config-global_8h_source.html":[14,0,0,22,2,34],
-"panel-context-menu_8c.html":[14,0,0,22,2,35],
-"panel-context-menu_8c.html#ad1af70a02fea8cab2f2d2aab227e24e2":[14,0,0,22,2,35,0],
-"panel-context-menu_8c_source.html":[14,0,0,22,2,35]
+"panel-context-menu_8c.html":[14,0,0,22,2,35]
 };

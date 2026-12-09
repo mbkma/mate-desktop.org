@@ -1,5 +1,7 @@
 var NAVTREEINDEX123 =
 {
+"md__2home_2runner_2work_2mate-desktop_8org_2mate-src_2eom_2HACKING-PLUGINS.html#autotoc_md33":[5,7],
+"md__2home_2runner_2work_2mate-desktop_8org_2mate-src_2eom_2HACKING-PLUGINS.html#autotoc_md34":[5,8],
 "md__2home_2runner_2work_2mate-desktop_8org_2mate-src_2eom_2HACKING-PLUGINS.html#autotoc_md35":[5,9],
 "mdi__demo_8c.html":[14,0,0,9,0,1],
 "mdi__demo_8c.html#a3c04138a5bfe5d72780bb7e82a18e627":[14,0,0,9,0,1,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX123 =
 "mdvi_8h.html#ae1a8d6af27a451e019b65716f76a9f4f":[14,0,0,0,0,2,0,20,15],
 "mdvi_8h.html#ae5c656414f1a0288cb139c7359c16f2d":[14,0,0,0,0,2,0,20,54],
 "mdvi_8h.html#ae7e58fff037a8ac1db6cd8cf6c216953":[14,0,0,0,0,2,0,20,50],
-"mdvi_8h.html#ae8197af1be3e6f24f8cf2832b7195423":[14,0,0,0,0,2,0,20,42],
-"mdvi_8h.html#ae9a96e15eea9fbb8b8c5f898b47d181c":[14,0,0,0,0,2,0,20,45],
-"mdvi_8h.html#aeae10a3944a1ecae2ffa23139854a8e1":[14,0,0,0,0,2,0,20,30]
+"mdvi_8h.html#ae8197af1be3e6f24f8cf2832b7195423":[14,0,0,0,0,2,0,20,42]
 };

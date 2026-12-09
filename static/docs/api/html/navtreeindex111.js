@@ -1,5 +1,7 @@
 var NAVTREEINDEX111 =
 {
+"mate-rr_8h.html#a9d0971e4286734fff92232b8973fe329":[14,0,0,15,0,36,44],
+"mate-rr_8h.html#aa4136f94fe6a088fb50067eb8565fe8d":[14,0,0,15,0,36,37],
 "mate-rr_8h.html#aaa299f1abe0ed2e148b3247d8b3f6919":[14,0,0,15,0,36,8],
 "mate-rr_8h.html#aab49bf80aaf0d0c4fdad0c67202faec9":[14,0,0,15,0,36,31],
 "mate-rr_8h.html#aac1d05b5c734041e957e1de9bbcfa987":[14,0,0,15,0,36,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX111 =
 "mate-settings-daemon_2plugins_2clipboard_2xutils_8h.html#a0402bfa2384ccdac65c151eb6ac74be0":[14,0,0,28,1,3,9,4],
 "mate-settings-daemon_2plugins_2clipboard_2xutils_8h.html#a3f19c96a6b5f3321896354d38f7eac87":[14,0,0,28,1,3,9,3],
 "mate-settings-daemon_2plugins_2clipboard_2xutils_8h.html#a490a5f0e3db3a72fce3be78ba75b86f7":[14,0,0,28,1,3,9,15],
-"mate-settings-daemon_2plugins_2clipboard_2xutils_8h.html#a539ebd74fd14b284e6bfa6fd08c232a2":[14,0,0,28,1,3,9,6],
-"mate-settings-daemon_2plugins_2clipboard_2xutils_8h.html#a5b72ff90752a0dee5a9e0c39f799c8d4":[14,0,0,28,1,3,9,12],
-"mate-settings-daemon_2plugins_2clipboard_2xutils_8h.html#a6704be35c4eeeb8268afb476c23d1f71":[14,0,0,28,1,3,9,13]
+"mate-settings-daemon_2plugins_2clipboard_2xutils_8h.html#a539ebd74fd14b284e6bfa6fd08c232a2":[14,0,0,28,1,3,9,6]
 };

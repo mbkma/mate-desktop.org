@@ -289,7 +289,7 @@ $(function(){initNavTree('xprops_8c_source.html','',''); });
 <div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>  results-&gt;format = 0;</div>
 <div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span> </div>
 <div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>  <a class="code hl_function" href="errors_8c.html#ae67782990aafa4526068c521df77e21e">meta_error_trap_push</a> (display);</div>
-<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>  <span class="keywordflow">if</span> (XGetWindowProperty (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, xwindow, xatom,</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>  <span class="keywordflow">if</span> (XGetWindowProperty (display-&gt;xdisplay, xwindow, xatom,</div>
 <div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>                          0, G_MAXLONG,</div>
 <div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>                          False, req_type, &amp;results-&gt;type, &amp;results-&gt;format,</div>
 <div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>                          &amp;results-&gt;n_items,</div>
@@ -651,7 +651,7 @@ $(function(){initNavTree('xprops_8c_source.html','',''); });
 <div class="line"><a id="l00544" name="l00544"></a><span class="lineno">  544</span>                                <span class="keyword">const</span> <span class="keywordtype">char</span> *val)</div>
 <div class="line"><a id="l00545" name="l00545"></a><span class="lineno">  545</span>{</div>
 <div class="line"><a id="l00546" name="l00546"></a><span class="lineno">  546</span>  <a class="code hl_function" href="errors_8c.html#ae67782990aafa4526068c521df77e21e">meta_error_trap_push</a> (display);</div>
-<div class="line"><a id="l00547" name="l00547"></a><span class="lineno">  547</span>  XChangeProperty (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00547" name="l00547"></a><span class="lineno">  547</span>  XChangeProperty (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00548" name="l00548"></a><span class="lineno">  548</span>                   xwindow, atom,</div>
 <div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span>                   display-&gt;atom_UTF8_STRING,</div>
 <div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span>                   8, PropModeReplace, (guchar*) val, strlen (val));</div>
@@ -1074,7 +1074,7 @@ $(function(){initNavTree('xprops_8c_source.html','',''); });
 <div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>          Atom                xatom,</div>
 <div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>          Atom                req_type)</div>
 <div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>{</div>
-<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="async-getprop_8c.html#aec216150da05cfb5a5228e24fd73fce7">ag_task_create</a> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="async-getprop_8c.html#aec216150da05cfb5a5228e24fd73fce7">ag_task_create</a> (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>                         xwindow,</div>
 <div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>                         xatom, 0, G_MAXLONG,</div>
 <div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>                         False, req_type);</div>
@@ -1182,7 +1182,7 @@ $(function(){initNavTree('xprops_8c_source.html','',''); });
 <div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span>  <span class="comment">/* Get replies for all our tasks */</span></div>
 <div class="line"><a id="l01060" name="l01060"></a><span class="lineno"> 1060</span>  meta_topic (<a class="code hl_enumvalue" href="marco_2src_2include_2util_8h.html#a04df75d0436c300a0e1b5fbbc1915725ad1eb3ccba2118ae7ed07c8da403a118c">META_DEBUG_SYNC</a>, <span class="stringliteral">&quot;Syncing to get %d GetProperty replies in %s\n&quot;</span>,</div>
 <div class="line"><a id="l01061" name="l01061"></a><span class="lineno"> 1061</span>              n_values, G_STRFUNC);</div>
-<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"> 1062</span>  XSync (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, False);</div>
+<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"> 1062</span>  XSync (display-&gt;xdisplay, False);</div>
 <div class="line"><a id="l01063" name="l01063"></a><span class="lineno"> 1063</span> </div>
 <div class="line"><a id="l01064" name="l01064"></a><span class="lineno"> 1064</span>  <span class="comment">/* Collect results, should arrive in order requested */</span></div>
 <div class="line"><a id="l01065" name="l01065"></a><span class="lineno"> 1065</span>  i = 0;</div>
@@ -1200,7 +1200,7 @@ $(function(){initNavTree('xprops_8c_source.html','',''); });
 <div class="line"><a id="l01077" name="l01077"></a><span class="lineno"> 1077</span>          <span class="keywordflow">goto</span> next;</div>
 <div class="line"><a id="l01078" name="l01078"></a><span class="lineno"> 1078</span>        }</div>
 <div class="line"><a id="l01079" name="l01079"></a><span class="lineno"> 1079</span> </div>
-<div class="line"><a id="l01080" name="l01080"></a><span class="lineno"> 1080</span>      task = <a class="code hl_function" href="async-getprop_8c.html#a311f0ed2f79a01f7fdb27b48e55c183c">ag_get_next_completed_task</a> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>);</div>
+<div class="line"><a id="l01080" name="l01080"></a><span class="lineno"> 1080</span>      task = <a class="code hl_function" href="async-getprop_8c.html#a311f0ed2f79a01f7fdb27b48e55c183c">ag_get_next_completed_task</a> (display-&gt;xdisplay);</div>
 <div class="line"><a id="l01081" name="l01081"></a><span class="lineno"> 1081</span>      g_assert (task != <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
 <div class="line"><a id="l01082" name="l01082"></a><span class="lineno"> 1082</span>      g_assert (<a class="code hl_function" href="async-getprop_8c.html#a387566a2cc6c51de0c9d6e8328bc452a">ag_task_have_reply</a> (task));</div>
 <div class="line"><a id="l01083" name="l01083"></a><span class="lineno"> 1083</span> </div>

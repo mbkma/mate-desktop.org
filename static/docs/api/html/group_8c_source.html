@@ -140,13 +140,13 @@ $(function(){initNavTree('group_8c_source.html','',''); });
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  group-&gt;<a class="code hl_variable" href="struct__MetaGroup.html#a96c099f8977e1b6c613c52854e80cbad">group_leader</a> = group_leader;</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  group-&gt;<a class="code hl_variable" href="struct__MetaGroup.html#a3a3b936e36962362e08f1b646af8d7ec">refcount</a> = 1; <span class="comment">/* owned by caller, hash table has only weak ref */</span></div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  <span class="keywordflow">if</span> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a933b9e808d32d0f641f054d77e5fabdc">groups_by_leader</a> == <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a933b9e808d32d0f641f054d77e5fabdc">groups_by_leader</a> = g_hash_table_new (<a class="code hl_function" href="marco_2src_2core_2util_8c.html#a4d98fc7b6ff778041bafd07010c31f94">meta_unsigned_long_hash</a>,</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  <span class="keywordflow">if</span> (display-&gt;groups_by_leader == <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    display-&gt;groups_by_leader = g_hash_table_new (<a class="code hl_function" href="marco_2src_2core_2util_8c.html#a4d98fc7b6ff778041bafd07010c31f94">meta_unsigned_long_hash</a>,</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>                                                  <a class="code hl_function" href="marco_2src_2core_2util_8c.html#ac17ae526c9d389e2662c9f39590c8c70">meta_unsigned_long_equal</a>);</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  g_assert (g_hash_table_lookup (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a933b9e808d32d0f641f054d77e5fabdc">groups_by_leader</a>, &amp;group_leader) == <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  g_assert (g_hash_table_lookup (display-&gt;groups_by_leader, &amp;group_leader) == <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  g_hash_table_insert (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a933b9e808d32d0f641f054d77e5fabdc">groups_by_leader</a>,</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  g_hash_table_insert (display-&gt;groups_by_leader,</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>                       &amp;group-&gt;<a class="code hl_variable" href="struct__MetaGroup.html#a96c099f8977e1b6c613c52854e80cbad">group_leader</a>,</div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>                       group);</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
@@ -308,8 +308,8 @@ $(function(){initNavTree('group_8c_source.html','',''); });
 <div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span> </div>
 <div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  group = <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span> </div>
-<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>  <span class="keywordflow">if</span> (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a933b9e808d32d0f641f054d77e5fabdc">groups_by_leader</a>)</div>
-<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>    group = g_hash_table_lookup (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a933b9e808d32d0f641f054d77e5fabdc">groups_by_leader</a>,</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>  <span class="keywordflow">if</span> (display-&gt;groups_by_leader)</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>    group = g_hash_table_lookup (display-&gt;groups_by_leader,</div>
 <div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>                                 &amp;group_leader);</div>
 <div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span> </div>
 <div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>  <span class="keywordflow">return</span> group;</div>

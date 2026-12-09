@@ -147,7 +147,7 @@ $(function(){initNavTree('bell_8c_source.html','',''); });
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="comment">       * for this window (for performance reasons).</span></div>
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="comment">       * Not sure how to tell this yet...</span></div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="comment">       */</span></div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>      screen-&gt;flash_window = XCreateWindow (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, root,</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>      screen-&gt;flash_window = XCreateWindow (display-&gt;xdisplay, root,</div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>                        0, 0, width, height,</div>
 <div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>                        0, depth,</div>
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>                        InputOutput,</div>
@@ -155,37 +155,37 @@ $(function(){initNavTree('bell_8c_source.html','',''); });
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>                    <span class="comment">/* note: XSun doesn&#39;t like SaveUnder here */</span></div>
 <div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>                        CWSaveUnder | CWOverrideRedirect,</div>
 <div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>                        &amp;xswa);</div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>      XSelectInput (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, screen-&gt;flash_window, ExposureMask);</div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>      XMapWindow (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, screen-&gt;flash_window);</div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>      XSync (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, False);</div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>      XFlush (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>);</div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>      XUnmapWindow (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, screen-&gt;flash_window);</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>      XSelectInput (display-&gt;xdisplay, screen-&gt;flash_window, ExposureMask);</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>      XMapWindow (display-&gt;xdisplay, screen-&gt;flash_window);</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>      XSync (display-&gt;xdisplay, False);</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>      XFlush (display-&gt;xdisplay);</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>      XUnmapWindow (display-&gt;xdisplay, screen-&gt;flash_window);</div>
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    }</div>
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>  <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    {</div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>      <span class="comment">/* just draw something in the window */</span></div>
-<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>      GC gc = XCreateGC (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, screen-&gt;flash_window, 0, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>      XMapWindow (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, screen-&gt;flash_window);</div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>      XSetForeground (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, gc,</div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>              WhitePixel (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>      GC gc = XCreateGC (display-&gt;xdisplay, screen-&gt;flash_window, 0, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>      XMapWindow (display-&gt;xdisplay, screen-&gt;flash_window);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>      XSetForeground (display-&gt;xdisplay, gc,</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>              WhitePixel (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>                  XScreenNumberOfScreen (screen-&gt;xscreen)));</div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>      XFillRectangle (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, screen-&gt;flash_window, gc,</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>      XFillRectangle (display-&gt;xdisplay, screen-&gt;flash_window, gc,</div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>              0, 0, width, height);</div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>      XSetForeground (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, gc,</div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>              BlackPixel (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>      XSetForeground (display-&gt;xdisplay, gc,</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>              BlackPixel (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>                  XScreenNumberOfScreen (screen-&gt;xscreen)));</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>      XFillRectangle (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, screen-&gt;flash_window, gc,</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>      XFillRectangle (display-&gt;xdisplay, screen-&gt;flash_window, gc,</div>
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>              0, 0, width, height);</div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>      XFlush (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>);</div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>      XSync (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, False);</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>      XUnmapWindow (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, screen-&gt;flash_window);</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>      XFreeGC (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, gc);</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>      XFlush (display-&gt;xdisplay);</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>      XSync (display-&gt;xdisplay, False);</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>      XUnmapWindow (display-&gt;xdisplay, screen-&gt;flash_window);</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>      XFreeGC (display-&gt;xdisplay, gc);</div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    }</div>
 <div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span> </div>
 <div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>  <span class="keywordflow">if</span> (<a class="code hl_function" href="prefs_8c.html#a31764dbe10816ed3af0223b71ce5eb92">meta_prefs_get_focus_mode</a> () != <a class="code hl_enumvalue" href="marco_2src_2include_2common_8h.html#ada96fb5c824362b832b9da9b0711476aa5f60d0364e696f4fb277846b5d9849fb">META_FOCUS_MODE_CLICK</a> &amp;&amp;</div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>      !display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a79c9efda772936a24db7f065a5c77155">mouse_mode</a>)</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>      !display-&gt;mouse_mode)</div>
 <div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    <a class="code hl_function" href="display-private_8h.html#aacc7f1f7728293bf6934604e9affb6fc">meta_display_increment_focus_sentinel</a> (display);</div>
-<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>  XFlush (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>);</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>  XFlush (display-&gt;xdisplay);</div>
 <div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>}</div>
 <div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span><span class="preprocessor">#endif </span><span class="comment">/* HAVE_XKB */</span><span class="preprocessor"></span></div>
 <div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span></div>
@@ -206,7 +206,7 @@ $(function(){initNavTree('bell_8c_source.html','',''); });
 <div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    }</div>
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>  <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    {</div>
-<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>      GSList *screen_list = display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#a3c9361faac6299e7941837fc19594075">screens</a>;</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>      GSList *screen_list = display-&gt;screens;</div>
 <div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>      <span class="keywordflow">while</span> (screen_list)</div>
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>    {</div>
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>      screen = (<a class="code hl_typedef" href="types_8h.html#aae2847f3f4fee92c0873123018cfe3ce">MetaScreen</a> *) screen_list-&gt;data;</div>
@@ -352,7 +352,7 @@ $(function(){initNavTree('bell_8c_source.html','',''); });
 <div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>      <span class="keywordflow">if</span> (res != CA_SUCCESS &amp;&amp; res != CA_ERROR_DISABLED)</div>
 <div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>        {</div>
 <div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>          <span class="comment">/* ...and in case that failed we use the classic X11 bell. */</span></div>
-<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>          XkbForceDeviceBell (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>          XkbForceDeviceBell (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>                              xkb_bell_event-&gt;device,</div>
 <div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>                              xkb_bell_event-&gt;bell_class,</div>
 <div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>                              xkb_bell_event-&gt;bell_id,</div>
@@ -376,7 +376,7 @@ $(function(){initNavTree('bell_8c_source.html','',''); });
 <div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span><span class="preprocessor">#ifdef HAVE_XKB</span></div>
 <div class="line"><a id="l00376" name="l00376"></a><span class="lineno">  376</span>  <span class="keywordtype">int</span> xkb_base_error_type, xkb_opcode;</div>
 <div class="line"><a id="l00377" name="l00377"></a><span class="lineno">  377</span> </div>
-<div class="line"><a id="l00378" name="l00378"></a><span class="lineno">  378</span>  <span class="keywordflow">if</span> (!XkbQueryExtension (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>, &amp;xkb_opcode,</div>
+<div class="line"><a id="l00378" name="l00378"></a><span class="lineno">  378</span>  <span class="keywordflow">if</span> (!XkbQueryExtension (display-&gt;xdisplay, &amp;xkb_opcode,</div>
 <div class="line"><a id="l00379" name="l00379"></a><span class="lineno">  379</span>              &amp;display-&gt;xkb_base_event_type,</div>
 <div class="line"><a id="l00380" name="l00380"></a><span class="lineno">  380</span>              &amp;xkb_base_error_type,</div>
 <div class="line"><a id="l00381" name="l00381"></a><span class="lineno">  381</span>              <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>, <a class="code hl_define" href="async-getprop_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>))</div>
@@ -390,16 +390,16 @@ $(function(){initNavTree('bell_8c_source.html','',''); });
 <div class="line"><a id="l00389" name="l00389"></a><span class="lineno">  389</span>      <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="nl80211_8h.html#a12b1ee8c5efcba4a2341cc1d49f58b71">mask</a> = XkbBellNotifyMask;</div>
 <div class="line"><a id="l00390" name="l00390"></a><span class="lineno">  390</span>      gboolean visual_bell_auto_reset = <a class="code hl_define" href="afmparse_8h.html#aa93f0eb578d23995850d61f7d61c55c1">FALSE</a>;</div>
 <div class="line"><a id="l00391" name="l00391"></a><span class="lineno">  391</span>      <span class="comment">/* TRUE if and when non-broken version is available */</span></div>
-<div class="line"><a id="l00392" name="l00392"></a><span class="lineno">  392</span>      XkbSelectEvents (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00392" name="l00392"></a><span class="lineno">  392</span>      XkbSelectEvents (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00393" name="l00393"></a><span class="lineno">  393</span>               XkbUseCoreKbd,</div>
 <div class="line"><a id="l00394" name="l00394"></a><span class="lineno">  394</span>               XkbBellNotifyMask,</div>
 <div class="line"><a id="l00395" name="l00395"></a><span class="lineno">  395</span>               XkbBellNotifyMask);</div>
-<div class="line"><a id="l00396" name="l00396"></a><span class="lineno">  396</span>      XkbChangeEnabledControls (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00396" name="l00396"></a><span class="lineno">  396</span>      XkbChangeEnabledControls (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>                XkbUseCoreKbd,</div>
 <div class="line"><a id="l00398" name="l00398"></a><span class="lineno">  398</span>                XkbAudibleBellMask,</div>
 <div class="line"><a id="l00399" name="l00399"></a><span class="lineno">  399</span>                                0);</div>
 <div class="line"><a id="l00400" name="l00400"></a><span class="lineno">  400</span>      <span class="keywordflow">if</span> (visual_bell_auto_reset) {</div>
-<div class="line"><a id="l00401" name="l00401"></a><span class="lineno">  401</span>    XkbSetAutoResetControls (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00401" name="l00401"></a><span class="lineno">  401</span>    XkbSetAutoResetControls (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span>                 XkbAudibleBellMask,</div>
 <div class="line"><a id="l00403" name="l00403"></a><span class="lineno">  403</span>                 &amp;<a class="code hl_variable" href="nl80211_8h.html#a12b1ee8c5efcba4a2341cc1d49f58b71">mask</a>,</div>
 <div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span>                 &amp;<a class="code hl_variable" href="nl80211_8h.html#a12b1ee8c5efcba4a2341cc1d49f58b71">mask</a>);</div>
@@ -417,7 +417,7 @@ $(function(){initNavTree('bell_8c_source.html','',''); });
 <div class="line"><a id="l00414" name="l00414"></a><span class="lineno">  414</span>{</div>
 <div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span><span class="preprocessor">#ifdef HAVE_XKB</span></div>
 <div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span>  <span class="comment">/* TODO: persist initial bell state in display, reset here */</span></div>
-<div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span>  XkbChangeEnabledControls (display-&gt;<a class="code hl_variable" href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">xdisplay</a>,</div>
+<div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span>  XkbChangeEnabledControls (display-&gt;xdisplay,</div>
 <div class="line"><a id="l00418" name="l00418"></a><span class="lineno">  418</span>                XkbUseCoreKbd,</div>
 <div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span>                XkbAudibleBellMask,</div>
 <div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span>                XkbAudibleBellMask);</div>
@@ -461,9 +461,6 @@ $(function(){initNavTree('bell_8c_source.html','',''); });
 <div class="ttc" id="ascreen-private_8h_html"><div class="ttname"><a href="screen-private_8h.html">screen-private.h</a></div></div>
 <div class="ttc" id="ascreen_8c_html_a77c81ebb13738a1ab8f693e19c6f4642"><div class="ttname"><a href="screen_8c.html#a77c81ebb13738a1ab8f693e19c6f4642">meta_screen_get_screen_number</a></div><div class="ttdeci">int meta_screen_get_screen_number(MetaScreen *screen)</div><div class="ttdef"><b>Definition</b> <a href="screen_8c_source.html#l03234">screen.c:3234</a></div></div>
 <div class="ttc" id="ascreen_8c_html_ac11a8067892dc2c324a63e6a02d589ae"><div class="ttname"><a href="screen_8c.html#ac11a8067892dc2c324a63e6a02d589ae">meta_screen_get_size</a></div><div class="ttdeci">void meta_screen_get_size(MetaScreen *screen, int *width, int *height)</div><div class="ttdef"><b>Definition</b> <a href="screen_8c_source.html#l03252">screen.c:3252</a></div></div>
-<div class="ttc" id="astruct__MetaDisplay_html_a3c9361faac6299e7941837fc19594075"><div class="ttname"><a href="struct__MetaDisplay.html#a3c9361faac6299e7941837fc19594075">_MetaDisplay::screens</a></div><div class="ttdeci">GSList * screens</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00224">display-private.h:224</a></div></div>
-<div class="ttc" id="astruct__MetaDisplay_html_a79c9efda772936a24db7f065a5c77155"><div class="ttname"><a href="struct__MetaDisplay.html#a79c9efda772936a24db7f065a5c77155">_MetaDisplay::mouse_mode</a></div><div class="ttdeci">guint mouse_mode</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00206">display-private.h:206</a></div></div>
-<div class="ttc" id="astruct__MetaDisplay_html_af077ec2b20a84a52c1ae61df243fbfed"><div class="ttname"><a href="struct__MetaDisplay.html#af077ec2b20a84a52c1ae61df243fbfed">_MetaDisplay::xdisplay</a></div><div class="ttdeci">Display * xdisplay</div><div class="ttdef"><b>Definition</b> <a href="display-private_8h_source.html#l00082">display-private.h:82</a></div></div>
 <div class="ttc" id="astruct__MetaFrame_html_a4707b38f6c0af9d8d0d15c6d40679e53"><div class="ttname"><a href="struct__MetaFrame.html#a4707b38f6c0af9d8d0d15c6d40679e53">_MetaFrame::is_flashing</a></div><div class="ttdeci">guint is_flashing</div><div class="ttdef"><b>Definition</b> <a href="frame-private_8h_source.html#l00056">frame-private.h:56</a></div></div>
 <div class="ttc" id="astruct__MetaWindow_html_a28648b3efca67ddf4f80b58793a12755"><div class="ttname"><a href="struct__MetaWindow.html#a28648b3efca67ddf4f80b58793a12755">_MetaWindow::frame</a></div><div class="ttdeci">MetaFrame * frame</div><div class="ttdef"><b>Definition</b> <a href="window-private_8h_source.html#l00109">window-private.h:109</a></div></div>
 <div class="ttc" id="astruct__MetaWindow_html_a5985254b1198a41e793444285bb375e9"><div class="ttname"><a href="struct__MetaWindow.html#a5985254b1198a41e793444285bb375e9">_MetaWindow::title</a></div><div class="ttdeci">char * title</div><div class="ttdef"><b>Definition</b> <a href="window-private_8h_source.html#l00114">window-private.h:114</a></div></div>

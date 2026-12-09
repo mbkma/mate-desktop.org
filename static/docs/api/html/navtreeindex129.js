@@ -1,5 +1,7 @@
 var NAVTREEINDEX129 =
 {
+"msd-smartcard-plugin_8c_source.html":[14,0,0,28,1,14,2],
+"msd-smartcard-plugin_8h.html":[14,0,0,28,1,14,3],
 "msd-smartcard-plugin_8h.html#a29857610adc7cf062c8bc4e4eb2c9da5":[14,0,0,28,1,14,3,8],
 "msd-smartcard-plugin_8h.html#a3767b4afbd576961cba757cc62a804c3":[14,0,0,28,1,14,3,3],
 "msd-smartcard-plugin_8h.html#a62928decaf39cfa44b4d7d4e68920ac0":[14,0,0,28,1,14,3,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX129 =
 "msd-wlrandr-manager_8h.html#a2e873048ca59b93f0428758224b7912e":[14,0,0,28,1,17,1,2],
 "msd-wlrandr-manager_8h.html#a4df2b0e41091b528b61e19d357922b34":[14,0,0,28,1,17,1,12],
 "msd-wlrandr-manager_8h.html#a534142ee8ae4a8d11b93554da520f14e":[14,0,0,28,1,17,1,4],
-"msd-wlrandr-manager_8h.html#a571cd70b0f10614e23516f5c7059cacc":[14,0,0,28,1,17,1,7],
-"msd-wlrandr-manager_8h.html#a5c1b5dc65208102a957093ad3137e217":[14,0,0,28,1,17,1,10],
-"msd-wlrandr-manager_8h.html#a79dacdcb1a0c3c7c43e4d956229f3f91":[14,0,0,28,1,17,1,8]
+"msd-wlrandr-manager_8h.html#a571cd70b0f10614e23516f5c7059cacc":[14,0,0,28,1,17,1,7]
 };

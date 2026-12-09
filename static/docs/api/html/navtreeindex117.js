@@ -1,5 +1,7 @@
 var NAVTREEINDEX117 =
 {
+"matekbd-util_8c.html#af1925c98c8c9a399f9e37351df52a32e":[14,0,0,7,0,13,1],
+"matekbd-util_8c.html#af6fc3279080ec6630c13607ac5f744ea":[14,0,0,7,0,13,6],
 "matekbd-util_8c_source.html":[14,0,0,7,0,13],
 "matekbd-util_8h.html":[14,0,0,7,0,14],
 "matekbd-util_8h.html#a0d1180c1d3050b681d1bc0bd7552b1dc":[14,0,0,7,0,14,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX117 =
 "matemixer-backend_8h.html#a34e215833a4af4639fb51538cfdeb200":[14,0,0,8,2,6,16],
 "matemixer-backend_8h.html#a3763480fce744728b5549c6ff5b61e9d":[14,0,0,8,2,6,27],
 "matemixer-backend_8h.html#a44893bad9dcb1fb91e44db8b9711c68b":[14,0,0,8,2,6,25],
-"matemixer-backend_8h.html#a474ecf6e5c70a56868873dcae27ec926":[14,0,0,8,2,6,24],
-"matemixer-backend_8h.html#a487a08d4a01a7593f2fa37209a3be7c9":[14,0,0,8,2,6,15],
-"matemixer-backend_8h.html#a4b975c6a0bfee651b0fb3f1200bfc692":[14,0,0,8,2,6,2]
+"matemixer-backend_8h.html#a474ecf6e5c70a56868873dcae27ec926":[14,0,0,8,2,6,24]
 };

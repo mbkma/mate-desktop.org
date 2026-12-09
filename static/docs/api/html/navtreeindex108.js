@@ -231,14 +231,15 @@ var NAVTREEINDEX108 =
 "mate-panel_2mate-panel_2applet_8c.html#a6b064999d78014c8456a0b1d592372e6":[14,0,0,22,2,2,10],
 "mate-panel_2mate-panel_2applet_8c.html#a78db206d585126a71e7b0cf438274079":[14,0,0,22,2,2,18],
 "mate-panel_2mate-panel_2applet_8c.html#a80d7b5e5082d9f840a2f4e930c81cdd9":[14,0,0,22,2,2,13],
+"mate-panel_2mate-panel_2applet_8c.html#a872d206cfca6abca24b6d971ce89d496":[14,0,0,22,2,2,20],
 "mate-panel_2mate-panel_2applet_8c.html#a9269755b7a9b1eed5df401d3bb8bbab0":[14,0,0,22,2,2,5],
 "mate-panel_2mate-panel_2applet_8c.html#ac316779203e3fad21cb97a018a14030b":[14,0,0,22,2,2,1],
 "mate-panel_2mate-panel_2applet_8c.html#ac7b900ec64ca6f6b643a0a0bebea12c3":[14,0,0,22,2,2,2],
 "mate-panel_2mate-panel_2applet_8c.html#acc43096ddb9975515737c14d4d41dd20":[14,0,0,22,2,2,17],
 "mate-panel_2mate-panel_2applet_8c.html#acef43fb89a54d1a7141b50d93ebd0eb2":[14,0,0,22,2,2,9],
 "mate-panel_2mate-panel_2applet_8c.html#adbd874f52ec28ba557729d3c45e1ee60":[14,0,0,22,2,2,12],
-"mate-panel_2mate-panel_2applet_8c.html#ae12cdc04aa9177fc94d31d7c8e34d96c":[14,0,0,22,2,2,20],
-"mate-panel_2mate-panel_2applet_8c.html#ae34e1dd74bcb558f485220fa091bab8c":[14,0,0,22,2,2,21],
+"mate-panel_2mate-panel_2applet_8c.html#ae12cdc04aa9177fc94d31d7c8e34d96c":[14,0,0,22,2,2,21],
+"mate-panel_2mate-panel_2applet_8c.html#ae34e1dd74bcb558f485220fa091bab8c":[14,0,0,22,2,2,22],
 "mate-panel_2mate-panel_2applet_8c.html#aeadd8590874cfa8d3a4ad18af24c224e":[14,0,0,22,2,2,14],
 "mate-panel_2mate-panel_2applet_8c.html#af1c28443c5372796b5dc46d5ef54aac2":[14,0,0,22,2,2,19],
 "mate-panel_2mate-panel_2applet_8c_source.html":[14,0,0,22,2,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX108 =
 "mate-panel_2mate-panel_2applet_8h.html#a31f91ac4618fe62f2b5de5e09a480ceb":[14,0,0,22,2,3,19],
 "mate-panel_2mate-panel_2applet_8h.html#a3b169688acd9636efd9c24343f007ff2":[14,0,0,22,2,3,14],
 "mate-panel_2mate-panel_2applet_8h.html#a40b28182af14a7c8ca12d98abb46f47b":[14,0,0,22,2,3,2],
-"mate-panel_2mate-panel_2applet_8h.html#a472ea678b2b16c2dc1ca754ff99f9c49":[14,0,0,22,2,3,10],
-"mate-panel_2mate-panel_2applet_8h.html#a4ab7d01601d41559d8c5e5edcef64af1":[14,0,0,22,2,3,7]
+"mate-panel_2mate-panel_2applet_8h.html#a472ea678b2b16c2dc1ca754ff99f9c49":[14,0,0,22,2,3,10]
 };
