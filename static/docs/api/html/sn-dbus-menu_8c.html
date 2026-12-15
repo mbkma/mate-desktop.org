@@ -96,20 +96,25 @@ $(function(){initNavTree('sn-dbus-menu_8c.html','',''); });
 <code>#include &quot;<a class="el" href="sn-dbus-menu_8h_source.html">sn-dbus-menu.h</a>&quot;</code><br />
 <code>#include &quot;sn-dbus-menu-gen.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="sn-dbus-menu-item_8h_source.html">sn-dbus-menu-item.h</a>&quot;</code><br />
+<code>#include &lt;<a class="el" href="mate-image-menu-item_8h_source.html">libmate-desktop/mate-image-menu-item.h</a>&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for sn-dbus-menu.c:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="sn-dbus-menu_8c__incl.svg" width="603" height="183"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="sn-dbus-menu_8c__incl.svg" width="100%" height="455"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div>
 <p><a href="sn-dbus-menu_8c_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:aed5810beedba90d52af6613d7795a633" id="r_aed5810beedba90d52af6613d7795a633"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom">{ <a class="el" href="#aed5810beedba90d52af6613d7795a633ac37dda0da1a44e10c0504afeeb863f3c">PROP_0</a>
+<tr class="memitem:aed5810beedba90d52af6613d7795a633" id="r_aed5810beedba90d52af6613d7795a633"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom">{ <br />
+&#160;&#160;<a class="el" href="#aed5810beedba90d52af6613d7795a633ac37dda0da1a44e10c0504afeeb863f3c">PROP_0</a>
 , <a class="el" href="#aed5810beedba90d52af6613d7795a633a21018ec0cffcf445adef2d0ea545fa87">PROP_BUS_NAME</a>
 , <a class="el" href="#aed5810beedba90d52af6613d7795a633ac78908939ebf335c377c804159509053">PROP_OBJECT_PATH</a>
-, <a class="el" href="#aed5810beedba90d52af6613d7795a633aed1845a7ee94addd86103e1ee5ccdc67">LAST_PROP</a>
+, <a class="el" href="#aed5810beedba90d52af6613d7795a633a19fc49ea083320342ec7bb456dcf645d">PROP_ICON_THEME</a>
+, <br />
+&#160;&#160;<a class="el" href="#aed5810beedba90d52af6613d7795a633aed1845a7ee94addd86103e1ee5ccdc67">LAST_PROP</a>
+<br />
  }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
@@ -132,10 +137,11 @@ Functions</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aed5810beedba90d52af6613d7795a633ac37dda0da1a44e10c0504afeeb863f3c" name="aed5810beedba90d52af6613d7795a633ac37dda0da1a44e10c0504afeeb863f3c"></a>PROP_0&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aed5810beedba90d52af6613d7795a633a21018ec0cffcf445adef2d0ea545fa87" name="aed5810beedba90d52af6613d7795a633a21018ec0cffcf445adef2d0ea545fa87"></a>PROP_BUS_NAME&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aed5810beedba90d52af6613d7795a633ac78908939ebf335c377c804159509053" name="aed5810beedba90d52af6613d7795a633ac78908939ebf335c377c804159509053"></a>PROP_OBJECT_PATH&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aed5810beedba90d52af6613d7795a633a19fc49ea083320342ec7bb456dcf645d" name="aed5810beedba90d52af6613d7795a633a19fc49ea083320342ec7bb456dcf645d"></a>PROP_ICON_THEME&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aed5810beedba90d52af6613d7795a633aed1845a7ee94addd86103e1ee5ccdc67" name="aed5810beedba90d52af6613d7795a633aed1845a7ee94addd86103e1ee5ccdc67"></a>LAST_PROP&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="sn-dbus-menu_8c_source.html#l00039">39</a> of file <a class="el" href="sn-dbus-menu_8c_source.html">sn-dbus-menu.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sn-dbus-menu_8c_source.html#l00042">42</a> of file <a class="el" href="sn-dbus-menu_8c_source.html">sn-dbus-menu.c</a>.</p>
 
 </div>
 </div>
@@ -159,7 +165,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sn-dbus-menu_8c_source.html#l00493">493</a> of file <a class="el" href="sn-dbus-menu_8c_source.html">sn-dbus-menu.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sn-dbus-menu_8c_source.html#l00611">611</a> of file <a class="el" href="sn-dbus-menu_8c_source.html">sn-dbus-menu.c</a>.</p>
 
 <p class="reference">References <a class="el" href="async-getprop_8c_source.html#l00044">NULL</a>, and <a class="el" href="sn-dbus-menu_8h_source.html#l00025">SN_TYPE_DBUS_MENU</a>.</p>
 
